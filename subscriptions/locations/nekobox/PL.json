@@ -78,7 +78,8 @@
         "auto",
         "direct",
         "🇵🇱 PL | SS | @hope_net #1",
-        "🇵🇱 PL | VLESS | @red2ray #1"
+        "🇵🇱 PL | VLESS | @red2ray #1",
+        "🇵🇱 PL | TROJAN | @v2rayopen #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,7 +88,8 @@
       "interval": "10m",
       "outbounds": [
         "🇵🇱 PL | SS | @hope_net #1",
-        "🇵🇱 PL | VLESS | @red2ray #1"
+        "🇵🇱 PL | VLESS | @red2ray #1",
+        "🇵🇱 PL | TROJAN | @v2rayopen #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -129,6 +131,22 @@
           "public_key": "",
           "short_id": "",
           "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇵🇱 PL | TROJAN | @v2rayopen #1",
+      "type": "trojan",
+      "server": "tr-tr.pasar2.avqu.ir",
+      "server_port": 443,
+      "password": "VQkStTXB2NZQTQUrsuVK26eR8L1vV6Am",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     }

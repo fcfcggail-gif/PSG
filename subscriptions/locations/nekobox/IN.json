@@ -77,9 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "همکاری_ملی",
-        "جاویدشاه",
-        "KingRezaPahlavi"
+        "🇮🇳 IN | TROJAN | @mehrosaboran #1",
+        "🇮🇳 IN | TROJAN | @vmesskhodam #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,9 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "همکاری_ملی",
-        "جاویدشاه",
-        "KingRezaPahlavi"
+        "🇮🇳 IN | TROJAN | @mehrosaboran #1",
+        "🇮🇳 IN | TROJAN | @vmesskhodam #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -105,12 +103,11 @@
       "type": "direct"
     },
     {
-      "tag": "همکاری_ملی",
-      "type": "vless",
-      "server": "127.0.0.1",
+      "tag": "🇮🇳 IN | TROJAN | @mehrosaboran #1",
+      "type": "trojan",
+      "server": "ipfast.kingmna.com",
       "server_port": 443,
-      "uuid": "00000000-0000-0000-0000-000000000000",
-      "packet_encoding": "xudp",
+      "password": "GBEqN2BggZfFExc5pTTHUA",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -118,23 +115,15 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": ""
         }
       }
     },
     {
-      "tag": "جاویدشاه",
-      "type": "vless",
-      "server": "127.0.0.1",
+      "tag": "🇮🇳 IN | TROJAN | @vmesskhodam #1",
+      "type": "trojan",
+      "server": "ipfast.kingmna.com",
       "server_port": 443,
-      "uuid": "00000000-0000-0000-0000-000000000000",
-      "packet_encoding": "xudp",
+      "password": "GBEqN2BggZfFExc5pTTHUA",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -142,37 +131,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": ""
-        }
-      }
-    },
-    {
-      "tag": "KingRezaPahlavi",
-      "type": "vless",
-      "server": "127.0.0.1",
-      "server_port": 443,
-      "uuid": "00000000-0000-0000-0000-000000000000",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": ""
         }
       }
     }

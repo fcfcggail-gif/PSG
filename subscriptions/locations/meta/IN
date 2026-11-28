@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇩🇰 DK | VLESS | @outlinereleasedkey #1", "server": "135.136.33.134", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "9a597d68-6688-4046-bf24-a5a541e115e0", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇮🇳 IN | TROJAN | @mehrosaboran #1", "server": "ipfast.kingmna.com", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "GBEqN2BggZfFExc5pTTHUA"}
+  - {"name": "🇮🇳 IN | TROJAN | @vmesskhodam #1", "server": "ipfast.kingmna.com", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "GBEqN2BggZfFExc5pTTHUA"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇰 DK | VLESS | @outlinereleasedkey #1'
+      - '🇮🇳 IN | TROJAN | @mehrosaboran #1'
+      - '🇮🇳 IN | TROJAN | @vmesskhodam #1'
 
   - name: 🌍 Global Media
     type: select

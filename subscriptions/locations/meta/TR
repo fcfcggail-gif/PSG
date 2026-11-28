@@ -23,8 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇹🇷 TR | VLESS | @orange_vpns #1", "server": "turkey-ip1.mmdaqaorg.xyz", "port": 50738, "type": "vless", "skip-cert-verify": true, "uuid": "56665684-5ac0-4ba9-9d49-8b258fb57974", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇹🇷 TR | VLESS | @v2raytg #1", "server": "sibilgg.opik.net", "port": 8080, "type": "vless", "skip-cert-verify": true, "uuid": "b0e1b204-31b5-40df-b800-169ada16fdb9", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇹🇷 TR | VLESS | @vmesskhodam #1", "server": "laptop.samesung.tr", "port": 27930, "type": "vless", "skip-cert-verify": true, "uuid": "3f2a9ca3-38d8-4c1f-b21d-8ea7ed17258d", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇹🇷 TR | VLESS | @orange_vpns #1'
       - '🇹🇷 TR | VLESS | @v2raytg #1'
+      - '🇹🇷 TR | VLESS | @vmesskhodam #1'
 
   - name: 🌍 Global Media
     type: select

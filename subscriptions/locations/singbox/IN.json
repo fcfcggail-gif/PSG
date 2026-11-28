@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgSUQ=
+//profile-title: base64:UFNHIHwgSU4=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇩 ID | VLESS | @v2raych #1"
+        "🇮🇳 IN | TROJAN | @mehrosaboran #1",
+        "🇮🇳 IN | TROJAN | @vmesskhodam #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +99,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇩 ID | VLESS | @v2raych #1"
+        "🇮🇳 IN | TROJAN | @mehrosaboran #1",
+        "🇮🇳 IN | TROJAN | @vmesskhodam #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,12 +112,27 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇩 ID | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "id1vpn.jagoanip.my.id",
+      "tag": "🇮🇳 IN | TROJAN | @mehrosaboran #1",
+      "type": "trojan",
+      "server": "ipfast.kingmna.com",
       "server_port": 443,
-      "uuid": "c3d91e48-6d7c-406d-aea3-b99c575dcd80",
-      "packet_encoding": "xudp",
+      "password": "GBEqN2BggZfFExc5pTTHUA",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇮🇳 IN | TROJAN | @vmesskhodam #1",
+      "type": "trojan",
+      "server": "ipfast.kingmna.com",
+      "server_port": 443,
+      "password": "GBEqN2BggZfFExc5pTTHUA",
       "tls": {
         "enabled": true,
         "server_name": "",
