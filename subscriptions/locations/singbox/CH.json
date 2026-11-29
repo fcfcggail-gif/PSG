@@ -90,7 +90,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇨🇭 CH | VLESS | @filtershekan_channel #1"
+        "🇨🇭 CH | VLESS | @NamiraConfigs #1",
+        "🇨🇭 CH | VLESS | @filtershekan_channel #1",
+        "🇨🇭 CH | TROJAN | @outlinereleasedkey #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +100,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇨🇭 CH | VLESS | @filtershekan_channel #1"
+        "🇨🇭 CH | VLESS | @NamiraConfigs #1",
+        "🇨🇭 CH | VLESS | @filtershekan_channel #1",
+        "🇨🇭 CH | TROJAN | @outlinereleasedkey #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -108,6 +112,14 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇨🇭 CH | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "179.43.138.201",
+      "server_port": 10443,
+      "uuid": "eb9c1ece-1c53-4207-b49c-d7ab71a8ad04",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇨🇭 CH | VLESS | @filtershekan_channel #1",
@@ -128,6 +140,22 @@
           "public_key": "",
           "short_id": "",
           "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇨🇭 CH | TROJAN | @outlinereleasedkey #1",
+      "type": "trojan",
+      "server": "208.69.78.33",
+      "server_port": 443,
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     }
