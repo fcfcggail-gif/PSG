@@ -93,9 +93,9 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
-        "🇧🇬 BG | VLESS | @hope_net #1",
-        "🇫🇷 FR | VLESS | @NamiraConfigs #1"
+        "🇧🇬 BG | VLESS | @hope_net #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -106,9 +106,9 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
-        "🇧🇬 BG | VLESS | @hope_net #1",
-        "🇫🇷 FR | VLESS | @NamiraConfigs #1"
+        "🇧🇬 BG | VLESS | @hope_net #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -192,6 +192,28 @@
       }
     },
     {
+      "tag": "🇺🇸 US | VLESS | @bored_vpn #1",
+      "type": "vless",
+      "server": "mirror.embrofree.org",
+      "server_port": 443,
+      "uuid": "713142c9-ad09-4894-b35c-645423f3f6c9",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
       "tag": "🇨🇭 CH | VLESS | @filtershekan_channel #1",
       "type": "vless",
       "server": "prvtch.titun.su",
@@ -231,28 +253,6 @@
         "reality": {
           "public_key": "",
           "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇫🇷 FR | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "panel.jeprost.ir",
-      "server_port": 443,
-      "uuid": "615d860b-aabe-499b-a582-cac6f83cce68",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg",
-          "short_id": "44",
           "enabled": true
         }
       }

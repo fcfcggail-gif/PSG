@@ -24,7 +24,7 @@ dns:
 
 proxies: 
   - {"name": "🇮🇳 IN | TROJAN | @mehrosaboran #1", "server": "ipfast.kingmna.com", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "GBEqN2BggZfFExc5pTTHUA"}
-  - {"name": "🇮🇳 IN | TROJAN | @vmesskhodam #1", "server": "ipfast.kingmna.com", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "GBEqN2BggZfFExc5pTTHUA"}
+  - {"name": "🇮🇳 IN | VLESS | @mt_proxy #1", "server": "kuruish.org", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,7 +39,7 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇮🇳 IN | TROJAN | @mehrosaboran #1'
-      - '🇮🇳 IN | TROJAN | @vmesskhodam #1'
+      - '🇮🇳 IN | VLESS | @mt_proxy #1'
 
   - name: 🌍 Global Media
     type: select
