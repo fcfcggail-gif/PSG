@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgS1o=
+//profile-title: base64:UFNHIHwgQ1k=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇰🇿 KZ | VLESS | @v2raych #1"
+        "🇨🇾 CY | VLESS | @v2raych #1",
+        "🇨🇾 CY | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +99,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇰🇿 KZ | VLESS | @v2raych #1"
+        "🇨🇾 CY | VLESS | @v2raych #1",
+        "🇨🇾 CY | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,11 +112,11 @@
       "type": "direct"
     },
     {
-      "tag": "🇰🇿 KZ | VLESS | @v2raych #1",
+      "tag": "🇨🇾 CY | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "196.198.111.173",
-      "server_port": 8443,
-      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
+      "server": "45.15.169.84",
+      "server_port": 777,
+      "uuid": "c086ebf9-79b8-4da8-aaf0-3d243dc945ee",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -123,7 +125,38 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
+      }
+    },
+    {
+      "tag": "🇨🇾 CY | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "45.15.169.84",
+      "server_port": 777,
+      "uuid": "c086ebf9-79b8-4da8-aaf0-3d243dc945ee",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "it.nvidia.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo",
+          "short_id": "06c60aeaf70291",
+          "enabled": true
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
       }
     }
   ],

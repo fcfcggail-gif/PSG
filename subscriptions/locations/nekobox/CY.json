@@ -77,7 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇭🇰 HK | VLESS | @v2ray_free_conf #1"
+        "🇨🇾 CY | VLESS | @v2raych #1",
+        "🇨🇾 CY | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇭🇰 HK | VLESS | @v2ray_free_conf #1"
+        "🇨🇾 CY | VLESS | @v2raych #1",
+        "🇨🇾 CY | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,11 +103,11 @@
       "type": "direct"
     },
     {
-      "tag": "🇭🇰 HK | VLESS | @v2ray_free_conf #1",
+      "tag": "🇨🇾 CY | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "210.0.244.192",
-      "server_port": 443,
-      "uuid": "bce79198-02ad-498a-82a1-cbf913a70bf3",
+      "server": "45.15.169.84",
+      "server_port": 777,
+      "uuid": "c086ebf9-79b8-4da8-aaf0-3d243dc945ee",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -114,7 +116,38 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
+      }
+    },
+    {
+      "tag": "🇨🇾 CY | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "45.15.169.84",
+      "server_port": 777,
+      "uuid": "c086ebf9-79b8-4da8-aaf0-3d243dc945ee",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "it.nvidia.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo",
+          "short_id": "06c60aeaf70291",
+          "enabled": true
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
       }
     }
   ],
