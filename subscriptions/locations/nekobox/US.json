@@ -122,7 +122,6 @@
         "🇺🇸 US | SS | @outline_ir #1",
         "🇺🇸 US | VLESS | @outline_ir #2",
         "🇺🇸 US | VLESS | @outline_ir #3",
-        "🇺🇸 US | VLESS | @outline_ir #4",
         "🇺🇸 US | SS | @outlinereleasedkey #1",
         "🇺🇸 US | VMESS | @proxy48 #1",
         "🇺🇸 US | VLESS | @proxygrizzly #1",
@@ -151,9 +150,10 @@
         "🇺🇸 US | VLESS | @vmesc #1",
         "🇺🇸 US | SS | @vmesc #1",
         "🇺🇸 US | TROJAN | @vmesc #1",
-        "🇺🇸 US | TROJAN | @vmesskhodam #1",
+        "🇺🇸 US | VLESS | @vmesskhodam #1",
+        "🇺🇸 US | TROJAN | @vpn_ioss #1",
+        "🇺🇸 US | VMESS | @vpn_ioss #1",
         "🇺🇸 US | VLESS | @vpn_ioss #1",
-        "🇺🇸 US | VLESS | @vpn_ioss #2",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇺🇸 US | VLESS | @vpnowl #1"
       ],
@@ -208,7 +208,6 @@
         "🇺🇸 US | SS | @outline_ir #1",
         "🇺🇸 US | VLESS | @outline_ir #2",
         "🇺🇸 US | VLESS | @outline_ir #3",
-        "🇺🇸 US | VLESS | @outline_ir #4",
         "🇺🇸 US | SS | @outlinereleasedkey #1",
         "🇺🇸 US | VMESS | @proxy48 #1",
         "🇺🇸 US | VLESS | @proxygrizzly #1",
@@ -237,9 +236,10 @@
         "🇺🇸 US | VLESS | @vmesc #1",
         "🇺🇸 US | SS | @vmesc #1",
         "🇺🇸 US | TROJAN | @vmesc #1",
-        "🇺🇸 US | TROJAN | @vmesskhodam #1",
+        "🇺🇸 US | VLESS | @vmesskhodam #1",
+        "🇺🇸 US | TROJAN | @vpn_ioss #1",
+        "🇺🇸 US | VMESS | @vpn_ioss #1",
         "🇺🇸 US | VLESS | @vpn_ioss #1",
-        "🇺🇸 US | VLESS | @vpn_ioss #2",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇺🇸 US | VLESS | @vpnowl #1"
       ],
@@ -892,28 +892,6 @@
     {
       "tag": "🇺🇸 US | VLESS | @outline_ir #3",
       "type": "vless",
-      "server": "edge.bookmai.com",
-      "server_port": 443,
-      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 US | VLESS | @outline_ir #4",
-      "type": "vless",
       "server": "199.232.249.131",
       "server_port": 443,
       "uuid": "33751cb1-43ea-458c-8dc5-0b8993746bce",
@@ -931,7 +909,7 @@
     {
       "tag": "🇺🇸 US | SS | @outlinereleasedkey #1",
       "type": "shadowsocks",
-      "server": "200.102.179.179",
+      "server": "135.148.42.13",
       "server_port": 8388,
       "method": "YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==",
       "password": null
@@ -1165,10 +1143,24 @@
     {
       "tag": "🇺🇸 US | VLESS | @v2ray_collector #1",
       "type": "vless",
-      "server": "render.com",
-      "server_port": 2095,
-      "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f",
-      "packet_encoding": "xudp"
+      "server": "159.89.87.21",
+      "server_port": 28190,
+      "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇺🇸 US | VLESS | @v2ray_youtube #1",
@@ -1190,9 +1182,9 @@
     {
       "tag": "🇺🇸 US | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "166.0.25.92",
+      "server": "ipfast.kingmna.com",
       "server_port": 443,
-      "uuid": "ea240abb-cbff-4250-a7e2-81fead273be4",
+      "uuid": "8e626387-6fc8-4d3c-9877-dc1fbaf2bc68",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -1373,11 +1365,33 @@
       }
     },
     {
-      "tag": "🇺🇸 US | TROJAN | @vmesskhodam #1",
-      "type": "trojan",
-      "server": "ipfast.kingmna.com",
+      "tag": "🇺🇸 US | VLESS | @vmesskhodam #1",
+      "type": "vless",
+      "server": "185.121.179.122",
       "server_port": 443,
-      "password": "GBEqN2BggZfFExc5pTTHUA",
+      "uuid": "63c5f8b3-3d3d-46a9-ae1f-58635cdaf891",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 US | TROJAN | @vpn_ioss #1",
+      "type": "trojan",
+      "server": "66.163.122.113",
+      "server_port": 443,
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -1387,13 +1401,22 @@
           "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "tag": "🇺🇸 US | VMESS | @vpn_ioss #1",
+      "type": "vmess",
+      "server": "169.197.142.22",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0
     },
     {
       "tag": "🇺🇸 US | VLESS | @vpn_ioss #1",
       "type": "vless",
-      "server": "payablemeta.cleanfoodshop.org",
+      "server": "185.121.179.122",
       "server_port": 443,
-      "uuid": "58e22afd-bf74-4736-984d-63a8ca03d7f0",
+      "uuid": "63c5f8b3-3d3d-46a9-ae1f-58635cdaf891",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -1402,23 +1425,11 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 US | VLESS | @vpn_ioss #2",
-      "type": "vless",
-      "server": "31.76.3.52",
-      "server_port": 443,
-      "uuid": "58e22afd-bf74-4736-984d-63a8ca03d7f0",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     },
