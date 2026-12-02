@@ -78,6 +78,8 @@
         "auto",
         "direct",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
+        "🇨🇭 CH | VLESS | @free1_vpn #1",
+        "🇨🇭 CH | VMESS | @outlinereleasedkey #1",
         "🇨🇭 CH | TROJAN | @v2ray_collector #1"
       ],
       "tag": "proxy",
@@ -87,6 +89,8 @@
       "interval": "10m",
       "outbounds": [
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
+        "🇨🇭 CH | VLESS | @free1_vpn #1",
+        "🇨🇭 CH | VMESS | @outlinereleasedkey #1",
         "🇨🇭 CH | TROJAN | @v2ray_collector #1"
       ],
       "tag": "auto",
@@ -121,6 +125,46 @@
           "public_key": "",
           "short_id": "",
           "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇨🇭 CH | VLESS | @free1_vpn #1",
+      "type": "vless",
+      "server": "45.131.184.173",
+      "server_port": 8443,
+      "uuid": "5f2ed397-c31b-47c0-bc99-6301526de308",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇨🇭 CH | VMESS | @outlinereleasedkey #1",
+      "type": "vmess",
+      "server": "186.190.215.4",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
