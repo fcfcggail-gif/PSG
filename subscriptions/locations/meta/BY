@@ -24,6 +24,7 @@ dns:
 
 proxies: 
   - {"name": "🇧🇾 BY | VMESS | @ir_netproxy #1", "server": "5.161.156.196", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "d20e38ef-1a4d-4009-a00d-2f0d44e3c65a", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
+  - {"name": "🇧🇾 BY | VLESS | @NamiraConfigs #1", "server": "178.172.227.228", "port": 10444, "type": "vless", "skip-cert-verify": true, "uuid": "b6e5dc56-836f-48c1-9163-b0b0b43b647d", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "ads.x5.ru", "reality-opts": {"public-key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo", "short-id": "8debcf36f1cc69ff"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,6 +39,7 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇧🇾 BY | VMESS | @ir_netproxy #1'
+      - '🇧🇾 BY | VLESS | @NamiraConfigs #1'
 
   - name: 🌍 Global Media
     type: select

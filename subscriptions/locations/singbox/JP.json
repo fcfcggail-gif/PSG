@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgU0s=
+//profile-title: base64:UFNHIHwgSlA=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇸🇰 SK | VLESS | @v2ray_collector #1"
+        "🇯🇵 JP | VLESS | @v2raych #1",
+        "🇯🇵 JP | VLESS | @v2raych #2",
+        "🇯🇵 JP | SS | @v2rayng3 #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +100,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇸🇰 SK | VLESS | @v2ray_collector #1"
+        "🇯🇵 JP | VLESS | @v2raych #1",
+        "🇯🇵 JP | VLESS | @v2raych #2",
+        "🇯🇵 JP | SS | @v2rayng3 #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,11 +114,11 @@
       "type": "direct"
     },
     {
-      "tag": "🇸🇰 SK | VLESS | @v2ray_collector #1",
+      "tag": "🇯🇵 JP | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "196.245.153.156",
+      "server": "185.200.66.193",
       "server_port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -125,6 +129,31 @@
           "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "tag": "🇯🇵 JP | VLESS | @v2raych #2",
+      "type": "vless",
+      "server": "185.200.66.193",
+      "server_port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 JP | SS | @v2rayng3 #1",
+      "type": "shadowsocks",
+      "server": "84.247.155.196",
+      "server_port": 80,
+      "method": "YXV0bzo=",
+      "password": null
     }
   ],
   "route": {

@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgWkE=
+//profile-title: base64:UFNHIHwgRVM=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇿🇦 ZA | TROJAN | @outlinereleasedkey #1"
+        "🇪🇸 ES | VLESS | @NamiraConfigs #1",
+        "🇪🇸 ES | SS | @netfreedom0 #1",
+        "🇪🇸 ES | SS | @outlinereleasedkey #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +100,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇿🇦 ZA | TROJAN | @outlinereleasedkey #1"
+        "🇪🇸 ES | VLESS | @NamiraConfigs #1",
+        "🇪🇸 ES | SS | @netfreedom0 #1",
+        "🇪🇸 ES | SS | @outlinereleasedkey #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,20 +114,28 @@
       "type": "direct"
     },
     {
-      "tag": "🇿🇦 ZA | TROJAN | @outlinereleasedkey #1",
-      "type": "trojan",
-      "server": "139.84.231.142",
+      "tag": "🇪🇸 ES | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "fast.trustpacket.dpdns.org",
+      "server_port": 2087,
+      "uuid": "d7aad1e7-3c87-496d-be70-2b421e1cd531",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇪🇸 ES | SS | @netfreedom0 #1",
+      "type": "shadowsocks",
+      "server": "5.188.181.201",
+      "server_port": 9027,
+      "method": "YWVzLTI1Ni1jZmI6RVhOM1MzZVFwakU3RUp1OA==",
+      "password": null
+    },
+    {
+      "tag": "🇪🇸 ES | SS | @outlinereleasedkey #1",
+      "type": "shadowsocks",
+      "server": "108.181.121.170",
       "server_port": 443,
-      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=",
+      "password": null
     }
   ],
   "route": {

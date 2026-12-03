@@ -77,7 +77,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇸🇰 SK | VLESS | @v2ray_collector #1"
+        "🇪🇸 ES | VLESS | @NamiraConfigs #1",
+        "🇪🇸 ES | SS | @netfreedom0 #1",
+        "🇪🇸 ES | SS | @outlinereleasedkey #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +87,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇸🇰 SK | VLESS | @v2ray_collector #1"
+        "🇪🇸 ES | VLESS | @NamiraConfigs #1",
+        "🇪🇸 ES | SS | @netfreedom0 #1",
+        "🇪🇸 ES | SS | @outlinereleasedkey #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,21 +105,28 @@
       "type": "direct"
     },
     {
-      "tag": "🇸🇰 SK | VLESS | @v2ray_collector #1",
+      "tag": "🇪🇸 ES | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "196.245.153.156",
+      "server": "fast.trustpacket.dpdns.org",
+      "server_port": 2087,
+      "uuid": "d7aad1e7-3c87-496d-be70-2b421e1cd531",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇪🇸 ES | SS | @netfreedom0 #1",
+      "type": "shadowsocks",
+      "server": "5.188.181.201",
+      "server_port": 9027,
+      "method": "YWVzLTI1Ni1jZmI6RVhOM1MzZVFwakU3RUp1OA==",
+      "password": null
+    },
+    {
+      "tag": "🇪🇸 ES | SS | @outlinereleasedkey #1",
+      "type": "shadowsocks",
+      "server": "108.181.121.170",
       "server_port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=",
+      "password": null
     }
   ],
   "route": {
