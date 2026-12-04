@@ -81,7 +81,8 @@
         "🇧🇬 BG | SS | @netfreedom0 #1",
         "🇧🇬 BG | SS | @netfreedom0 #2",
         "🇧🇬 BG | VLESS | @nofiltering2 #1",
-        "🇧🇬 BG | VLESS | @nofiltering2 #2"
+        "🇧🇬 BG | VLESS | @nofiltering2 #2",
+        "🇧🇬 BG | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -93,7 +94,8 @@
         "🇧🇬 BG | SS | @netfreedom0 #1",
         "🇧🇬 BG | SS | @netfreedom0 #2",
         "🇧🇬 BG | VLESS | @nofiltering2 #1",
-        "🇧🇬 BG | VLESS | @nofiltering2 #2"
+        "🇧🇬 BG | VLESS | @nofiltering2 #2",
+        "🇧🇬 BG | VLESS | @vmesc #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -161,6 +163,28 @@
       "server_port": 2087,
       "uuid": "549766c3-fa5f-471e-8031-ffc1f8d5064f",
       "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇧🇬 BG | VLESS | @vmesc #1",
+      "type": "vless",
+      "server": "87.120.92.68",
+      "server_port": 443,
+      "uuid": "d596f92b-a7ce-47d2-8392-a274d9f57bec",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

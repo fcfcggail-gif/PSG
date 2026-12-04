@@ -90,6 +90,10 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇹🇷 TR | VLESS | @free1_vpn #1",
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @v2raych #2",
         "🇹🇷 TR | VLESS | @v2raytg #1"
       ],
       "tag": "proxy",
@@ -98,6 +102,10 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇹🇷 TR | VLESS | @free1_vpn #1",
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @v2raych #2",
         "🇹🇷 TR | VLESS | @v2raytg #1"
       ],
       "tag": "auto",
@@ -108,6 +116,56 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @free1_vpn #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "7249a946-068c-43f8-8ada-29b1868df1d8",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "trn19.mobileemdad.top",
+      "server_port": 443,
+      "uuid": "72ab7729-bf33-4e2a-9f6d-61130d0c3ee3",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2raych #2",
+      "type": "vless",
+      "server": "trn19.mobileemdad.top",
+      "server_port": 443,
+      "uuid": "72ab7729-bf33-4e2a-9f6d-61130d0c3ee3",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇹🇷 TR | VLESS | @v2raytg #1",

@@ -90,9 +90,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇦🇹 AT | SS | @flyv2ray #1",
         "🇦🇹 AT | TROJAN | @mpproxy #1",
-        "🇦🇹 AT | VMESS | @v2ray_collector #1"
+        "🇦🇹 AT | SS | @selinc #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -100,9 +99,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇦🇹 AT | SS | @flyv2ray #1",
         "🇦🇹 AT | TROJAN | @mpproxy #1",
-        "🇦🇹 AT | VMESS | @v2ray_collector #1"
+        "🇦🇹 AT | SS | @selinc #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -112,14 +110,6 @@
     {
       "tag": "direct",
       "type": "direct"
-    },
-    {
-      "tag": "🇦🇹 AT | SS | @flyv2ray #1",
-      "type": "shadowsocks",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==",
-      "password": null
     },
     {
       "tag": "🇦🇹 AT | TROJAN | @mpproxy #1",
@@ -138,22 +128,12 @@
       }
     },
     {
-      "tag": "🇦🇹 AT | VMESS | @v2ray_collector #1",
-      "type": "vmess",
-      "server": "154.47.19.225",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "tag": "🇦🇹 AT | SS | @selinc #1",
+      "type": "shadowsocks",
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==",
+      "password": null
     }
   ],
   "route": {

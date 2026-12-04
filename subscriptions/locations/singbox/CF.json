@@ -91,6 +91,7 @@
         "auto",
         "direct",
         "🇽🇽 XX | VLESS | @NamiraConfigs #1",
+        "🇽🇽 XX | VLESS | @NamiraConfigs #2",
         "🇽🇽 XX | VLESS | @ai_duet #1",
         "🇽🇽 XX | VLESS | @ai_duet #2",
         "🇽🇽 XX | VLESS | @ai_duet #3",
@@ -247,7 +248,6 @@
         "🇽🇽 XX | VLESS | @v2rayngconfiig #2",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
         "🇽🇽 XX | VLESS | @v2rayopen #1",
-        "🇽🇽 XX | VLESS | @v2rayopen #2",
         "🇽🇽 XX | VLESS | @v2rayprotocol #1",
         "🇽🇽 XX | VLESS | @v2raytg #1",
         "🇽🇽 XX | VLESS | @v2raytg #2",
@@ -273,11 +273,14 @@
         "🇽🇽 XX | VLESS | @vipnetmeli #1",
         "🇽🇽 XX | VLESS | @vipnetmeli #2",
         "🇽🇽 XX | VLESS | @vipnetmeli #3",
+        "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇽🇽 XX | VLESS | @vpn_ocean #1",
         "🇽🇽 XX | TROJAN | @vpnfree85 #1",
         "🇽🇽 XX | TROJAN | @vpnowl #1",
         "🇽🇽 XX | VLESS | @wbrovers #1",
-        "🇽🇽 XX | VLESS | @NamiraConfigs #2"
+        "🇽🇽 XX | VLESS | @NamiraConfigs #3",
+        "🇽🇽 XX | TROJAN | @NamiraConfigs #1",
+        "🇽🇽 XX | VLESS | @NamiraConfigs #5"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -286,6 +289,7 @@
       "interval": "10m",
       "outbounds": [
         "🇽🇽 XX | VLESS | @NamiraConfigs #1",
+        "🇽🇽 XX | VLESS | @NamiraConfigs #2",
         "🇽🇽 XX | VLESS | @ai_duet #1",
         "🇽🇽 XX | VLESS | @ai_duet #2",
         "🇽🇽 XX | VLESS | @ai_duet #3",
@@ -442,7 +446,6 @@
         "🇽🇽 XX | VLESS | @v2rayngconfiig #2",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
         "🇽🇽 XX | VLESS | @v2rayopen #1",
-        "🇽🇽 XX | VLESS | @v2rayopen #2",
         "🇽🇽 XX | VLESS | @v2rayprotocol #1",
         "🇽🇽 XX | VLESS | @v2raytg #1",
         "🇽🇽 XX | VLESS | @v2raytg #2",
@@ -468,11 +471,14 @@
         "🇽🇽 XX | VLESS | @vipnetmeli #1",
         "🇽🇽 XX | VLESS | @vipnetmeli #2",
         "🇽🇽 XX | VLESS | @vipnetmeli #3",
+        "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇽🇽 XX | VLESS | @vpn_ocean #1",
         "🇽🇽 XX | TROJAN | @vpnfree85 #1",
         "🇽🇽 XX | TROJAN | @vpnowl #1",
         "🇽🇽 XX | VLESS | @wbrovers #1",
-        "🇽🇽 XX | VLESS | @NamiraConfigs #2"
+        "🇽🇽 XX | VLESS | @NamiraConfigs #3",
+        "🇽🇽 XX | TROJAN | @NamiraConfigs #1",
+        "🇽🇽 XX | VLESS | @NamiraConfigs #5"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -486,9 +492,26 @@
     {
       "tag": "🇽🇽 XX | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "172.66.47.45",
+      "server": "188.114.98.0",
       "server_port": 443,
-      "uuid": "e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f",
+      "uuid": "e58384f2-76ba-400b-ae0a-8271b4c9c310",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | VLESS | @NamiraConfigs #2",
+      "type": "vless",
+      "server": "162.159.228.255",
+      "server_port": 443,
+      "uuid": "b135a1e0-ebdb-4d46-b3fa-bd1e78580244",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -2401,23 +2424,6 @@
     {
       "tag": "🇽🇽 XX | VLESS | @v2rayopen #1",
       "type": "vless",
-      "server": "chatgpt.com",
-      "server_port": 443,
-      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇽🇽 XX | VLESS | @v2rayopen #2",
-      "type": "vless",
       "server": "188.114.98.0",
       "server_port": 443,
       "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
@@ -2748,6 +2754,31 @@
       }
     },
     {
+      "tag": "🇽🇽 XX | VMESS | @vpn_ioss #1",
+      "type": "vmess",
+      "server": "www.windowssearchtools.com",
+      "server_port": 443,
+      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "www.windowssearchtools.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/truth?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+        "headers": {
+          "Host": "www.windowssearchtools.com"
+        }
+      }
+    },
+    {
       "tag": "🇽🇽 XX | VLESS | @vpn_ocean #1",
       "type": "vless",
       "server": "104.16.190.41",
@@ -2814,7 +2845,7 @@
       }
     },
     {
-      "tag": "🇽🇽 XX | VLESS | @NamiraConfigs #2",
+      "tag": "🇽🇽 XX | VLESS | @NamiraConfigs #3",
       "type": "vless",
       "server": "k9-85j.pages.dev",
       "server_port": 443,
@@ -2826,6 +2857,46 @@
         "insecure": true,
         "utls": {
           "enabled": true,
+          "fingerprint": "randomized"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | TROJAN | @NamiraConfigs #1",
+      "type": "trojan",
+      "server": "172.66.47.18",
+      "server_port": 443,
+      "password": "e7TTceggMwUMg%2BaFN%3AF4",
+      "tls": {
+        "enabled": true,
+        "server_name": "APkD964o1oghlTghHt0L0Of.pAgeS.Dev",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | VLESS | @NamiraConfigs #5",
+      "type": "vless",
+      "server": "104.21.14.228",
+      "server_port": 443,
+      "uuid": "443b1e88-41fa-43bb-ff6c-982544254b74",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "wandering-river-cd33.mramezanian1375.workers.dev",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
           "fingerprint": "chrome"
         }
       },
@@ -2833,7 +2904,7 @@
         "type": "ws",
         "path": "",
         "headers": {
-          "Host": "K9-85J.paGEs.Dev"
+          "Host": "wandering-river-cd33.mramezanian1375.workers.dev"
         }
       }
     }

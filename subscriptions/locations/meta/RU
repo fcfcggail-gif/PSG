@@ -23,11 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇷🇺 RU | VLESS | @v2ray_collector #1", "server": "200.169.179.233", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇷🇺 RU | VLESS | @v2ray_youtube #1", "server": "157.22.185.60", "port": 2058, "type": "vless", "skip-cert-verify": true, "uuid": "4ad9f982-b56a-444a-9684-35ce51307a36", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
-  - {"name": "🇷🇺 RU | VLESS | @vpn_ioss #1", "server": "82.202.182.32", "port": 5269, "type": "vless", "skip-cert-verify": true, "uuid": "0d4807a7-260b-4d66-a71e-5e793c46c66e", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
-  - {"name": "🇷🇺 RU | VLESS | @vpn_ioss #2", "server": "78.159.240.11", "port": 445, "type": "vless", "skip-cert-verify": true, "uuid": "37af0181-5598-4aad-a040-d926bcb65757", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇷🇺 RU | VLESS | @vpn_ioss #3", "server": "78.159.246.83", "port": 445, "type": "vless", "skip-cert-verify": true, "uuid": "37af0181-5598-4aad-a040-d926bcb65757", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇷🇺 RU | VLESS | @vpn_ioss #1", "server": "176.108.245.73", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -41,11 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇷🇺 RU | VLESS | @v2ray_collector #1'
       - '🇷🇺 RU | VLESS | @v2ray_youtube #1'
       - '🇷🇺 RU | VLESS | @vpn_ioss #1'
-      - '🇷🇺 RU | VLESS | @vpn_ioss #2'
-      - '🇷🇺 RU | VLESS | @vpn_ioss #3'
 
   - name: 🌍 Global Media
     type: select
