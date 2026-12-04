@@ -23,7 +23,9 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
+  - {"name": "🇫🇮 FI | VLESS | @outline_ir #1", "server": "213.176.17.26", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "2cbf569e-c8f6-4ffb-bf17-495c8d7f1ea2", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇫🇮 FI | VLESS | @v2ray_collector #1", "server": "31.77.138.211", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab", "network": "xhttp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇮 FI | VLESS | @v2ray_collector #2", "server": "31.77.138.5", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇫🇮 FI | VLESS | @vmesc #1", "server": "static.207.81.180.157.clients.your-server.de", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "fe1cfc86-a077-403f-afc7-b97cee3f15e1", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
@@ -38,7 +40,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
+      - '🇫🇮 FI | VLESS | @outline_ir #1'
       - '🇫🇮 FI | VLESS | @v2ray_collector #1'
+      - '🇫🇮 FI | VLESS | @v2ray_collector #2'
       - '🇫🇮 FI | VLESS | @vmesc #1'
 
   - name: 🌍 Global Media

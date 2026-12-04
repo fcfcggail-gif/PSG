@@ -90,7 +90,9 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇫🇮 FI | VLESS | @outline_ir #1",
         "🇫🇮 FI | VLESS | @v2ray_collector #1",
+        "🇫🇮 FI | VLESS | @v2ray_collector #2",
         "🇫🇮 FI | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
@@ -99,7 +101,9 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇫🇮 FI | VLESS | @outline_ir #1",
         "🇫🇮 FI | VLESS | @v2ray_collector #1",
+        "🇫🇮 FI | VLESS | @v2ray_collector #2",
         "🇫🇮 FI | VLESS | @vmesc #1"
       ],
       "tag": "auto",
@@ -112,9 +116,25 @@
       "type": "direct"
     },
     {
+      "tag": "🇫🇮 FI | VLESS | @outline_ir #1",
+      "type": "vless",
+      "server": "213.176.17.26",
+      "server_port": 80,
+      "uuid": "2cbf569e-c8f6-4ffb-bf17-495c8d7f1ea2",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇫🇮 FI | VLESS | @v2ray_collector #1",
       "type": "vless",
       "server": "31.77.138.211",
+      "server_port": 8443,
+      "uuid": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @v2ray_collector #2",
+      "type": "vless",
+      "server": "31.77.138.5",
       "server_port": 8443,
       "uuid": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
       "packet_encoding": "xudp"
