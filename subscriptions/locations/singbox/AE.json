@@ -91,7 +91,8 @@
         "auto",
         "direct",
         "🇦🇪 AE | VLESS | @mehrosaboran #1",
-        "🇦🇪 AE | VLESS | @red2ray #1"
+        "🇦🇪 AE | VLESS | @red2ray #1",
+        "🇦🇪 AE | VLESS | @red2ray #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -100,7 +101,8 @@
       "interval": "10m",
       "outbounds": [
         "🇦🇪 AE | VLESS | @mehrosaboran #1",
-        "🇦🇪 AE | VLESS | @red2ray #1"
+        "🇦🇪 AE | VLESS | @red2ray #1",
+        "🇦🇪 AE | VLESS | @red2ray #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -152,6 +154,23 @@
           "public_key": "",
           "short_id": "",
           "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇦🇪 AE | VLESS | @red2ray #2",
+      "type": "vless",
+      "server": "31.58.191.93",
+      "server_port": 443,
+      "uuid": "ad295072-0049-4981-a9aa-6314c43e87e5",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     }

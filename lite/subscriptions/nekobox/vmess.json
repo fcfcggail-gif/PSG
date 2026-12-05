@@ -90,12 +90,10 @@
         "🇺🇸 US | VMESS | @mi_pn_official #2",
         "🇺🇸 US | VMESS | @proxy48 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
+        "🇽🇽 XX | VMESS | @v2raych #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
-        "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇺🇸 US | VMESS | @orange_vpns #1",
-        "🇨🇭 CH | VMESS | @v2ray_collector #1",
-        "🇺🇸 US | VMESS | @v2ray_free_conf #1"
+        "🇩🇪 DE | VMESS | @khoneproxy #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -116,12 +114,10 @@
         "🇺🇸 US | VMESS | @mi_pn_official #2",
         "🇺🇸 US | VMESS | @proxy48 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
+        "🇽🇽 XX | VMESS | @v2raych #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
-        "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇺🇸 US | VMESS | @orange_vpns #1",
-        "🇨🇭 CH | VMESS | @v2ray_collector #1",
-        "🇺🇸 US | VMESS | @v2ray_free_conf #1"
+        "🇩🇪 DE | VMESS | @khoneproxy #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -443,6 +439,31 @@
       }
     },
     {
+      "tag": "🇽🇽 XX | VMESS | @v2raych #1",
+      "type": "vmess",
+      "server": "US032024.ssgreen.org",
+      "server_port": 443,
+      "uuid": "9465821e-3544-4a52-bade-887e5ea5d063",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "US032024.ssgreen.org",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wes",
+        "headers": {
+          "Host": "US032024.ssgreen.org"
+        }
+      }
+    },
+    {
       "tag": "🇺🇸 US | VMESS | @vpngate_config #1",
       "type": "vmess",
       "server": "cold-dawn-9246.fly.dev",
@@ -500,42 +521,6 @@
           "fingerprint": "chrome"
         }
       }
-    },
-    {
-      "tag": "🇺🇸 US | VMESS | @orange_vpns #1",
-      "type": "vmess",
-      "server": "38.91.107.49",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
-      "tag": "🇨🇭 CH | VMESS | @v2ray_collector #1",
-      "type": "vmess",
-      "server": "186.190.215.4",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 US | VMESS | @v2ray_free_conf #1",
-      "type": "vmess",
-      "server": "169.197.142.22",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto",
-      "alter_id": 0
     }
   ],
   "route": {

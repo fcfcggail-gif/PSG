@@ -77,11 +77,10 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇷🇺 RU | VLESS | @mehrosaboran #1",
-        "🇷🇺 RU | VLESS | @outline_ir #1",
+        "🇷🇺 RU | VLESS | @selinc #1",
+        "🇷🇺 RU | TROJAN | @v2ray_collector #1",
         "🇷🇺 RU | VLESS | @v2ray_youtube #1",
-        "🇷🇺 RU | VLESS | @v2rayopen #1",
-        "🇷🇺 RU | VLESS | @vpn_ioss #1"
+        "🇷🇺 RU | VLESS | @v2rayopen #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -89,11 +88,10 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇷🇺 RU | VLESS | @mehrosaboran #1",
-        "🇷🇺 RU | VLESS | @outline_ir #1",
+        "🇷🇺 RU | VLESS | @selinc #1",
+        "🇷🇺 RU | TROJAN | @v2ray_collector #1",
         "🇷🇺 RU | VLESS | @v2ray_youtube #1",
-        "🇷🇺 RU | VLESS | @v2rayopen #1",
-        "🇷🇺 RU | VLESS | @vpn_ioss #1"
+        "🇷🇺 RU | VLESS | @v2rayopen #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -109,11 +107,11 @@
       "type": "direct"
     },
     {
-      "tag": "🇷🇺 RU | VLESS | @mehrosaboran #1",
+      "tag": "🇷🇺 RU | VLESS | @selinc #1",
       "type": "vless",
-      "server": "a58n97qm.newdomain.pro",
+      "server": "136.148.83.69",
       "server_port": 443,
-      "uuid": "b432a23a-acff-425c-bf69-70480cd6ed09",
+      "uuid": "666821a2-5c3d-0001-a56f-5a3a562d7324",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -122,35 +120,15 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     },
     {
-      "tag": "🇷🇺 RU | VLESS | @outline_ir #1",
-      "type": "vless",
-      "server": "edge.bookmai.com",
-      "server_port": 443,
-      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
+      "tag": "🇷🇺 RU | TROJAN | @v2ray_collector #1",
+      "type": "trojan",
+      "server": "msl-fl-100.marshonet.store",
+      "server_port": 8228,
+      "password": "gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB"
     },
     {
       "tag": "🇷🇺 RU | VLESS | @v2ray_youtube #1",
@@ -178,14 +156,6 @@
       "tag": "🇷🇺 RU | VLESS | @v2rayopen #1",
       "type": "vless",
       "server": "78.159.240.11",
-      "server_port": 445,
-      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇷🇺 RU | VLESS | @vpn_ioss #1",
-      "type": "vless",
-      "server": "78.159.246.83",
       "server_port": 445,
       "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
       "packet_encoding": "xudp"

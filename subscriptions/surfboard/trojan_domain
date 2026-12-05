@@ -11,13 +11,16 @@ enhanced-mode-by-rule = true
 DIRECT = direct
 🇺🇸 US | TROJAN | @free4allvpn #1 = trojan, kuame.missionsec.us, 443, password = FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D, skip-cert-verify = true
 🇺🇸 US | TROJAN | @nofiltering2 #1 = trojan, ipfast.kingmna.com, 443, password = 1sUm9iYpsjLCOC9THsL9cg, skip-cert-verify = true
+🇩🇪 DE | TROJAN | @outlinereleasedkey #1 = trojan, gta.xelviro.ir, 2087, password = QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ, skip-cert-verify = true
 🇽🇽 XX | TROJAN | @teamvpnpro #1 = trojan, chatbuzzteambhm.chatbuzzt7150.workers.dev, 443, password = 22f86840-bcac-11ee-abea-1239d0255272, skip-cert-verify = true
 🇽🇽 XX | TROJAN | @teamvpnpro #2 = trojan, chatbuzzteambhm.chatbuzzt7150.workers.dev, 443, password = c7f9b8f0-bfdb-11ee-a15c-1239d0255272, skip-cert-verify = true
+🇷🇺 RU | TROJAN | @v2ray_collector #1 = trojan, msl-fl-100.marshonet.store, 8228, password = gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB, skip-cert-verify = true
+🇫🇷 FR | TROJAN | @NamiraConfigs #1 = trojan, panel.jeprost.ir, 2097, password = b6d1846b54144bab928b65abea9e6e16, skip-cert-verify = true, sni = dl.google.com
 
 [Proxy Group]
-PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇺🇸 US | TROJAN | @free4allvpn #1, 🇺🇸 US | TROJAN | @nofiltering2 #1, 🇽🇽 XX | TROJAN | @teamvpnpro #1, 🇽🇽 XX | TROJAN | @teamvpnpro #2
-PSG-AUTO = url-test, 🇺🇸 US | TROJAN | @free4allvpn #1, 🇺🇸 US | TROJAN | @nofiltering2 #1, 🇽🇽 XX | TROJAN | @teamvpnpro #1, 🇽🇽 XX | TROJAN | @teamvpnpro #2
-PSG-FALLBACK = fallback, 🇺🇸 US | TROJAN | @free4allvpn #1, 🇺🇸 US | TROJAN | @nofiltering2 #1, 🇽🇽 XX | TROJAN | @teamvpnpro #1, 🇽🇽 XX | TROJAN | @teamvpnpro #2
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇺🇸 US | TROJAN | @free4allvpn #1, 🇺🇸 US | TROJAN | @nofiltering2 #1, 🇩🇪 DE | TROJAN | @outlinereleasedkey #1, 🇽🇽 XX | TROJAN | @teamvpnpro #1, 🇽🇽 XX | TROJAN | @teamvpnpro #2, 🇷🇺 RU | TROJAN | @v2ray_collector #1, 🇫🇷 FR | TROJAN | @NamiraConfigs #1
+PSG-AUTO = url-test, 🇺🇸 US | TROJAN | @free4allvpn #1, 🇺🇸 US | TROJAN | @nofiltering2 #1, 🇩🇪 DE | TROJAN | @outlinereleasedkey #1, 🇽🇽 XX | TROJAN | @teamvpnpro #1, 🇽🇽 XX | TROJAN | @teamvpnpro #2, 🇷🇺 RU | TROJAN | @v2ray_collector #1, 🇫🇷 FR | TROJAN | @NamiraConfigs #1
+PSG-FALLBACK = fallback, 🇺🇸 US | TROJAN | @free4allvpn #1, 🇺🇸 US | TROJAN | @nofiltering2 #1, 🇩🇪 DE | TROJAN | @outlinereleasedkey #1, 🇽🇽 XX | TROJAN | @teamvpnpro #1, 🇽🇽 XX | TROJAN | @teamvpnpro #2, 🇷🇺 RU | TROJAN | @v2ray_collector #1, 🇫🇷 FR | TROJAN | @NamiraConfigs #1
 
 [Rule]
 GEOIP,IR,DIRECT
