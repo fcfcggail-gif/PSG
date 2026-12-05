@@ -116,7 +116,6 @@
         "🇺🇸 US | VLESS | @netmellianti #2",
         "🇺🇸 US | TROJAN | @nofiltering2 #1",
         "🇺🇸 US | VMESS | @orange_vpns #1",
-        "🇺🇸 US | SS | @outline_ir #1",
         "🇺🇸 US | VLESS | @outline_ir #1",
         "🇺🇸 US | VLESS | @outline_ir #2",
         "🇺🇸 US | TROJAN | @outline_ir #1",
@@ -133,6 +132,8 @@
         "🇺🇸 US | VLESS | @turboo_server #3",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
+        "🇺🇸 US | VMESS | @v2ray_free_conf #1",
+        "🇺🇸 US | VLESS | @v2ray_free_conf #1",
         "🇺🇸 US | VLESS | @v2ray_youtube #1",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
@@ -145,8 +146,8 @@
         "🇺🇸 US | VLESS | @vmesc #1",
         "🇺🇸 US | SS | @vmesc #1",
         "🇺🇸 US | VLESS | @vmesc #2",
-        "🇺🇸 US | TROJAN | @vmesc #1",
-        "🇺🇸 US | VLESS | @vmesskhodam #1",
+        "🇺🇸 US | SS | @vmesc #2",
+        "🇺🇸 US | VLESS | @vpn_ioss #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇺🇸 US | VLESS | @vpnowl #1"
       ],
@@ -195,7 +196,6 @@
         "🇺🇸 US | VLESS | @netmellianti #2",
         "🇺🇸 US | TROJAN | @nofiltering2 #1",
         "🇺🇸 US | VMESS | @orange_vpns #1",
-        "🇺🇸 US | SS | @outline_ir #1",
         "🇺🇸 US | VLESS | @outline_ir #1",
         "🇺🇸 US | VLESS | @outline_ir #2",
         "🇺🇸 US | TROJAN | @outline_ir #1",
@@ -212,6 +212,8 @@
         "🇺🇸 US | VLESS | @turboo_server #3",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
+        "🇺🇸 US | VMESS | @v2ray_free_conf #1",
+        "🇺🇸 US | VLESS | @v2ray_free_conf #1",
         "🇺🇸 US | VLESS | @v2ray_youtube #1",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
@@ -224,8 +226,8 @@
         "🇺🇸 US | VLESS | @vmesc #1",
         "🇺🇸 US | SS | @vmesc #1",
         "🇺🇸 US | VLESS | @vmesc #2",
-        "🇺🇸 US | TROJAN | @vmesc #1",
-        "🇺🇸 US | VLESS | @vmesskhodam #1",
+        "🇺🇸 US | SS | @vmesc #2",
+        "🇺🇸 US | VLESS | @vpn_ioss #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇺🇸 US | VLESS | @vpnowl #1"
       ],
@@ -814,14 +816,6 @@
       "alter_id": 0
     },
     {
-      "tag": "🇺🇸 US | SS | @outline_ir #1",
-      "type": "shadowsocks",
-      "server": "185.215.132.18",
-      "server_port": 19999,
-      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
-      "password": null
-    },
-    {
       "tag": "🇺🇸 US | VLESS | @outline_ir #1",
       "type": "vless",
       "server": "199.232.249.131",
@@ -1098,6 +1092,32 @@
       }
     },
     {
+      "tag": "🇺🇸 US | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "169.197.142.22",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "tag": "🇺🇸 US | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "146.75.59.186",
+      "server_port": 443,
+      "uuid": "97e0ea78-67ae-4984-8a14-a7d1a51e58de",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇺🇸 US | VLESS | @v2ray_youtube #1",
       "type": "vless",
       "server": "146.75.59.186",
@@ -1284,23 +1304,15 @@
       }
     },
     {
-      "tag": "🇺🇸 US | TROJAN | @vmesc #1",
-      "type": "trojan",
-      "server": "216.152.156.81",
-      "server_port": 443,
-      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "tag": "🇺🇸 US | SS | @vmesc #2",
+      "type": "shadowsocks",
+      "server": "185.215.132.18",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
     },
     {
-      "tag": "🇺🇸 US | VLESS | @vmesskhodam #1",
+      "tag": "🇺🇸 US | VLESS | @vpn_ioss #1",
       "type": "vless",
       "server": "185.121.179.122",
       "server_port": 443,
