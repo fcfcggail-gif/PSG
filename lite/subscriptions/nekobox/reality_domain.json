@@ -83,7 +83,8 @@
         "🇩🇪 DE | VLESS | @bored_vpn #1",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
         "🇧🇬 BG | VLESS | @hope_net #1",
-        "🇮🇷 IR | VLESS | @v2ray_free_conf #1"
+        "🇫🇮 FI | VLESS | @v2ray_free_conf #1",
+        "🇦🇪 AE | VLESS | @v2raych #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -97,7 +98,8 @@
         "🇩🇪 DE | VLESS | @bored_vpn #1",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
         "🇧🇬 BG | VLESS | @hope_net #1",
-        "🇮🇷 IR | VLESS | @v2ray_free_conf #1"
+        "🇫🇮 FI | VLESS | @v2ray_free_conf #1",
+        "🇦🇪 AE | VLESS | @v2raych #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -251,12 +253,38 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
+      "tag": "🇫🇮 FI | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4545,
-      "uuid": "b5fa8497-0473-44e0-b85c-30e3151ba72a",
-      "packet_encoding": "xudp"
+      "server": "2fce41g.nl24.h1clayd.shop",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇦🇪 AE | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "n4.fernstatic.com",
+      "server_port": 443,
+      "uuid": "ad295072-0049-4981-a9aa-6314c43e87e5",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {

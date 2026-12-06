@@ -86,20 +86,20 @@
         "🇽🇽 XX | TROJAN | @manstervpn #1",
         "🇽🇽 XX | TROJAN | @manstervpn #2",
         "🇦🇹 AT | TROJAN | @mpproxy #1",
-        "🇬🇧 GB | TROJAN | @prrofile_purple #1",
+        "🇽🇽 XX | TROJAN | @prrofile_purple #1",
+        "🇽🇽 XX | TROJAN | @prrofile_purple #2",
         "🇽🇽 XX | TROJAN | @spikevpn #1",
         "🇽🇽 XX | TROJAN | @spikevpn #2",
-        "🇺🇸 US | TROJAN | @v2ray_free_conf #1",
         "🇺🇸 US | TROJAN | @vmesc #1",
         "🇽🇽 XX | TROJAN | @vpnfree85 #1",
         "🇽🇽 XX | TROJAN | @vpnowl #1",
         "🇺🇸 US | TROJAN | @free4allvpn #1",
+        "🇺🇸 US | TROJAN | @mtproxy22_v2ray #1",
         "🇺🇸 US | TROJAN | @nofiltering2 #1",
         "🇩🇪 DE | TROJAN | @outlinereleasedkey #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #2",
-        "🇷🇺 RU | TROJAN | @v2ray_collector #1",
-        "🇫🇷 FR | TROJAN | @NamiraConfigs #1"
+        "🇷🇺 RU | TROJAN | @v2ray_collector #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -116,20 +116,20 @@
         "🇽🇽 XX | TROJAN | @manstervpn #1",
         "🇽🇽 XX | TROJAN | @manstervpn #2",
         "🇦🇹 AT | TROJAN | @mpproxy #1",
-        "🇬🇧 GB | TROJAN | @prrofile_purple #1",
+        "🇽🇽 XX | TROJAN | @prrofile_purple #1",
+        "🇽🇽 XX | TROJAN | @prrofile_purple #2",
         "🇽🇽 XX | TROJAN | @spikevpn #1",
         "🇽🇽 XX | TROJAN | @spikevpn #2",
-        "🇺🇸 US | TROJAN | @v2ray_free_conf #1",
         "🇺🇸 US | TROJAN | @vmesc #1",
         "🇽🇽 XX | TROJAN | @vpnfree85 #1",
         "🇽🇽 XX | TROJAN | @vpnowl #1",
         "🇺🇸 US | TROJAN | @free4allvpn #1",
+        "🇺🇸 US | TROJAN | @mtproxy22_v2ray #1",
         "🇺🇸 US | TROJAN | @nofiltering2 #1",
         "🇩🇪 DE | TROJAN | @outlinereleasedkey #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #2",
-        "🇷🇺 RU | TROJAN | @v2ray_collector #1",
-        "🇫🇷 FR | TROJAN | @NamiraConfigs #1"
+        "🇷🇺 RU | TROJAN | @v2ray_collector #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -295,11 +295,27 @@
       }
     },
     {
-      "tag": "🇬🇧 GB | TROJAN | @prrofile_purple #1",
+      "tag": "🇽🇽 XX | TROJAN | @prrofile_purple #1",
       "type": "trojan",
-      "server": "151.101.56.255",
+      "server": "188.114.97.6",
       "server_port": 443,
-      "password": "MiTiVPN",
+      "password": "humanity",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | TROJAN | @prrofile_purple #2",
+      "type": "trojan",
+      "server": "188.114.97.6",
+      "server_port": 443,
+      "password": "humanity",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -332,22 +348,6 @@
       "server": "104.18.109.147",
       "server_port": 443,
       "password": "8r%3C%5B9%27l6hAO%238ZQi",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 US | TROJAN | @v2ray_free_conf #1",
-      "type": "trojan",
-      "server": "199.232.78.159",
-      "server_port": 443,
-      "password": "jcTG9WSWMJAmR4rv10xpww",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -423,6 +423,22 @@
       }
     },
     {
+      "tag": "🇺🇸 US | TROJAN | @mtproxy22_v2ray #1",
+      "type": "trojan",
+      "server": "sclass-c2.catcat321.com",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇺🇸 US | TROJAN | @nofiltering2 #1",
       "type": "trojan",
       "server": "ipfast.kingmna.com",
@@ -483,13 +499,6 @@
       "server": "msl-fl-100.marshonet.store",
       "server_port": 8228,
       "password": "gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB"
-    },
-    {
-      "tag": "🇫🇷 FR | TROJAN | @NamiraConfigs #1",
-      "type": "trojan",
-      "server": "panel.jeprost.ir",
-      "server_port": 2097,
-      "password": "b6d1846b54144bab928b65abea9e6e16"
     }
   ],
   "route": {
