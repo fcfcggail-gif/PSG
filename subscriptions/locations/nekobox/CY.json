@@ -77,7 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇨🇾 CY | VLESS | @outline_ir #1"
+        "🇨🇾 CY | VLESS | @outline_ir #1",
+        "🇨🇾 CY | VLESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇨🇾 CY | VLESS | @outline_ir #1"
+        "🇨🇾 CY | VLESS | @outline_ir #1",
+        "🇨🇾 CY | VLESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -106,6 +108,28 @@
       "server": "45.15.179.54",
       "server_port": 443,
       "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇨🇾 CY | VLESS | @vpn_ioss #1",
+      "type": "vless",
+      "server": "45.15.186.177",
+      "server_port": 23545,
+      "uuid": "fafb42e6-7d81-40aa-bf4d-e849f4136a5b",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

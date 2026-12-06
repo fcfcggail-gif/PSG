@@ -78,7 +78,6 @@
         "auto",
         "direct",
         "🇸🇨 SC | VLESS | @ai_duet #1",
-        "🇸🇨 SC | VLESS | @orange_vpns #1",
         "🇸🇨 SC | VLESS | @outline_ir #1",
         "🇸🇨 SC | VLESS | @vpn_ioss #1"
       ],
@@ -89,7 +88,6 @@
       "interval": "10m",
       "outbounds": [
         "🇸🇨 SC | VLESS | @ai_duet #1",
-        "🇸🇨 SC | VLESS | @orange_vpns #1",
         "🇸🇨 SC | VLESS | @outline_ir #1",
         "🇸🇨 SC | VLESS | @vpn_ioss #1"
       ],
@@ -124,23 +122,6 @@
       }
     },
     {
-      "tag": "🇸🇨 SC | VLESS | @orange_vpns #1",
-      "type": "vless",
-      "server": "196.240.125.226",
-      "server_port": 8443,
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "🇸🇨 SC | VLESS | @outline_ir #1",
       "type": "vless",
       "server": "196.240.125.227",
@@ -160,9 +141,9 @@
     {
       "tag": "🇸🇨 SC | VLESS | @vpn_ioss #1",
       "type": "vless",
-      "server": "179.255.176.26",
-      "server_port": 20113,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "server": "196.240.125.227",
+      "server_port": 8443,
+      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -171,11 +152,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     }
