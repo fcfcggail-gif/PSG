@@ -80,7 +80,7 @@
         "🇵🇱 PL | SS | @hope_net #1",
         "🇵🇱 PL | VLESS | @red2ray #1",
         "🇵🇱 PL | VLESS | @v2ray_collector #1",
-        "🇵🇱 PL | VLESS | @vmesc #1"
+        "🇵🇱 PL | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -91,7 +91,7 @@
         "🇵🇱 PL | SS | @hope_net #1",
         "🇵🇱 PL | VLESS | @red2ray #1",
         "🇵🇱 PL | VLESS | @v2ray_collector #1",
-        "🇵🇱 PL | VLESS | @vmesc #1"
+        "🇵🇱 PL | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -139,7 +139,7 @@
     {
       "tag": "🇵🇱 PL | VLESS | @v2ray_collector #1",
       "type": "vless",
-      "server": "201.58.178.197",
+      "server": "201.58.178.207",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
       "packet_encoding": "xudp",
@@ -154,12 +154,26 @@
       }
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @vmesc #1",
+      "tag": "🇵🇱 PL | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "81.90.17.116",
-      "server_port": 777,
-      "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
-      "packet_encoding": "xudp"
+      "server": "177.3.252.240",
+      "server_port": 8443,
+      "uuid": "0067e012-5c5b-44e1-83b2-e718483837ce",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

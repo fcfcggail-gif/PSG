@@ -90,7 +90,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇪🇸 ES | SS | @netfreedom0 #1"
+        "🇪🇸 ES | SS | @netfreedom0 #1",
+        "🇪🇸 ES | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +99,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇪🇸 ES | SS | @netfreedom0 #1"
+        "🇪🇸 ES | SS | @netfreedom0 #1",
+        "🇪🇸 ES | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -116,6 +118,28 @@
       "server_port": 9027,
       "method": "YWVzLTI1Ni1jZmI6RVhOM1MzZVFwakU3RUp1OA==",
       "password": null
+    },
+    {
+      "tag": "🇪🇸 ES | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "68.221.177.135",
+      "server_port": 2083,
+      "uuid": "52a5a29f-c162-411a-8a37-a3f11b0dc537",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

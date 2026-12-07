@@ -23,8 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇫🇷 FR | VMESS | @v2ray_collector #1", "server": "46.105.222.157", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
-  - {"name": "🇫🇷 FR | TROJAN | @NamiraConfigs #1", "server": "panel.jeprost.ir", "port": 2097, "type": "trojan", "skip-cert-verify": false, "password": "c66e6d64fb374775a155f29f6c883f7a", "sni": "dl.google.com"}
+  - {"name": "🇪🇪 EE | VLESS | @v2ray_collector #1", "server": "13.143.239.224", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇫🇷 FR | VMESS | @v2ray_collector #1'
-      - '🇫🇷 FR | TROJAN | @NamiraConfigs #1'
+      - '🇪🇪 EE | VLESS | @v2ray_collector #1'
 
   - name: 🌍 Global Media
     type: select

@@ -90,7 +90,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇱🇹 LT | SS | @hope_net #1"
+        "🇱🇹 LT | SS | @hope_net #1",
+        "🇱🇹 LT | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +99,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇱🇹 LT | SS | @hope_net #1"
+        "🇱🇹 LT | SS | @hope_net #1",
+        "🇱🇹 LT | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -116,6 +118,23 @@
       "server_port": 9001,
       "method": "YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==",
       "password": null
+    },
+    {
+      "tag": "🇱🇹 LT | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "88.216.69.253",
+      "server_port": 443,
+      "uuid": "d342d11e-d224-4463-b982-532309285094",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {
