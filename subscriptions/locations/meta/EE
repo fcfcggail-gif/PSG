@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇪🇪 EE | VLESS | @v2ray_collector #1", "server": "13.143.239.224", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇪🇪 EE | VLESS | @v2ray_collector #1", "server": "fdd919g.de40.h1clayd.shop", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "89424034-d8de-4173-98b6-ef0a85b8c98f", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇪🇪 EE | VLESS | @v2ray_collector #2", "server": "13.143.239.224", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,6 +39,7 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇪🇪 EE | VLESS | @v2ray_collector #1'
+      - '🇪🇪 EE | VLESS | @v2ray_collector #2'
 
   - name: 🌍 Global Media
     type: select
