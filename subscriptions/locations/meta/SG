@@ -24,6 +24,7 @@ dns:
 
 proxies: 
   - {"name": "🇸🇬 SG | VMESS | @outlinereleasedkey #1", "server": "149.88.107.51", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇸🇬 SG | VLESS | @v2raych #1", "server": "510.150333.xyz", "port": 21002, "type": "vless", "skip-cert-verify": true, "uuid": "67952583-8572-42e1-943d-0602794f885b", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇬 SG | VLESS | @v2rayexpress #1", "server": "5.223.42.211", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "9d33dc91-fb84-4f96-d9b1-fe28a230a94f", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
@@ -39,6 +40,7 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇸🇬 SG | VMESS | @outlinereleasedkey #1'
+      - '🇸🇬 SG | VLESS | @v2raych #1'
       - '🇸🇬 SG | VLESS | @v2rayexpress #1'
 
   - name: 🌍 Global Media
