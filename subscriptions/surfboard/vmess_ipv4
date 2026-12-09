@@ -16,11 +16,12 @@ DIRECT = direct
 🇽🇽 XX | VMESS | @proxy48 #1 = vmess, 172.66.213.38, 443, username = dfbbc8de-8a4f-407d-8069-6de38d83c4e1, ws = false, tls = true
 🇨🇭 CH | VMESS | @v2ray_collector #1 = vmess, 186.190.215.4, 1270, username = 5c040f1d-45db-43bd-8d46-e4950e433735, ws = false, tls = true
 🇫🇷 FR | VMESS | @v2ray_collector #1 = vmess, 46.105.222.155, 1270, username = 5c040f1d-45db-43bd-8d46-e4950e433735, ws = false, tls = true
+🇰🇷 KR | VMESS | @v2ray_free_conf #1 = vmess, 129.154.61.196, 800, username = a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0, ws = false, tls = false
 
 [Proxy Group]
-PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇩🇪 DE | VMESS | @khoneproxy #1, 🇩🇪 DE | VMESS | @khoneproxy #2, 🇩🇪 DE | VMESS | @khoneproxy #3, 🇸🇬 SG | VMESS | @outlinereleasedkey #1, 🇽🇽 XX | VMESS | @proxy48 #1, 🇨🇭 CH | VMESS | @v2ray_collector #1, 🇫🇷 FR | VMESS | @v2ray_collector #1
-PSG-AUTO = url-test, 🇩🇪 DE | VMESS | @khoneproxy #1, 🇩🇪 DE | VMESS | @khoneproxy #2, 🇩🇪 DE | VMESS | @khoneproxy #3, 🇸🇬 SG | VMESS | @outlinereleasedkey #1, 🇽🇽 XX | VMESS | @proxy48 #1, 🇨🇭 CH | VMESS | @v2ray_collector #1, 🇫🇷 FR | VMESS | @v2ray_collector #1
-PSG-FALLBACK = fallback, 🇩🇪 DE | VMESS | @khoneproxy #1, 🇩🇪 DE | VMESS | @khoneproxy #2, 🇩🇪 DE | VMESS | @khoneproxy #3, 🇸🇬 SG | VMESS | @outlinereleasedkey #1, 🇽🇽 XX | VMESS | @proxy48 #1, 🇨🇭 CH | VMESS | @v2ray_collector #1, 🇫🇷 FR | VMESS | @v2ray_collector #1
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇩🇪 DE | VMESS | @khoneproxy #1, 🇩🇪 DE | VMESS | @khoneproxy #2, 🇩🇪 DE | VMESS | @khoneproxy #3, 🇸🇬 SG | VMESS | @outlinereleasedkey #1, 🇽🇽 XX | VMESS | @proxy48 #1, 🇨🇭 CH | VMESS | @v2ray_collector #1, 🇫🇷 FR | VMESS | @v2ray_collector #1, 🇰🇷 KR | VMESS | @v2ray_free_conf #1
+PSG-AUTO = url-test, 🇩🇪 DE | VMESS | @khoneproxy #1, 🇩🇪 DE | VMESS | @khoneproxy #2, 🇩🇪 DE | VMESS | @khoneproxy #3, 🇸🇬 SG | VMESS | @outlinereleasedkey #1, 🇽🇽 XX | VMESS | @proxy48 #1, 🇨🇭 CH | VMESS | @v2ray_collector #1, 🇫🇷 FR | VMESS | @v2ray_collector #1, 🇰🇷 KR | VMESS | @v2ray_free_conf #1
+PSG-FALLBACK = fallback, 🇩🇪 DE | VMESS | @khoneproxy #1, 🇩🇪 DE | VMESS | @khoneproxy #2, 🇩🇪 DE | VMESS | @khoneproxy #3, 🇸🇬 SG | VMESS | @outlinereleasedkey #1, 🇽🇽 XX | VMESS | @proxy48 #1, 🇨🇭 CH | VMESS | @v2ray_collector #1, 🇫🇷 FR | VMESS | @v2ray_collector #1, 🇰🇷 KR | VMESS | @v2ray_free_conf #1
 
 [Rule]
 GEOIP,IR,DIRECT
