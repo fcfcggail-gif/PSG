@@ -77,7 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇸🇰 SK | VLESS | @v2rayopen #1"
+        "🇧🇷 BR | VLESS | @v2raych #1",
+        "🇧🇷 BR | VLESS | @vmesskhodam #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇸🇰 SK | VLESS | @v2rayopen #1"
+        "🇧🇷 BR | VLESS | @v2raych #1",
+        "🇧🇷 BR | VLESS | @vmesskhodam #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,11 +103,33 @@
       "type": "direct"
     },
     {
-      "tag": "🇸🇰 SK | VLESS | @v2rayopen #1",
+      "tag": "🇧🇷 BR | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "196.245.153.111",
-      "server_port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "server": "179.253.160.59",
+      "server_port": 8443,
+      "uuid": "eba1353a-e926-476d-b92b-5370f85467be",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇧🇷 BR | VLESS | @vmesskhodam #1",
+      "type": "vless",
+      "server": "179.253.160.59",
+      "server_port": 8443,
+      "uuid": "eba1353a-e926-476d-b92b-5370f85467be",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
