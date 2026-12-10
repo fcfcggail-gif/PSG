@@ -90,7 +90,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇫🇮 FI | SS | @orange_vpns #1"
+        "🇫🇮 FI | VLESS | @bored_vpn #1",
+        "🇫🇮 FI | SS | @orange_vpns #1",
+        "🇫🇮 FI | VLESS | @v2raych #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +100,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇫🇮 FI | SS | @orange_vpns #1"
+        "🇫🇮 FI | VLESS | @bored_vpn #1",
+        "🇫🇮 FI | SS | @orange_vpns #1",
+        "🇫🇮 FI | VLESS | @v2raych #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,12 +114,56 @@
       "type": "direct"
     },
     {
+      "tag": "🇫🇮 FI | VLESS | @bored_vpn #1",
+      "type": "vless",
+      "server": "144.31.150.19",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
       "tag": "🇫🇮 FI | SS | @orange_vpns #1",
       "type": "shadowsocks",
       "server": "ssospsll.rovfelo.ir",
       "server_port": 58413,
       "method": "MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206UWUyaldYZlRjViszV2p1RHA1NWhPUT09OmlQd2h1VW5mdmVnZTEwMHRROWMxNFE9PQ==",
       "password": null
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "144.31.150.19",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇮🇹 IT | VLESS | @v2ray_collector #1", "server": "57.131.38.163", "port": 2053, "type": "vless", "skip-cert-verify": true, "uuid": "06184d34-c8c0-403b-9df7-f5cbd865650f", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇮🇹 IT | VLESS | @NamiraConfigs #1", "server": "bl3-mwscloud.msemse.ru", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "bl3-mwscloud.msemse.ru", "reality-opts": {"public-key": "yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM", "short-id": "bf1e9d96359b4450"}}
+  - {"name": "🇮🇹 IT | VLESS | @NamiraConfigs #2", "server": "bl2-mwscloud.msemse.ru", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "bl2-mwscloud.msemse.ru", "reality-opts": {"public-key": "0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4", "short-id": "165392389d994467"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇮🇹 IT | VLESS | @v2ray_collector #1'
+      - '🇮🇹 IT | VLESS | @NamiraConfigs #1'
+      - '🇮🇹 IT | VLESS | @NamiraConfigs #2'
 
   - name: 🌍 Global Media
     type: select

@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇨🇾 CY | VLESS | @v2raych #1"
+        "🇨🇾 CY | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇨🇾 CY | VLESS | @v2raych #1"
+        "🇨🇾 CY | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,23 +110,24 @@
       "type": "direct"
     },
     {
-      "tag": "🇨🇾 CY | VLESS | @v2raych #1",
+      "tag": "🇨🇾 CY | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "132.243.242.40",
+      "server": "132.243.242.115",
       "server_port": 9543,
       "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
       "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "storage.yandexcloud.net",
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
-          "public_key": "",
-          "short_id": "",
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf",
           "enabled": true
         }
       }

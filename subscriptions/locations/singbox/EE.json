@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgSUU=
+//profile-title: base64:UFNHIHwgRUU=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇪 IE | SS | @bored_vpn #1"
+        "🇪🇪 EE | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇪 IE | SS | @bored_vpn #1"
+        "🇪🇪 EE | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,12 +110,27 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇪 IE | SS | @bored_vpn #1",
-      "type": "shadowsocks",
-      "server": "40.112.65.152",
+      "tag": "🇪🇪 EE | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "188.255.236.75",
       "server_port": 443,
-      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4a0dnWWNjVEo4bmd3TkFn",
-      "password": null
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "escloud.msemse.ru",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "public_key": "Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg",
+          "short_id": "1ef6fb49",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {
