@@ -76,17 +76,14 @@
     {
       "outbounds": [
         "auto",
-        "direct",
-        "🇪🇪 EE | VLESS | @NamiraConfigs #1"
+        "direct"
       ],
       "tag": "proxy",
       "type": "selector"
     },
     {
       "interval": "10m",
-      "outbounds": [
-        "🇪🇪 EE | VLESS | @NamiraConfigs #1"
-      ],
+      "outbounds": [],
       "tag": "auto",
       "tolerance": 50,
       "type": "urltest",
@@ -99,29 +96,6 @@
     {
       "tag": "bypass",
       "type": "direct"
-    },
-    {
-      "tag": "🇪🇪 EE | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "188.255.236.75",
-      "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "escloud.msemse.ru",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "public_key": "Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg",
-          "short_id": "1ef6fb49",
-          "enabled": true
-        }
-      }
     }
   ],
   "route": {

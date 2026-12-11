@@ -77,6 +77,7 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇧🇷 BR | VLESS | @v2ray_free_conf #1",
         "🇧🇷 BR | VLESS | @vmesskhodam #1",
         "🇧🇷 BR | VMESS | @vpn_ioss #1"
       ],
@@ -86,6 +87,7 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇧🇷 BR | VLESS | @v2ray_free_conf #1",
         "🇧🇷 BR | VLESS | @vmesskhodam #1",
         "🇧🇷 BR | VMESS | @vpn_ioss #1"
       ],
@@ -101,6 +103,28 @@
     {
       "tag": "bypass",
       "type": "direct"
+    },
+    {
+      "tag": "🇧🇷 BR | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "179.253.160.59",
+      "server_port": 8443,
+      "uuid": "eba1353a-e926-476d-b92b-5370f85467be",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇧🇷 BR | VLESS | @vmesskhodam #1",

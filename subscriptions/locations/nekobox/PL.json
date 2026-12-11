@@ -78,7 +78,7 @@
         "auto",
         "direct",
         "🇵🇱 PL | SS | @hope_net #1",
-        "🇵🇱 PL | VLESS | @v2raych #1"
+        "🇵🇱 PL | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,7 +87,7 @@
       "interval": "10m",
       "outbounds": [
         "🇵🇱 PL | SS | @hope_net #1",
-        "🇵🇱 PL | VLESS | @v2raych #1"
+        "🇵🇱 PL | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -111,12 +111,30 @@
       "password": null
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @v2raych #1",
+      "tag": "🇵🇱 PL | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "81.90.17.116",
+      "server": "leviko-pl7691.shopingggg.ir",
       "server_port": 777,
       "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
-      "packet_encoding": "xudp"
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "it.nvidia.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU",
+          "short_id": "8a0cce76",
+          "enabled": true
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
     }
   ],
   "route": {

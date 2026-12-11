@@ -24,6 +24,7 @@ dns:
 
 proxies: 
   - {"name": "🇨🇭 CH | VLESS | @filtershekan_channel #1", "server": "prvtch.titun.su", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "90157e25-cee1-4217-921e-91f300bc1a24", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇨🇭 CH | VLESS | @v2ray_free_conf #1", "server": "82.22.36.16", "port": 2053, "type": "vless", "skip-cert-verify": true, "uuid": "b5bf9485-f066-448d-afb6-ad4a003573cd", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,6 +39,7 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇨🇭 CH | VLESS | @filtershekan_channel #1'
+      - '🇨🇭 CH | VLESS | @v2ray_free_conf #1'
 
   - name: 🌍 Global Media
     type: select

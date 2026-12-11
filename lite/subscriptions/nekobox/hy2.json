@@ -77,8 +77,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇹 IT | VLESS | @NamiraConfigs #1",
-        "🇮🇹 IT | VLESS | @NamiraConfigs #2"
+        "همکاری_ملی",
+        "جاویدشاه",
+        "KingRezaPahlavi"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -86,8 +87,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇹 IT | VLESS | @NamiraConfigs #1",
-        "🇮🇹 IT | VLESS | @NamiraConfigs #2"
+        "همکاری_ملی",
+        "جاویدشاه",
+        "KingRezaPahlavi"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -103,48 +105,74 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇹 IT | VLESS | @NamiraConfigs #1",
+      "tag": "همکاری_ملی",
       "type": "vless",
-      "server": "bl3-mwscloud.msemse.ru",
+      "server": "127.0.0.1",
       "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "uuid": "00000000-0000-0000-0000-000000000000",
       "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bl3-mwscloud.msemse.ru",
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "public_key": "yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM",
-          "short_id": "bf1e9d96359b4450",
-          "enabled": true
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "",
+        "headers": {
+          "Host": ""
         }
       }
     },
     {
-      "tag": "🇮🇹 IT | VLESS | @NamiraConfigs #2",
+      "tag": "جاویدشاه",
       "type": "vless",
-      "server": "bl2-mwscloud.msemse.ru",
+      "server": "127.0.0.1",
       "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "uuid": "00000000-0000-0000-0000-000000000000",
       "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bl2-mwscloud.msemse.ru",
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "public_key": "0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4",
-          "short_id": "165392389d994467",
-          "enabled": true
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "KingRezaPahlavi",
+      "type": "vless",
+      "server": "127.0.0.1",
+      "server_port": 443,
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "",
+        "headers": {
+          "Host": ""
         }
       }
     }
