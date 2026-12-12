@@ -78,6 +78,8 @@
         "auto",
         "direct",
         "🇮🇪 IE | SS | @free1_vpn #1",
+        "🇮🇪 IE | SS | @mehrosaboran #1",
+        "🇮🇪 IE | VLESS | @nofiltering2 #1",
         "🇮🇪 IE | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
@@ -87,6 +89,8 @@
       "interval": "10m",
       "outbounds": [
         "🇮🇪 IE | SS | @free1_vpn #1",
+        "🇮🇪 IE | SS | @mehrosaboran #1",
+        "🇮🇪 IE | VLESS | @nofiltering2 #1",
         "🇮🇪 IE | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
@@ -111,12 +115,43 @@
       "password": null
     },
     {
-      "tag": "🇮🇪 IE | VLESS | @v2ray_free_conf #1",
+      "tag": "🇮🇪 IE | SS | @mehrosaboran #1",
+      "type": "shadowsocks",
+      "server": "54.194.37.36",
+      "server_port": 443,
+      "method": "MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=",
+      "password": null
+    },
+    {
+      "tag": "🇮🇪 IE | VLESS | @nofiltering2 #1",
       "type": "vless",
       "server": "zibanabz.jonsonvip.ir",
       "server_port": 3939,
+      "uuid": "28148d85-ca5a-4068-b3f4-25300ef37f7a",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "🇮🇪 IE | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "leviko-de3103.shopingggg.ir",
+      "server_port": 3939,
       "uuid": "0504538a-5bae-48f0-961c-122408c91595",
-      "packet_encoding": "xudp"
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

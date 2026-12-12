@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇫🇷 FR | VMESS | @outlinereleasedkey #1", "server": "46.105.222.156", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇱🇻 LV | VLESS | @outlinereleasedkey #1", "server": "91.108.189.10", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81", "network": "grpc", "tls": false, "udp": true, "client-fingerprint": "chrome", "grpc-opts": {"grpc-service-name": ""}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇫🇷 FR | VMESS | @outlinereleasedkey #1'
+      - '🇱🇻 LV | VLESS | @outlinereleasedkey #1'
 
   - name: 🌍 Global Media
     type: select
