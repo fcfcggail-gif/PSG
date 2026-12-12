@@ -90,9 +90,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇫🇮 FI | VLESS | @bored_vpn #1",
-        "🇫🇮 FI | SS | @orange_vpns #1",
-        "🇫🇮 FI | VLESS | @v2ray_collector #1"
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
+        "🇫🇮 FI | VLESS | @v2ray_collector #1",
+        "🇫🇮 FI | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -100,9 +100,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇫🇮 FI | VLESS | @bored_vpn #1",
-        "🇫🇮 FI | SS | @orange_vpns #1",
-        "🇫🇮 FI | VLESS | @v2ray_collector #1"
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
+        "🇫🇮 FI | VLESS | @v2ray_collector #1",
+        "🇫🇮 FI | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -114,34 +114,12 @@
       "type": "direct"
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @bored_vpn #1",
+      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
       "type": "vless",
-      "server": "144.31.150.19",
-      "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 FI | SS | @orange_vpns #1",
-      "type": "shadowsocks",
-      "server": "ssospsll.rovfelo.ir",
-      "server_port": 58413,
-      "method": "MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206UWUyaldYZlRjViszV2p1RHA1NWhPUT09OmlQd2h1VW5mdmVnZTEwMHRROWMxNFE9PQ==",
-      "password": null
+      "server": "109.122.195.183",
+      "server_port": 25565,
+      "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇫🇮 FI | VLESS | @v2ray_collector #1",
@@ -150,6 +128,23 @@
       "server_port": 8009,
       "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
       "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "static.205.186.109.65.clients.your-server.de",
+      "server_port": 443,
+      "uuid": "920c9ab5-25ea-4840-8c18-00f307180ef4",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.205.186.109.65.clients.your-server.de",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {

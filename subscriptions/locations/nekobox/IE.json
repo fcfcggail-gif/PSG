@@ -77,10 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "همکاری_ملی",
-        "جاویدشاه",
-        "KingRezaPahlavi",
-        "🇫🇮 FI | SS | @orange_vpns #1"
+        "🇮🇪 IE | SS | @free1_vpn #1",
+        "🇮🇪 IE | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -88,10 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "همکاری_ملی",
-        "جاویدشاه",
-        "KingRezaPahlavi",
-        "🇫🇮 FI | SS | @orange_vpns #1"
+        "🇮🇪 IE | SS | @free1_vpn #1",
+        "🇮🇪 IE | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -107,84 +103,20 @@
       "type": "direct"
     },
     {
-      "tag": "همکاری_ملی",
-      "type": "vless",
-      "server": "127.0.0.1",
-      "server_port": 443,
-      "uuid": "00000000-0000-0000-0000-000000000000",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": ""
-        }
-      }
-    },
-    {
-      "tag": "جاویدشاه",
-      "type": "vless",
-      "server": "127.0.0.1",
-      "server_port": 443,
-      "uuid": "00000000-0000-0000-0000-000000000000",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": ""
-        }
-      }
-    },
-    {
-      "tag": "KingRezaPahlavi",
-      "type": "vless",
-      "server": "127.0.0.1",
-      "server_port": 443,
-      "uuid": "00000000-0000-0000-0000-000000000000",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": ""
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 FI | SS | @orange_vpns #1",
+      "tag": "🇮🇪 IE | SS | @free1_vpn #1",
       "type": "shadowsocks",
-      "server": "ssospsll.rovfelo.ir",
-      "server_port": 58413,
-      "method": "MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206UWUyaldYZlRjViszV2p1RHA1NWhPUT09OmlQd2h1VW5mdmVnZTEwMHRROWMxNFE9PQ==",
+      "server": "34.241.13.130",
+      "server_port": 443,
+      "method": "MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=",
       "password": null
+    },
+    {
+      "tag": "🇮🇪 IE | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "zibanabz.jonsonvip.ir",
+      "server_port": 3939,
+      "uuid": "0504538a-5bae-48f0-961c-122408c91595",
+      "packet_encoding": "xudp"
     }
   ],
   "route": {

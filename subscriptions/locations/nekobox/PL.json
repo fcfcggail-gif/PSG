@@ -77,8 +77,10 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇵🇱 PL | VLESS | @bored_vpn #1",
         "🇵🇱 PL | SS | @hope_net #1",
-        "🇵🇱 PL | VLESS | @NamiraConfigs #1"
+        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
+        "🇵🇱 PL | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -86,8 +88,10 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇵🇱 PL | VLESS | @bored_vpn #1",
         "🇵🇱 PL | SS | @hope_net #1",
-        "🇵🇱 PL | VLESS | @NamiraConfigs #1"
+        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
+        "🇵🇱 PL | VLESS | @vmesc #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -103,6 +107,23 @@
       "type": "direct"
     },
     {
+      "tag": "🇵🇱 PL | VLESS | @bored_vpn #1",
+      "type": "vless",
+      "server": "144.31.171.12",
+      "server_port": 443,
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇵🇱 PL | SS | @hope_net #1",
       "type": "shadowsocks",
       "server": "217.30.10.44",
@@ -111,30 +132,29 @@
       "password": null
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @NamiraConfigs #1",
+      "tag": "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
       "type": "vless",
-      "server": "leviko-pl7691.shopingggg.ir",
-      "server_port": 777,
-      "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
+      "server": "144.31.171.12",
+      "server_port": 443,
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "it.nvidia.com",
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU",
-          "short_id": "8a0cce76",
-          "enabled": true
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": ""
       }
+    },
+    {
+      "tag": "🇵🇱 PL | VLESS | @vmesc #1",
+      "type": "vless",
+      "server": "81.90.17.116",
+      "server_port": 777,
+      "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
+      "packet_encoding": "xudp"
     }
   ],
   "route": {
