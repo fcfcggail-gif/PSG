@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇰🇷 KR | VLESS | @v2raych #1", "server": "43.155.208.90", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "21096a6d-88df-49c7-8882-d09e73b4da95", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇰🇿 KZ | VLESS | @vmesc #1", "server": "196.198.111.251", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇰🇿 KZ | VLESS | @vpn_ioss #1", "server": "196.198.111.222", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇰🇷 KR | VLESS | @v2raych #1'
+      - '🇰🇿 KZ | VLESS | @vmesc #1'
+      - '🇰🇿 KZ | VLESS | @vpn_ioss #1'
 
   - name: 🌍 Global Media
     type: select
