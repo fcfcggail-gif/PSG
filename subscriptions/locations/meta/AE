@@ -24,6 +24,7 @@ dns:
 
 proxies: 
   - {"name": "🇦🇪 AE | VLESS | @kafing_2 #1", "server": "94.140.0.74", "port": 2087, "type": "vless", "skip-cert-verify": true, "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇦🇪 AE | VLESS | @vmesc #1", "server": "140.225.208.61", "port": 11443, "type": "vless", "skip-cert-verify": true, "uuid": "6d7efa49-4c6f-4fae-8e66-2f37749f18b1", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,6 +39,7 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇦🇪 AE | VLESS | @kafing_2 #1'
+      - '🇦🇪 AE | VLESS | @vmesc #1'
 
   - name: 🌍 Global Media
     type: select

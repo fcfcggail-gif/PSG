@@ -23,8 +23,14 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇫🇮 FI | VLESS | @bored_vpn #1", "server": "static.242.245.109.65.clients.your-server.de", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "b9a30fe0-226e-4443-a9d4-4a9f07a8e4ae", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇫🇮 FI | VLESS | @v2ray_collector #1", "server": "77.83.247.149", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1", "server": "65.109.182.74", "port": 8585, "type": "vless", "skip-cert-verify": true, "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇮 FI | VLESS | @orange_vpns #1", "server": "65.109.182.74", "port": 8585, "type": "vless", "skip-cert-verify": true, "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇮 FI | VLESS | @outline_ir #1", "server": "65.109.182.74", "port": 8585, "type": "vless", "skip-cert-verify": true, "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇮 FI | VLESS | @outlinereleasedkey #1", "server": "77.83.247.149", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇫🇮 FI | TROJAN | @v2ray_collector #1", "server": "132.243.223.7", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U"}
+  - {"name": "🇫🇮 FI | TROJAN | @v2ray_collector #2", "server": "132.243.223.7", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U"}
+  - {"name": "🇫🇮 FI | VLESS | @v2ray_collector #1", "server": "196.196.203.58", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "a7db48c8-f072-4dac-ac17-32eb6f04d11d", "network": "xhttp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇮 FI | VLESS | @vmesc #1", "server": "92.242.165.83", "port": 7823, "type": "vless", "skip-cert-verify": true, "uuid": "c0e3fd35-24cb-45c7-9526-868ec9916108", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
   - {"name": "🇫🇮 FI | VLESS | @vmesskhodam #1", "server": "144.31.150.19", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
@@ -39,8 +45,14 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇫🇮 FI | VLESS | @bored_vpn #1'
+      - '🇫🇮 FI | VLESS | @mtproxy22_v2ray #1'
+      - '🇫🇮 FI | VLESS | @orange_vpns #1'
+      - '🇫🇮 FI | VLESS | @outline_ir #1'
+      - '🇫🇮 FI | VLESS | @outlinereleasedkey #1'
+      - '🇫🇮 FI | TROJAN | @v2ray_collector #1'
+      - '🇫🇮 FI | TROJAN | @v2ray_collector #2'
       - '🇫🇮 FI | VLESS | @v2ray_collector #1'
+      - '🇫🇮 FI | VLESS | @vmesc #1'
       - '🇫🇮 FI | VLESS | @vmesskhodam #1'
 
   - name: 🌍 Global Media

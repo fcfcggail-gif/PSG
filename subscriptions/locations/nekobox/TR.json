@@ -77,9 +77,11 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇹🇷 TR | VLESS | @bored_vpn #1",
         "🇹🇷 TR | VMESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
         "🇹🇷 TR | VLESS | @v2raytg #1",
-        "🇹🇷 TR | VLESS | @NamiraConfigs #1"
+        "🇹🇷 TR | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,9 +89,11 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇹🇷 TR | VLESS | @bored_vpn #1",
         "🇹🇷 TR | VMESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
         "🇹🇷 TR | VLESS | @v2raytg #1",
-        "🇹🇷 TR | VLESS | @NamiraConfigs #1"
+        "🇹🇷 TR | VLESS | @vmesc #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -105,6 +109,14 @@
       "type": "direct"
     },
     {
+      "tag": "🇹🇷 TR | VLESS | @bored_vpn #1",
+      "type": "vless",
+      "server": "pl9.h1cloud.net",
+      "server_port": 25945,
+      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇹🇷 TR | VMESS | @orange_vpns #1",
       "type": "vmess",
       "server": "155.103.70.195",
@@ -112,6 +124,28 @@
       "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
       "security": "auto",
       "alter_id": 0
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1",
+      "type": "vless",
+      "server": "188.132.174.106",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇹🇷 TR | VLESS | @v2raytg #1",
@@ -122,27 +156,12 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @NamiraConfigs #1",
+      "tag": "🇹🇷 TR | VLESS | @vmesc #1",
       "type": "vless",
-      "server": "opdhly.salamatradio.net",
-      "server_port": 443,
-      "uuid": "523ce961-f689-401b-b00f-3527dbd296a0",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "addons.mozilla.org",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "7-zzxpMNgtLd8Q1pO2nNlncfEi3SZssv5Co1geCu_x0",
-          "short_id": "b9efe110be803f58",
-          "enabled": true
-        }
-      }
+      "server": "pl9.h1cloud.net",
+      "server_port": 25945,
+      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
+      "packet_encoding": "xudp"
     }
   ],
   "route": {

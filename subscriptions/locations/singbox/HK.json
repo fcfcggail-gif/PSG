@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇭🇰 HK | VLESS | @v2raych #1"
+        "🇭🇰 HK | TROJAN | @v2ray_collector #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇭🇰 HK | VLESS | @v2raych #1"
+        "🇭🇰 HK | TROJAN | @v2ray_collector #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,12 +110,11 @@
       "type": "direct"
     },
     {
-      "tag": "🇭🇰 HK | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "138.249.14.235",
+      "tag": "🇭🇰 HK | TROJAN | @v2ray_collector #1",
+      "type": "trojan",
+      "server": "still-goose.otter826.click",
       "server_port": 443,
-      "uuid": "2b884bbc-5674-4360-a782-62189b5ec314",
-      "packet_encoding": "xudp",
+      "password": "UX82473651",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -123,11 +122,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     }

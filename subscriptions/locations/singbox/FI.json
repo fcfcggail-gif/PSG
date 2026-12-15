@@ -90,9 +90,14 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇫🇮 FI | VLESS | @bored_vpn #1",
+        "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
+        "🇫🇮 FI | VLESS | @orange_vpns #1",
+        "🇫🇮 FI | VLESS | @outline_ir #1",
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
+        "🇫🇮 FI | TROJAN | @v2ray_collector #1",
+        "🇫🇮 FI | TROJAN | @v2ray_collector #2",
         "🇫🇮 FI | VLESS | @v2ray_collector #1",
-        "🇫🇮 FI | SS | @v2ray_free_conf #1",
+        "🇫🇮 FI | VLESS | @vmesc #1",
         "🇫🇮 FI | VLESS | @vmesskhodam #1"
       ],
       "tag": "proxy",
@@ -101,9 +106,14 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇫🇮 FI | VLESS | @bored_vpn #1",
+        "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
+        "🇫🇮 FI | VLESS | @orange_vpns #1",
+        "🇫🇮 FI | VLESS | @outline_ir #1",
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
+        "🇫🇮 FI | TROJAN | @v2ray_collector #1",
+        "🇫🇮 FI | TROJAN | @v2ray_collector #2",
         "🇫🇮 FI | VLESS | @v2ray_collector #1",
-        "🇫🇮 FI | SS | @v2ray_free_conf #1",
+        "🇫🇮 FI | VLESS | @vmesc #1",
         "🇫🇮 FI | VLESS | @vmesskhodam #1"
       ],
       "tag": "auto",
@@ -116,15 +126,31 @@
       "type": "direct"
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @bored_vpn #1",
+      "tag": "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
       "type": "vless",
-      "server": "static.242.245.109.65.clients.your-server.de",
-      "server_port": 80,
-      "uuid": "b9a30fe0-226e-4443-a9d4-4a9f07a8e4ae",
+      "server": "65.109.182.74",
+      "server_port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @v2ray_collector #1",
+      "tag": "🇫🇮 FI | VLESS | @orange_vpns #1",
+      "type": "vless",
+      "server": "65.109.182.74",
+      "server_port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @outline_ir #1",
+      "type": "vless",
+      "server": "65.109.182.74",
+      "server_port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
       "type": "vless",
       "server": "77.83.247.149",
       "server_port": 443,
@@ -146,12 +172,75 @@
       }
     },
     {
-      "tag": "🇫🇮 FI | SS | @v2ray_free_conf #1",
-      "type": "shadowsocks",
-      "server": "213.176.92.148",
-      "server_port": 40647,
-      "method": "YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=",
-      "password": null
+      "tag": "🇫🇮 FI | TROJAN | @v2ray_collector #1",
+      "type": "trojan",
+      "server": "132.243.223.7",
+      "server_port": 443,
+      "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇮 FI | TROJAN | @v2ray_collector #2",
+      "type": "trojan",
+      "server": "132.243.223.7",
+      "server_port": 443,
+      "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @v2ray_collector #1",
+      "type": "vless",
+      "server": "196.196.203.58",
+      "server_port": 443,
+      "uuid": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @vmesc #1",
+      "type": "vless",
+      "server": "92.242.165.83",
+      "server_port": 7823,
+      "uuid": "c0e3fd35-24cb-45c7-9526-868ec9916108",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇫🇮 FI | VLESS | @vmesskhodam #1",
