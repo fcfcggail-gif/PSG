@@ -79,13 +79,10 @@
         "direct",
         "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
         "🇫🇮 FI | VLESS | @orange_vpns #1",
-        "🇫🇮 FI | VLESS | @outline_ir #1",
-        "🇫🇮 FI | TROJAN | @v2ray_collector #1",
-        "🇫🇮 FI | VLESS | @v2ray_collector #1",
-        "🇫🇮 FI | VLESS | @v2ray_free_conf #1",
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
+        "🇫🇮 FI | VLESS | @vmesc #1",
         "🇫🇮 FI | VLESS | @vmesskhodam #1",
-        "🇫🇮 FI | VLESS | @vpn_ioss #1",
-        "🇫🇮 FI | VLESS | @NamiraConfigs #1"
+        "🇫🇮 FI | VLESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -95,13 +92,10 @@
       "outbounds": [
         "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
         "🇫🇮 FI | VLESS | @orange_vpns #1",
-        "🇫🇮 FI | VLESS | @outline_ir #1",
-        "🇫🇮 FI | TROJAN | @v2ray_collector #1",
-        "🇫🇮 FI | VLESS | @v2ray_collector #1",
-        "🇫🇮 FI | VLESS | @v2ray_free_conf #1",
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
+        "🇫🇮 FI | VLESS | @vmesc #1",
         "🇫🇮 FI | VLESS | @vmesskhodam #1",
-        "🇫🇮 FI | VLESS | @vpn_ioss #1",
-        "🇫🇮 FI | VLESS | @NamiraConfigs #1"
+        "🇫🇮 FI | VLESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -133,35 +127,19 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @outline_ir #1",
+      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
       "type": "vless",
-      "server": "65.109.182.74",
-      "server_port": 8585,
-      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
+      "server": "31.76.30.253",
+      "server_port": 8010,
+      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇫🇮 FI | TROJAN | @v2ray_collector #1",
-      "type": "trojan",
-      "server": "132.243.223.7",
-      "server_port": 443,
-      "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 FI | VLESS | @v2ray_collector #1",
+      "tag": "🇫🇮 FI | VLESS | @vmesc #1",
       "type": "vless",
-      "server": "196.196.203.58",
+      "server": "45.144.53.235",
       "server_port": 443,
-      "uuid": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
+      "uuid": "3a308c69-233d-4f01-95cb-e9a3e394ee5f",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -170,23 +148,11 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 FI | VLESS | @v2ray_free_conf #1",
-      "type": "vless",
-      "server": "196.196.203.58",
-      "server_port": 443,
-      "uuid": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     },
@@ -215,9 +181,9 @@
     {
       "tag": "🇫🇮 FI | VLESS | @vpn_ioss #1",
       "type": "vless",
-      "server": "77.83.247.149",
-      "server_port": 443,
-      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "server": "109.172.54.170",
+      "server_port": 8443,
+      "uuid": "9f195b92-1122-51ce-84de-13f339786fed",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -230,29 +196,6 @@
         "reality": {
           "public_key": "",
           "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 FI | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "5.222.76.101",
-      "server_port": 443,
-      "uuid": "8625c9ef-c3a2-4721-84a1-196a96304e39",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "support69.hotservice.icu",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "public_key": "A9mhYJj8zv39o_9q57D8wd1nVYJhLjFhVCkSqE_U-1E",
-          "short_id": "736f2394",
           "enabled": true
         }
       }

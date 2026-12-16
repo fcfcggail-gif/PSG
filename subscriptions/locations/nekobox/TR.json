@@ -77,14 +77,14 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇹🇷 TR | SS | @free1_vpn #1",
+        "🇹🇷 TR | VLESS | @free1_vpn #1",
         "🇹🇷 TR | VMESS | @orange_vpns #1",
         "🇹🇷 TR | VLESS | @orange_vpns #1",
-        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @outline_ir #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
         "🇹🇷 TR | VLESS | @v2rayprotocol #1",
         "🇹🇷 TR | VLESS | @v2raytg #1",
-        "🇹🇷 TR | VLESS | @vmesc #1"
+        "🇹🇷 TR | VLESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -92,14 +92,14 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇹🇷 TR | SS | @free1_vpn #1",
+        "🇹🇷 TR | VLESS | @free1_vpn #1",
         "🇹🇷 TR | VMESS | @orange_vpns #1",
         "🇹🇷 TR | VLESS | @orange_vpns #1",
-        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @outline_ir #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
         "🇹🇷 TR | VLESS | @v2rayprotocol #1",
         "🇹🇷 TR | VLESS | @v2raytg #1",
-        "🇹🇷 TR | VLESS | @vmesc #1"
+        "🇹🇷 TR | VLESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -115,12 +115,12 @@
       "type": "direct"
     },
     {
-      "tag": "🇹🇷 TR | SS | @free1_vpn #1",
-      "type": "shadowsocks",
+      "tag": "🇹🇷 TR | VLESS | @free1_vpn #1",
+      "type": "vless",
       "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
-      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA==",
-      "password": null
+      "server_port": 8443,
+      "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇹🇷 TR | VMESS | @orange_vpns #1",
@@ -154,11 +154,11 @@
       }
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @v2raych #1",
+      "tag": "🇹🇷 TR | VLESS | @outline_ir #1",
       "type": "vless",
-      "server": "trn19.mobileemdad.top",
+      "server": "sawyers-debrief.sports-streams.org",
       "server_port": 443,
-      "uuid": "3cee11b7-3db6-46f6-9715-380fa84cda61",
+      "uuid": "b9ab769a-f52a-4b95-bda7-5bdc81d16f48",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -214,9 +214,9 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @vmesc #1",
+      "tag": "🇹🇷 TR | VLESS | @vpn_ioss #1",
       "type": "vless",
-      "server": "pl9.h1cloud.net",
+      "server": "153.52.92.13",
       "server_port": 25945,
       "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
       "packet_encoding": "xudp"

@@ -77,10 +77,10 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇨🇭 CH | SS | @free1_vpn #1",
         "🇨🇭 CH | SS | @netfreedom0 #1",
+        "🇨🇭 CH | SS | @outlinereleasedkey #1",
         "🇨🇭 CH | VLESS | @v2ray_collector #1",
-        "🇨🇭 CH | VLESS | @v2ray_free_conf #1"
+        "🇨🇭 CH | VLESS | @v2raych #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -88,10 +88,10 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇨🇭 CH | SS | @free1_vpn #1",
         "🇨🇭 CH | SS | @netfreedom0 #1",
+        "🇨🇭 CH | SS | @outlinereleasedkey #1",
         "🇨🇭 CH | VLESS | @v2ray_collector #1",
-        "🇨🇭 CH | VLESS | @v2ray_free_conf #1"
+        "🇨🇭 CH | VLESS | @v2raych #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -107,14 +107,6 @@
       "type": "direct"
     },
     {
-      "tag": "🇨🇭 CH | SS | @free1_vpn #1",
-      "type": "shadowsocks",
-      "server": "23.166.88.127",
-      "server_port": 19999,
-      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
-      "password": null
-    },
-    {
       "tag": "🇨🇭 CH | SS | @netfreedom0 #1",
       "type": "shadowsocks",
       "server": "79.127.184.75",
@@ -123,19 +115,36 @@
       "password": null
     },
     {
-      "tag": "🇨🇭 CH | VLESS | @v2ray_collector #1",
-      "type": "vless",
-      "server": "143.246.202.102",
-      "server_port": 8010,
-      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
-      "packet_encoding": "xudp"
+      "tag": "🇨🇭 CH | SS | @outlinereleasedkey #1",
+      "type": "shadowsocks",
+      "server": "23.166.88.127",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
     },
     {
-      "tag": "🇨🇭 CH | VLESS | @v2ray_free_conf #1",
+      "tag": "🇨🇭 CH | VLESS | @v2ray_collector #1",
       "type": "vless",
-      "server": "138.124.249.238",
-      "server_port": 48207,
-      "uuid": "784c9548-434a-4412-979f-08f73f2c61c4",
+      "server": "185.103.164.69",
+      "server_port": 8010,
+      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇨🇭 CH | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "178.83.209.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

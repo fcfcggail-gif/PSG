@@ -77,10 +77,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "همکاری_ملی",
-        "جاویدشاه",
-        "KingRezaPahlavi",
-        "🇹🇷 TR | SS | @free1_vpn #1"
+        "🇪🇪 EE | VLESS | @mehrosaboran #1",
+        "🇪🇪 EE | VLESS | @netfreedom0 #1",
+        "🇪🇪 EE | VLESS | @outline_ir #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -88,10 +87,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "همکاری_ملی",
-        "جاویدشاه",
-        "KingRezaPahlavi",
-        "🇹🇷 TR | SS | @free1_vpn #1"
+        "🇪🇪 EE | VLESS | @mehrosaboran #1",
+        "🇪🇪 EE | VLESS | @netfreedom0 #1",
+        "🇪🇪 EE | VLESS | @outline_ir #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -107,11 +105,11 @@
       "type": "direct"
     },
     {
-      "tag": "همکاری_ملی",
+      "tag": "🇪🇪 EE | VLESS | @mehrosaboran #1",
       "type": "vless",
-      "server": "127.0.0.1",
-      "server_port": 443,
-      "uuid": "00000000-0000-0000-0000-000000000000",
+      "server": "141.0.187.4",
+      "server_port": 11443,
+      "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -120,22 +118,20 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": ""
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     },
     {
-      "tag": "جاویدشاه",
+      "tag": "🇪🇪 EE | VLESS | @netfreedom0 #1",
       "type": "vless",
-      "server": "127.0.0.1",
+      "server": "77.239.126.156",
       "server_port": 443,
-      "uuid": "00000000-0000-0000-0000-000000000000",
+      "uuid": "dab82fd3-2ca5-4379-bf52-28aff793c106",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -144,22 +140,20 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": ""
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     },
     {
-      "tag": "KingRezaPahlavi",
+      "tag": "🇪🇪 EE | VLESS | @outline_ir #1",
       "type": "vless",
-      "server": "127.0.0.1",
-      "server_port": 443,
-      "uuid": "00000000-0000-0000-0000-000000000000",
+      "server": "141.0.187.4",
+      "server_port": 11443,
+      "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -168,23 +162,13 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": ""
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
-    },
-    {
-      "tag": "🇹🇷 TR | SS | @free1_vpn #1",
-      "type": "shadowsocks",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
-      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA==",
-      "password": null
     }
   ],
   "route": {

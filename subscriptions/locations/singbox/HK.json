@@ -90,7 +90,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇭🇰 HK | TROJAN | @v2ray_collector #1"
+        "🇭🇰 HK | TROJAN | @outlinereleasedkey #1",
+        "🇭🇰 HK | TROJAN | @v2ray_collector #1",
+        "🇭🇰 HK | VLESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +100,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇭🇰 HK | TROJAN | @v2ray_collector #1"
+        "🇭🇰 HK | TROJAN | @outlinereleasedkey #1",
+        "🇭🇰 HK | TROJAN | @v2ray_collector #1",
+        "🇭🇰 HK | VLESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -108,6 +112,22 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇭🇰 HK | TROJAN | @outlinereleasedkey #1",
+      "type": "trojan",
+      "server": "peaceful-lamprey.otter826.click",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇭🇰 HK | TROJAN | @v2ray_collector #1",
@@ -122,6 +142,28 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰 HK | VLESS | @vpn_ioss #1",
+      "type": "vless",
+      "server": "fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com",
+      "server_port": 22612,
+      "uuid": "874c5e39-3a9d-44c4-bc3e-8425e798adc8",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     }

@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇸🇨 SC | TROJAN | @outline_ir #1", "server": "t21.emnode.top", "port": 8773, "type": "trojan", "skip-cert-verify": false, "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"}
+  - {"name": "🇯🇵 JP | VMESS | @v2raych #1", "server": "172.111.146.64", "port": 80, "type": "vmess", "skip-cert-verify": true, "uuid": "05b8c783-7f59-47f9-9923-06a465679f6a", "alterId": 0, "cipher": "auto", "network": "ws", "tls": false, "ws-opts": {"path": "/vmess/", "headers": {"Host": "172.111.146.64"}}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇸🇨 SC | TROJAN | @outline_ir #1'
+      - '🇯🇵 JP | VMESS | @v2raych #1'
 
   - name: 🌍 Global Media
     type: select
