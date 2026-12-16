@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇵🇱 PL | VLESS | @NamiraConfigs #1"
+        "🇵🇱 PL | VLESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇵🇱 PL | VLESS | @NamiraConfigs #1"
+        "🇵🇱 PL | VLESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,12 +110,21 @@
       "type": "direct"
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @NamiraConfigs #1",
+      "tag": "🇵🇱 PL | VLESS | @vpn_ioss #1",
       "type": "vless",
-      "server": "31.77.75.78.sslip.io",
-      "server_port": 2053,
-      "uuid": "55eb34d8-5d1a-4417-9ef8-93d7afdbf721",
-      "packet_encoding": "xudp"
+      "server": "144.31.171.20",
+      "server_port": 443,
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {
