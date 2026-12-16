@@ -101,19 +101,17 @@
         "🇸🇪 SE | VLESS | @kurd_v2ray #2",
         "🇸🇪 SE | VLESS | @kurd_v2ray #3",
         "🇸🇪 SE | VLESS | @minovpnch #1",
-        "🇸🇪 SE | VLESS | @outline_ir #1",
+        "🇸🇪 SE | VMESS | @outlinereleasedkey #1",
         "🇸🇪 SE | VLESS | @realvpnmaster #1",
         "🇸🇪 SE | VLESS | @realvpnmaster #2",
         "🇸🇪 SE | VLESS | @realvpnmaster #3",
         "🇸🇪 SE | VLESS | @realvpnmaster #4",
         "🇸🇪 SE | VLESS | @realvpnmaster #5",
-        "🇸🇪 SE | VLESS | @realvpnmaster #6",
         "🇸🇪 SE | VLESS | @serverv2ray00 #1",
         "🇸🇪 SE | VLESS | @v2logy #1",
         "🇸🇪 SE | VLESS | @v2logy #2",
         "🇸🇪 SE | VLESS | @v2logy #3",
-        "🇸🇪 SE | TUIC | @vipv2rey #1",
-        "🇸🇪 SE | VLESS | @vmesskhodam #1"
+        "🇸🇪 SE | TUIC | @vipv2rey #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -132,19 +130,17 @@
         "🇸🇪 SE | VLESS | @kurd_v2ray #2",
         "🇸🇪 SE | VLESS | @kurd_v2ray #3",
         "🇸🇪 SE | VLESS | @minovpnch #1",
-        "🇸🇪 SE | VLESS | @outline_ir #1",
+        "🇸🇪 SE | VMESS | @outlinereleasedkey #1",
         "🇸🇪 SE | VLESS | @realvpnmaster #1",
         "🇸🇪 SE | VLESS | @realvpnmaster #2",
         "🇸🇪 SE | VLESS | @realvpnmaster #3",
         "🇸🇪 SE | VLESS | @realvpnmaster #4",
         "🇸🇪 SE | VLESS | @realvpnmaster #5",
-        "🇸🇪 SE | VLESS | @realvpnmaster #6",
         "🇸🇪 SE | VLESS | @serverv2ray00 #1",
         "🇸🇪 SE | VLESS | @v2logy #1",
         "🇸🇪 SE | VLESS | @v2logy #2",
         "🇸🇪 SE | VLESS | @v2logy #3",
-        "🇸🇪 SE | TUIC | @vipv2rey #1",
-        "🇸🇪 SE | VLESS | @vmesskhodam #1"
+        "🇸🇪 SE | TUIC | @vipv2rey #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -307,24 +303,20 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇸🇪 SE | VLESS | @outline_ir #1",
-      "type": "vless",
-      "server": "fngpya-se.happy-cozy.com",
-      "server_port": 443,
-      "uuid": "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928",
-      "packet_encoding": "xudp",
+      "tag": "🇸🇪 SE | VMESS | @outlinereleasedkey #1",
+      "type": "vmess",
+      "server": "62.93.166.184",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     },
@@ -366,14 +358,6 @@
       "server": "185.146.173.185",
       "server_port": 2095,
       "uuid": "5c7d90fe-f7d5-40bf-bfca-7726d5e44786",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇸🇪 SE | VLESS | @realvpnmaster #6",
-      "type": "vless",
-      "server": "185.146.173.58",
-      "server_port": 80,
-      "uuid": "737f891d-b01b-4628-9171-3340aa26ee01",
       "packet_encoding": "xudp"
     },
     {
@@ -422,23 +406,6 @@
         "server_name": "",
         "insecure": false,
         "alpn": null
-      }
-    },
-    {
-      "tag": "🇸🇪 SE | VLESS | @vmesskhodam #1",
-      "type": "vless",
-      "server": "51.21.127.61",
-      "server_port": 443,
-      "uuid": "59dcf86b-3174-4ea4-83a3-307b618554d2",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
       }
     }
   ],

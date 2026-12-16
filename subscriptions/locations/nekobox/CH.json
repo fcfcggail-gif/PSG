@@ -79,9 +79,8 @@
         "direct",
         "🇨🇭 CH | SS | @free1_vpn #1",
         "🇨🇭 CH | SS | @netfreedom0 #1",
-        "🇨🇭 CH | VLESS | @orange_vpns #1",
         "🇨🇭 CH | VLESS | @v2ray_collector #1",
-        "🇨🇭 CH | SS | @v2ray_free_conf #1"
+        "🇨🇭 CH | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -91,9 +90,8 @@
       "outbounds": [
         "🇨🇭 CH | SS | @free1_vpn #1",
         "🇨🇭 CH | SS | @netfreedom0 #1",
-        "🇨🇭 CH | VLESS | @orange_vpns #1",
         "🇨🇭 CH | VLESS | @v2ray_collector #1",
-        "🇨🇭 CH | SS | @v2ray_free_conf #1"
+        "🇨🇭 CH | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -125,14 +123,6 @@
       "password": null
     },
     {
-      "tag": "🇨🇭 CH | VLESS | @orange_vpns #1",
-      "type": "vless",
-      "server": "82.22.36.16",
-      "server_port": 2053,
-      "uuid": "b5bf9485-f066-448d-afb6-ad4a003573cd",
-      "packet_encoding": "xudp"
-    },
-    {
       "tag": "🇨🇭 CH | VLESS | @v2ray_collector #1",
       "type": "vless",
       "server": "143.246.202.102",
@@ -141,12 +131,26 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇨🇭 CH | SS | @v2ray_free_conf #1",
-      "type": "shadowsocks",
-      "server": "79.127.184.75",
-      "server_port": 19999,
-      "method": "YXV0bzo=",
-      "password": null
+      "tag": "🇨🇭 CH | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "138.124.249.238",
+      "server_port": 48207,
+      "uuid": "784c9548-434a-4412-979f-08f73f2c61c4",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

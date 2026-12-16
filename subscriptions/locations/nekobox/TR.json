@@ -77,9 +77,12 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇹🇷 TR | VLESS | @bored_vpn #1",
+        "🇹🇷 TR | SS | @free1_vpn #1",
         "🇹🇷 TR | VMESS | @orange_vpns #1",
         "🇹🇷 TR | VLESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+        "🇹🇷 TR | VLESS | @v2rayprotocol #1",
         "🇹🇷 TR | VLESS | @v2raytg #1",
         "🇹🇷 TR | VLESS | @vmesc #1"
       ],
@@ -89,9 +92,12 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇹🇷 TR | VLESS | @bored_vpn #1",
+        "🇹🇷 TR | SS | @free1_vpn #1",
         "🇹🇷 TR | VMESS | @orange_vpns #1",
         "🇹🇷 TR | VLESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+        "🇹🇷 TR | VLESS | @v2rayprotocol #1",
         "🇹🇷 TR | VLESS | @v2raytg #1",
         "🇹🇷 TR | VLESS | @vmesc #1"
       ],
@@ -109,12 +115,12 @@
       "type": "direct"
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @bored_vpn #1",
-      "type": "vless",
-      "server": "pl9.h1cloud.net",
-      "server_port": 25945,
-      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
-      "packet_encoding": "xudp"
+      "tag": "🇹🇷 TR | SS | @free1_vpn #1",
+      "type": "shadowsocks",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA==",
+      "password": null
     },
     {
       "tag": "🇹🇷 TR | VMESS | @orange_vpns #1",
@@ -131,6 +137,58 @@
       "server": "188.132.174.106",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "trn19.mobileemdad.top",
+      "server_port": 443,
+      "uuid": "3cee11b7-3db6-46f6-9715-380fa84cda61",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "411ea31f-a1ba-4a70-9cfc-c59b00a6932d",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2rayprotocol #1",
+      "type": "vless",
+      "server": "tajomk.co.uk",
+      "server_port": 2083,
+      "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
