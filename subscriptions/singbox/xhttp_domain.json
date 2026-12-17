@@ -101,9 +101,10 @@
         "🇮🇷 IR | VLESS | @nofiltering2 #1",
         "🇮🇷 IR | VLESS | @nofiltering2 #2",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
+        "🇬🇪 GE | VLESS | @v2raych #1",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
         "🇮🇷 IR | VLESS | @vmesskhodam #1",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1"
+        "🇦🇲 AM | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -122,9 +123,10 @@
         "🇮🇷 IR | VLESS | @nofiltering2 #1",
         "🇮🇷 IR | VLESS | @nofiltering2 #2",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
+        "🇬🇪 GE | VLESS | @v2raych #1",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
         "🇮🇷 IR | VLESS | @vmesskhodam #1",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1"
+        "🇦🇲 AM | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -317,6 +319,23 @@
       }
     },
     {
+      "tag": "🇬🇪 GE | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "dd44c3x.ge2.silvermoss.top",
+      "server_port": 443,
+      "uuid": "878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
       "type": "vless",
       "server": "sitoman.info",
@@ -342,24 +361,19 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
+      "tag": "🇦🇲 AM | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "xray2.rocket-x0net.com",
-      "server_port": 37225,
-      "uuid": "322aed00-af0a-4598-aa7b-eb856dbb80f3",
+      "server": "es1.efv.me",
+      "server_port": 443,
+      "uuid": "a44e64bc-72fb-41e6-97ac-54ab1b97d7b9",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "weatherunderground.com",
+        "server_name": "es1.efv.me",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "49zu90bynSWP6ohnET3OqWVkTwlZx7KoyzTEHj8C7mM",
-          "short_id": "6516095861",
-          "enabled": true
         }
       }
     }

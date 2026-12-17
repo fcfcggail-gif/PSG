@@ -103,11 +103,19 @@
     {
       "tag": "🇰🇿 KZ | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "196.198.111.213",
+      "server": "196.198.111.234",
       "server_port": 8443,
       "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
       "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision"
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {

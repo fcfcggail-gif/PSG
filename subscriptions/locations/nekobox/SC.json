@@ -79,7 +79,8 @@
         "direct",
         "🇸🇨 SC | VLESS | @ai_duet #1",
         "🇸🇨 SC | VLESS | @kafing_2 #1",
-        "🇸🇨 SC | VLESS | @v2ray_collector #1"
+        "🇸🇨 SC | VLESS | @v2ray_collector #1",
+        "🇸🇨 SC | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -89,7 +90,8 @@
       "outbounds": [
         "🇸🇨 SC | VLESS | @ai_duet #1",
         "🇸🇨 SC | VLESS | @kafing_2 #1",
-        "🇸🇨 SC | VLESS | @v2ray_collector #1"
+        "🇸🇨 SC | VLESS | @v2ray_collector #1",
+        "🇸🇨 SC | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -143,6 +145,30 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇨 SC | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "154.194.12.251",
+      "server_port": 443,
+      "uuid": "50414e45-4c5f-5a45-5553-872babc7e24d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "1jzx8seluqcs.mahdiharchegani.workers.dev",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "unsafe"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "",
+        "headers": {
+          "Host": "1jzx8seluqcs.mahdiharchegani.workers.dev"
         }
       }
     }
