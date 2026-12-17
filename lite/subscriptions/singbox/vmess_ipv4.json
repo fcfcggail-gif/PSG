@@ -95,7 +95,7 @@
         "KingRezaPahlavi",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇹🇷 TR | VMESS | @orange_vpns #1"
+        "🇷🇴 RO | VMESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -108,7 +108,7 @@
         "KingRezaPahlavi",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇹🇷 TR | VMESS | @orange_vpns #1"
+        "🇷🇴 RO | VMESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -226,13 +226,22 @@
       }
     },
     {
-      "tag": "🇹🇷 TR | VMESS | @orange_vpns #1",
+      "tag": "🇷🇴 RO | VMESS | @vpn_ioss #1",
       "type": "vmess",
-      "server": "155.103.70.195",
-      "server_port": 26779,
-      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
+      "server": "172.111.130.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
-      "alter_id": 0
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {

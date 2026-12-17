@@ -23,8 +23,9 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇪🇪 EE | VLESS | @NamiraConfigs #1", "server": "79.182.72.146", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "45e66283-51ea-4184-8104-bef27b73b989", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
   - {"name": "🇪🇪 EE | VLESS | @outline_ir #1", "server": "141.0.187.4", "port": 11443, "type": "vless", "skip-cert-verify": true, "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇪🇪 EE | VLESS | @v2raych #1", "server": "158.173.197.16", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇪🇪 EE | VLESS | @NamiraConfigs #1", "server": "ee22.tcpdoor.net", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "317dcdbd-41cf-48b3-a5a0-70002e0fcd44", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "ee22.tcpdoor.net", "ws-opts": {"path": "", "headers": {"Host": "ee22.tcpdoor.net"}}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +39,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇪🇪 EE | VLESS | @NamiraConfigs #1'
       - '🇪🇪 EE | VLESS | @outline_ir #1'
+      - '🇪🇪 EE | VLESS | @v2raych #1'
+      - '🇪🇪 EE | VLESS | @NamiraConfigs #1'
 
   - name: 🌍 Global Media
     type: select

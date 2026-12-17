@@ -77,8 +77,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇪🇪 EE | VLESS | @NamiraConfigs #1",
-        "🇪🇪 EE | VLESS | @outline_ir #1"
+        "🇪🇪 EE | VLESS | @outline_ir #1",
+        "🇪🇪 EE | VLESS | @v2raych #1",
+        "🇪🇪 EE | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -86,8 +87,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇪🇪 EE | VLESS | @NamiraConfigs #1",
-        "🇪🇪 EE | VLESS | @outline_ir #1"
+        "🇪🇪 EE | VLESS | @outline_ir #1",
+        "🇪🇪 EE | VLESS | @v2raych #1",
+        "🇪🇪 EE | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,28 +103,6 @@
     {
       "tag": "bypass",
       "type": "direct"
-    },
-    {
-      "tag": "🇪🇪 EE | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "79.182.72.146",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
     },
     {
       "tag": "🇪🇪 EE | VLESS | @outline_ir #1",
@@ -143,6 +123,38 @@
           "public_key": "",
           "short_id": "",
           "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇪🇪 EE | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "158.173.197.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇪🇪 EE | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "ee22.tcpdoor.net",
+      "server_port": 443,
+      "uuid": "317dcdbd-41cf-48b3-a5a0-70002e0fcd44",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "ee22.tcpdoor.net",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "",
+        "headers": {
+          "Host": ""
         }
       }
     }

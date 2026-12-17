@@ -82,14 +82,13 @@
         "KingRezaPahlavi",
         "🇸🇨 SC | VLESS | @ai_duet #1",
         "🇺🇸 US | VLESS | @netmellianti #1",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
         "🇽🇽 XX | VLESS | @proxie #1",
         "🇽🇽 XX | VLESS | @proxie #2",
         "🇺🇸 US | VLESS | @proxygrizzly #1",
         "🇺🇸 US | VLESS | @qeshmserver #1",
+        "🇨🇭 CH | VLESS | @v2ray_collector #1",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
-        "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
-        "🇹🇷 TR | VLESS | @vpn_ioss #1"
+        "🇺🇸 US | VLESS | @v2rayngvpn_1 #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -102,14 +101,13 @@
         "KingRezaPahlavi",
         "🇸🇨 SC | VLESS | @ai_duet #1",
         "🇺🇸 US | VLESS | @netmellianti #1",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
         "🇽🇽 XX | VLESS | @proxie #1",
         "🇽🇽 XX | VLESS | @proxie #2",
         "🇺🇸 US | VLESS | @proxygrizzly #1",
         "🇺🇸 US | VLESS | @qeshmserver #1",
+        "🇨🇭 CH | VLESS | @v2ray_collector #1",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
-        "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
-        "🇹🇷 TR | VLESS | @vpn_ioss #1"
+        "🇺🇸 US | VLESS | @v2rayngvpn_1 #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -222,14 +220,6 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-      "type": "vless",
-      "server": "31.76.30.253",
-      "server_port": 8010,
-      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
-      "packet_encoding": "xudp"
-    },
-    {
       "tag": "🇽🇽 XX | VLESS | @proxie #1",
       "type": "vless",
       "server": "104.21.62.144",
@@ -289,6 +279,23 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇨🇭 CH | VLESS | @v2ray_collector #1",
+      "type": "vless",
+      "server": "185.103.164.69",
+      "server_port": 8010,
+      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
       "type": "vless",
       "server": "104.20.46.193",
@@ -311,14 +318,6 @@
       "server": "66.33.22.222",
       "server_port": 56858,
       "uuid": "d51a5e3c-7779-43a4-a980-89a652653788",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇹🇷 TR | VLESS | @vpn_ioss #1",
-      "type": "vless",
-      "server": "153.52.92.13",
-      "server_port": 25945,
-      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
       "packet_encoding": "xudp"
     }
   ],
