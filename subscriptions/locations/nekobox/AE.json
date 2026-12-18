@@ -77,9 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇦🇪 AE | VLESS | @kafing_2 #1",
-        "🇦🇪 AE | VLESS | @netfreedom0 #1",
-        "🇦🇪 AE | VLESS | @v2rayngvpn_1 #1"
+        "🇦🇪 AE | VLESS | @NamiraConfigs #1",
+        "🇦🇪 AE | VLESS | @kafing_2 #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,9 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇦🇪 AE | VLESS | @kafing_2 #1",
-        "🇦🇪 AE | VLESS | @netfreedom0 #1",
-        "🇦🇪 AE | VLESS | @v2rayngvpn_1 #1"
+        "🇦🇪 AE | VLESS | @NamiraConfigs #1",
+        "🇦🇪 AE | VLESS | @kafing_2 #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -105,56 +103,29 @@
       "type": "direct"
     },
     {
+      "tag": "🇦🇪 AE | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "soralia.ir",
+      "server_port": 443,
+      "uuid": "03938f8b-5158-4b50-b6e6-936ad489587d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇦🇪 AE | VLESS | @kafing_2 #1",
       "type": "vless",
       "server": "94.140.0.74",
       "server_port": 2087,
       "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21",
       "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇦🇪 AE | VLESS | @netfreedom0 #1",
-      "type": "vless",
-      "server": "vde.b.qaz.it.com",
-      "server_port": 9543,
-      "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇦🇪 AE | VLESS | @v2rayngvpn_1 #1",
-      "type": "vless",
-      "server": "tr.storevpn.shop",
-      "server_port": 32453,
-      "uuid": "f1f4556e-fb1a-4a61-b3cc-a982669b91a7",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
     }
   ],
   "route": {

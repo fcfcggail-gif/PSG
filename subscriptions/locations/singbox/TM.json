@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgSVM=
+//profile-title: base64:UFNHIHwgVE0=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇸 IS | SS | @v2ray_free_conf #1"
+        "🇹🇲 TM | VMESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇸 IS | SS | @v2ray_free_conf #1"
+        "🇹🇲 TM | VMESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,12 +110,22 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇸 IS | SS | @v2ray_free_conf #1",
-      "type": "shadowsocks",
-      "server": "158.173.199.9",
-      "server_port": 19999,
-      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
-      "password": null
+      "tag": "🇹🇲 TM | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "212.60.154.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {

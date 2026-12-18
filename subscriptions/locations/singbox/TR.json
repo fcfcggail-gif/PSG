@@ -90,7 +90,11 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇹🇷 TR | VLESS | @outline_ir #1"
+        "🇹🇷 TR | VLESS | @free1_vpn #1",
+        "🇹🇷 TR | VLESS | @outline_ir #1",
+        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+        "🇹🇷 TR | VLESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +102,11 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇹🇷 TR | VLESS | @outline_ir #1"
+        "🇹🇷 TR | VLESS | @free1_vpn #1",
+        "🇹🇷 TR | VLESS | @outline_ir #1",
+        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+        "🇹🇷 TR | VLESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -108,6 +116,14 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @free1_vpn #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇹🇷 TR | VLESS | @outline_ir #1",
@@ -130,6 +146,30 @@
           "enabled": true
         }
       }
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "v2new.nimbaha9.ir",
+      "server_port": 8080,
+      "uuid": "d49d7020-7adb-4c66-920b-8f852d5249de",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "411ea31f-a1ba-4a70-9cfc-c59b00a6932d",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @vpn_ioss #1",
+      "type": "vless",
+      "server": "153.52.92.13",
+      "server_port": 25945,
+      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
+      "packet_encoding": "xudp"
     }
   ],
   "route": {

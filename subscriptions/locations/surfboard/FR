@@ -10,13 +10,11 @@ enhanced-mode-by-rule = true
 [Proxy]
 DIRECT = direct
 🇫🇷 FR | VMESS | @outlinereleasedkey #1 = vmess, 46.105.222.155, 1270, username = 5c040f1d-45db-43bd-8d46-e4950e433735, ws = false, tls = true
-🇫🇷 FR | TROJAN | @NamiraConfigs #1 = trojan, panel.jeprost.ir, 2097, password = 9f0b39ced27d434ea2171a414ea3e40f, skip-cert-verify = true, sni = dl.google.com
-🇫🇷 FR | TROJAN | @NamiraConfigs #2 = trojan, panel.jeprost.ir, 2097, password = b58fd30b9687414ab19add2c9fe548c9, skip-cert-verify = true, sni = dl.google.com
 
 [Proxy Group]
-PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇫🇷 FR | VMESS | @outlinereleasedkey #1, 🇫🇷 FR | TROJAN | @NamiraConfigs #1, 🇫🇷 FR | TROJAN | @NamiraConfigs #2
-PSG-AUTO = url-test, 🇫🇷 FR | VMESS | @outlinereleasedkey #1, 🇫🇷 FR | TROJAN | @NamiraConfigs #1, 🇫🇷 FR | TROJAN | @NamiraConfigs #2
-PSG-FALLBACK = fallback, 🇫🇷 FR | VMESS | @outlinereleasedkey #1, 🇫🇷 FR | TROJAN | @NamiraConfigs #1, 🇫🇷 FR | TROJAN | @NamiraConfigs #2
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇫🇷 FR | VMESS | @outlinereleasedkey #1
+PSG-AUTO = url-test, 🇫🇷 FR | VMESS | @outlinereleasedkey #1
+PSG-FALLBACK = fallback, 🇫🇷 FR | VMESS | @outlinereleasedkey #1
 
 [Rule]
 GEOIP,IR,DIRECT
