@@ -78,7 +78,8 @@
         "auto",
         "direct",
         "🇪🇪 EE | VLESS | @netfreedom0 #1",
-        "🇪🇪 EE | VLESS | @outline_ir #1"
+        "🇪🇪 EE | VLESS | @outline_ir #1",
+        "🇪🇪 EE | VLESS | @outline_ir #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,7 +88,8 @@
       "interval": "10m",
       "outbounds": [
         "🇪🇪 EE | VLESS | @netfreedom0 #1",
-        "🇪🇪 EE | VLESS | @outline_ir #1"
+        "🇪🇪 EE | VLESS | @outline_ir #1",
+        "🇪🇪 EE | VLESS | @outline_ir #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -126,6 +128,28 @@
     },
     {
       "tag": "🇪🇪 EE | VLESS | @outline_ir #1",
+      "type": "vless",
+      "server": "141.0.187.4",
+      "server_port": 11443,
+      "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇪🇪 EE | VLESS | @outline_ir #2",
       "type": "vless",
       "server": "141.0.187.4",
       "server_port": 11443,
