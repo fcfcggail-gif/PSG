@@ -77,8 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇫🇮 FI | VLESS | @kafing_2 #1",
         "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-        "🇫🇮 FI | VLESS | @v2raych #1",
         "🇫🇮 FI | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
@@ -87,8 +87,8 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇫🇮 FI | VLESS | @kafing_2 #1",
         "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-        "🇫🇮 FI | VLESS | @v2raych #1",
         "🇫🇮 FI | VLESS | @vmesc #1"
       ],
       "tag": "auto",
@@ -105,17 +105,26 @@
       "type": "direct"
     },
     {
+      "tag": "🇫🇮 FI | VLESS | @kafing_2 #1",
+      "type": "vless",
+      "server": "www.tgju.org",
+      "server_port": 443,
+      "uuid": "f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
       "type": "vless",
       "server": "31.76.30.224",
-      "server_port": 8010,
-      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇫🇮 FI | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "fi1.detectivegame.world",
       "server_port": 8010,
       "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
       "packet_encoding": "xudp"

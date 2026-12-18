@@ -24,6 +24,7 @@ dns:
 
 proxies: 
   - {"name": "🇨🇭 CH | VLESS | @v2ray_collector #1", "server": "143.246.202.102", "port": 8010, "type": "vless", "skip-cert-verify": true, "uuid": "43875cea-4940-4e9c-8362-b3858171968f", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇨🇭 CH | VMESS | @v2raych #1", "server": "186.190.215.125", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,6 +39,7 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇨🇭 CH | VLESS | @v2ray_collector #1'
+      - '🇨🇭 CH | VMESS | @v2raych #1'
 
   - name: 🌍 Global Media
     type: select
