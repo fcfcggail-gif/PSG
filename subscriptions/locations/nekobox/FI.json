@@ -77,8 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇫🇮 FI | VLESS | @kafing_2 #1",
         "🇫🇮 FI | SS | @mtproxy22_v2ray #1",
+        "🇫🇮 FI | TROJAN | @v2rayprotocol #1",
         "🇫🇮 FI | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
@@ -87,8 +87,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇫🇮 FI | VLESS | @kafing_2 #1",
         "🇫🇮 FI | SS | @mtproxy22_v2ray #1",
+        "🇫🇮 FI | TROJAN | @v2rayprotocol #1",
         "🇫🇮 FI | VLESS | @vmesc #1"
       ],
       "tag": "auto",
@@ -105,12 +105,19 @@
       "type": "direct"
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @kafing_2 #1",
-      "type": "vless",
-      "server": "www.tgju.org",
+      "tag": "🇫🇮 FI | SS | @mtproxy22_v2ray #1",
+      "type": "shadowsocks",
+      "server": "213.176.92.148",
+      "server_port": 40647,
+      "method": "YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=",
+      "password": null
+    },
+    {
+      "tag": "🇫🇮 FI | TROJAN | @v2rayprotocol #1",
+      "type": "trojan",
+      "server": "31.76.102.62",
       "server_port": 443,
-      "uuid": "f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a",
-      "packet_encoding": "xudp",
+      "password": "cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -120,14 +127,6 @@
           "fingerprint": "chrome"
         }
       }
-    },
-    {
-      "tag": "🇫🇮 FI | SS | @mtproxy22_v2ray #1",
-      "type": "shadowsocks",
-      "server": "213.176.92.148",
-      "server_port": 40647,
-      "method": "YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=",
-      "password": null
     },
     {
       "tag": "🇫🇮 FI | VLESS | @vmesc #1",
