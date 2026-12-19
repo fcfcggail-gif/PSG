@@ -24,6 +24,7 @@ dns:
 
 proxies: 
   - {"name": "🇪🇸 ES | TROJAN | @red2ray #1", "server": "66.163.118.203", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a"}
+  - {"name": "🇪🇸 ES | VLESS | @NamiraConfigs #1", "server": "93.177.115.88", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,6 +39,7 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇪🇸 ES | TROJAN | @red2ray #1'
+      - '🇪🇸 ES | VLESS | @NamiraConfigs #1'
 
   - name: 🌍 Global Media
     type: select

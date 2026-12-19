@@ -23,7 +23,9 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
+  - {"name": "🇰🇿 KZ | VLESS | @outlinereleasedkey #1", "server": "196.198.111.205", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇰🇿 KZ | VLESS | @v2ray_collector #1", "server": "196.198.111.244", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇰🇿 KZ | VLESS | @v2raych #1", "server": "196.198.111.214", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +39,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
+      - '🇰🇿 KZ | VLESS | @outlinereleasedkey #1'
       - '🇰🇿 KZ | VLESS | @v2ray_collector #1'
+      - '🇰🇿 KZ | VLESS | @v2raych #1'
 
   - name: 🌍 Global Media
     type: select

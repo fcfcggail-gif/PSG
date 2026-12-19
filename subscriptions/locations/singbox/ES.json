@@ -90,8 +90,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇪🇸 ES | SS | @outline_ir #1",
-        "🇪🇸 ES | TROJAN | @red2ray #1"
+        "🇪🇸 ES | TROJAN | @red2ray #1",
+        "🇪🇸 ES | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -99,8 +99,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇪🇸 ES | SS | @outline_ir #1",
-        "🇪🇸 ES | TROJAN | @red2ray #1"
+        "🇪🇸 ES | TROJAN | @red2ray #1",
+        "🇪🇸 ES | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,14 +110,6 @@
     {
       "tag": "direct",
       "type": "direct"
-    },
-    {
-      "tag": "🇪🇸 ES | SS | @outline_ir #1",
-      "type": "shadowsocks",
-      "server": "108.181.121.170",
-      "server_port": 443,
-      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=",
-      "password": null
     },
     {
       "tag": "🇪🇸 ES | TROJAN | @red2ray #1",
@@ -132,6 +124,29 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇪🇸 ES | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "93.177.115.88",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5",
+          "enabled": true
         }
       }
     }

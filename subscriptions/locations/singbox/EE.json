@@ -90,8 +90,10 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇪🇪 EE | VLESS | @mehrosaboran #1",
         "🇪🇪 EE | VLESS | @netfreedom0 #1",
-        "🇪🇪 EE | VLESS | @NamiraConfigs #1"
+        "🇪🇪 EE | VLESS | @outline_ir #1",
+        "🇪🇪 EE | VLESS | @outline_ir #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -99,8 +101,10 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇪🇪 EE | VLESS | @mehrosaboran #1",
         "🇪🇪 EE | VLESS | @netfreedom0 #1",
-        "🇪🇪 EE | VLESS | @NamiraConfigs #1"
+        "🇪🇪 EE | VLESS | @outline_ir #1",
+        "🇪🇪 EE | VLESS | @outline_ir #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,6 +114,28 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇪🇪 EE | VLESS | @mehrosaboran #1",
+      "type": "vless",
+      "server": "141.0.187.4",
+      "server_port": 11443,
+      "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇪🇪 EE | VLESS | @netfreedom0 #1",
@@ -134,24 +160,45 @@
       }
     },
     {
-      "tag": "🇪🇪 EE | VLESS | @NamiraConfigs #1",
+      "tag": "🇪🇪 EE | VLESS | @outline_ir #1",
       "type": "vless",
-      "server": "132.243.74.210",
-      "server_port": 443,
-      "uuid": "f3fc37d0-262c-4545-bfb6-89905405ed14",
+      "server": "141.0.187.4",
+      "server_port": 11443,
+      "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6",
       "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.wikipedia.org",
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
-          "public_key": "fY7pNGNNfUPvgSLPkwwUM5qsiIwOdHVV4FnaZvjyHwc",
-          "short_id": "8c2a1950542261ee",
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇪🇪 EE | VLESS | @outline_ir #2",
+      "type": "vless",
+      "server": "141.0.187.4",
+      "server_port": 11443,
+      "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
           "enabled": true
         }
       }
