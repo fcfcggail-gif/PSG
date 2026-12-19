@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇷🇴 RO | VMESS | @vpn_ioss #1", "server": "172.111.130.8", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇨🇾 CY | VLESS | @netfreedom0 #1", "server": "vde.b.qaz.it.com", "port": 9543, "type": "vless", "skip-cert-verify": true, "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇷🇴 RO | VMESS | @vpn_ioss #1'
+      - '🇨🇾 CY | VLESS | @netfreedom0 #1'
 
   - name: 🌍 Global Media
     type: select
