@@ -77,8 +77,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇷🇴 RO | VMESS | @vpn_ioss #1",
-        "🇷🇴 RO | VLESS | @NamiraConfigs #1"
+        "🇷🇴 RO | VMESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -86,8 +85,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇷🇴 RO | VMESS | @vpn_ioss #1",
-        "🇷🇴 RO | VLESS | @NamiraConfigs #1"
+        "🇷🇴 RO | VMESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -117,29 +115,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇷🇴 RO | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "79.108.166.145",
-      "server_port": 443,
-      "uuid": "a11fcb74-7ad3-5f29-acb0-d8d86e927572",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gateway.icloud.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "4UVIdEjl3Ci7XpCcdaBn3MErnTD3-8Jp5_d-dGlLZ2Y",
-          "short_id": "09eec59cd6cf3fd1",
-          "enabled": true
         }
       }
     }
