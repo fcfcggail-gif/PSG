@@ -78,7 +78,7 @@
         "auto",
         "direct",
         "🇨🇿 CZ | VMESS | @freev2rays #1",
-        "🇨🇿 CZ | VLESS | @NamiraConfigs #1"
+        "🇨🇿 CZ | VLESS | @mehrosaboran #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,7 +87,7 @@
       "interval": "10m",
       "outbounds": [
         "🇨🇿 CZ | VMESS | @freev2rays #1",
-        "🇨🇿 CZ | VLESS | @NamiraConfigs #1"
+        "🇨🇿 CZ | VLESS | @mehrosaboran #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -128,25 +128,19 @@
       }
     },
     {
-      "tag": "🇨🇿 CZ | VLESS | @NamiraConfigs #1",
+      "tag": "🇨🇿 CZ | VLESS | @mehrosaboran #1",
       "type": "vless",
-      "server": "95.182.87.188",
-      "server_port": 8443,
-      "uuid": "d639b803-3748-4883-824f-a9816fa082db",
+      "server": "sos.v4.rnpteam.com",
+      "server_port": 443,
+      "uuid": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
       "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "learn.microsoft.com",
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "public_key": "okbRy4yKxfETTJy2lbf2XWZOd7pT0a68D2IpgdpbOSU",
-          "short_id": "9c6e9c8b",
-          "enabled": true
+          "fingerprint": "chrome"
         }
       }
     }

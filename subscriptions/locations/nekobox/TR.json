@@ -77,8 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
         "🇹🇷 TR | VLESS | @outline_ir #1",
-        "🇹🇷 TR | VLESS | @v2raych #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1"
       ],
       "tag": "proxy",
@@ -87,8 +87,8 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
         "🇹🇷 TR | VLESS | @outline_ir #1",
-        "🇹🇷 TR | VLESS | @v2raych #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1"
       ],
       "tag": "auto",
@@ -105,33 +105,19 @@
       "type": "direct"
     },
     {
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇹🇷 TR | VLESS | @outline_ir #1",
       "type": "vless",
       "server": "sawyers-debrief.sports-streams.org",
       "server_port": 443,
       "uuid": "b9ab769a-f52a-4b95-bda7-5bdc81d16f48",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇹🇷 TR | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "tajomk.co.uk",
-      "server_port": 2083,
-      "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
