@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇮🇱 IL | VLESS | @orange_vpns #1", "server": "193.202.10.105", "port": 18443, "type": "vless", "skip-cert-verify": true, "uuid": "d3eae435-38f7-4f2b-98d3-8a7ea360515c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇺🇸 US | TROJAN | @bored_vpn #1", "server": "ipfaast1.kingmna.com", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "q40A_5jyfqg8X1i__GcNfA"}
+  - {"name": "🇺🇸 US | TROJAN | @bored_vpn #2", "server": "ipfaast1.kingmna.com", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "q40A_5jyfqg8X1i__GcNfA"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇮🇱 IL | VLESS | @orange_vpns #1'
+      - '🇺🇸 US | TROJAN | @bored_vpn #1'
+      - '🇺🇸 US | TROJAN | @bored_vpn #2'
 
   - name: 🌍 Global Media
     type: select

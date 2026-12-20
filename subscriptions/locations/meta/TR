@@ -23,8 +23,10 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
+  - {"name": "🇹🇷 TR | VLESS | @NamiraConfigs #1", "server": "tr.subscriptionservice.ir", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇹🇷 TR | VLESS | @free1_vpn #1", "server": "tajomk.co.uk", "port": 2083, "type": "vless", "skip-cert-verify": true, "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
   - {"name": "🇹🇷 TR | VLESS | @orange_vpns #1", "server": "tr.subscriptionservice.ir", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇹🇷 TR | VLESS | @outline_ir #1", "server": "sawyers-debrief.sports-streams.org", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "b9ab769a-f52a-4b95-bda7-5bdc81d16f48", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇹🇷 TR | VLESS | @v2raying #1", "server": "tajomk.co.uk", "port": 2083, "type": "vless", "skip-cert-verify": true, "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1", "server": "tr.subscriptionservice.ir", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "411ea31f-a1ba-4a70-9cfc-c59b00a6932d", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
@@ -39,8 +41,10 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
+      - '🇹🇷 TR | VLESS | @NamiraConfigs #1'
+      - '🇹🇷 TR | VLESS | @free1_vpn #1'
       - '🇹🇷 TR | VLESS | @orange_vpns #1'
-      - '🇹🇷 TR | VLESS | @outline_ir #1'
+      - '🇹🇷 TR | VLESS | @v2raying #1'
       - '🇹🇷 TR | VLESS | @v2rayngvpn_1 #1'
 
   - name: 🌍 Global Media
