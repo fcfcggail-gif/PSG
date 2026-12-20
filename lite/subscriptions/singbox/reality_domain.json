@@ -93,8 +93,11 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
         "🇮🇷 IR | VLESS | @mehrosaboran #1",
-        "🇳🇱 NL | VLESS | @vmesskhodam #1"
+        "🇫🇷 FR | VLESS | @netfreedom0 #1",
+        "🇳🇱 NL | VLESS | @vmesskhodam #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -105,8 +108,11 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
         "🇮🇷 IR | VLESS | @mehrosaboran #1",
-        "🇳🇱 NL | VLESS | @vmesskhodam #1"
+        "🇫🇷 FR | VLESS | @netfreedom0 #1",
+        "🇳🇱 NL | VLESS | @vmesskhodam #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -190,12 +196,42 @@
       }
     },
     {
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "de-smart.rehan-iogsar.ir",
+      "server_port": 2443,
+      "uuid": "47e1e46f-fed6-4274-a5dd-97d94823f3f4",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1",
       "type": "vless",
       "server": "mych.lostgaming.ir",
       "server_port": 2626,
       "uuid": "adb6dbbd-b9bb-4ba9-bf4c-474f58b049db",
       "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇫🇷 FR | VLESS | @netfreedom0 #1",
+      "type": "vless",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇳🇱 NL | VLESS | @vmesskhodam #1",
@@ -215,6 +251,28 @@
         "reality": {
           "public_key": "",
           "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #2",
+      "type": "vless",
+      "server": "p11real1.greewebservices.ir",
+      "server_port": 1020,
+      "uuid": "89d41578-07cd-49d5-a101-e8554b958fbd",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.googleapis.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "xwbp4EcOtus1W5Au4XCJJbCl9jCb4DwGgYQYEwUDqTY",
+          "short_id": "354e34396eaa89ab",
           "enabled": true
         }
       }
