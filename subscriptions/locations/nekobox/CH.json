@@ -77,7 +77,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇳 IN | VLESS | @v2raych #1"
+        "🇨🇭 CH | SS | @bored_vpn #1",
+        "🇨🇭 CH | VLESS | @free1_vpn #1",
+        "🇨🇭 CH | SS | @v2rayopen #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +87,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇳 IN | VLESS | @v2raych #1"
+        "🇨🇭 CH | SS | @bored_vpn #1",
+        "🇨🇭 CH | VLESS | @free1_vpn #1",
+        "🇨🇭 CH | SS | @v2rayopen #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,9 +105,17 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇳 IN | VLESS | @v2raych #1",
+      "tag": "🇨🇭 CH | SS | @bored_vpn #1",
+      "type": "shadowsocks",
+      "server": "79.127.184.90",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
+    },
+    {
+      "tag": "🇨🇭 CH | VLESS | @free1_vpn #1",
       "type": "vless",
-      "server": "155.117.141.16",
+      "server": "178.83.209.79",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -121,6 +133,14 @@
           "enabled": true
         }
       }
+    },
+    {
+      "tag": "🇨🇭 CH | SS | @v2rayopen #1",
+      "type": "shadowsocks",
+      "server": "23.166.88.189",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
     }
   ],
   "route": {

@@ -77,7 +77,10 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇹🇲 TM | VMESS | @v2ray_free_conf #1"
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+        "🇹🇷 TR | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +88,10 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇹🇲 TM | VMESS | @v2ray_free_conf #1"
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+        "🇹🇷 TR | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,22 +107,36 @@
       "type": "direct"
     },
     {
-      "tag": "🇹🇲 TM | VMESS | @v2ray_free_conf #1",
-      "type": "vmess",
-      "server": "212.60.154.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "411ea31f-a1ba-4a70-9cfc-c59b00a6932d",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "pasarguard.panelstan.ir",
+      "server_port": 8080,
+      "uuid": "9fffa9df-ac75-4a15-be1e-fbd07b2d8506",
+      "packet_encoding": "xudp"
     }
   ],
   "route": {

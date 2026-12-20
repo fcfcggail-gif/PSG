@@ -23,8 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇫🇮 FI | VLESS | @v2rayngvpn_1 #1", "server": "gmb.khinikadze.com", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "3a308c69-233d-4f01-95cb-e9a3e394ee5f", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
-  - {"name": "🇫🇮 FI | TROJAN | @vmesskhodam #1", "server": "31.76.102.62", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5", "sni": "static.anmbl.com"}
+  - {"name": "🇫🇮 FI | VLESS | @v2ray_free_conf #1", "server": "87.251.16.9", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "a9326747-fcd9-466d-b451-9495457edfae", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇮 FI | TROJAN | @v2rayprotocol #1", "server": "31.76.102.62", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇫🇮 FI | VLESS | @v2rayngvpn_1 #1'
-      - '🇫🇮 FI | TROJAN | @vmesskhodam #1'
+      - '🇫🇮 FI | VLESS | @v2ray_free_conf #1'
+      - '🇫🇮 FI | TROJAN | @v2rayprotocol #1'
 
   - name: 🌍 Global Media
     type: select
