@@ -91,7 +91,8 @@
         "auto",
         "direct",
         "🇦🇪 AE | VLESS | @kafing_2 #1",
-        "🇦🇪 AE | VLESS | @orange_vpns #1"
+        "🇦🇪 AE | VLESS | @orange_vpns #1",
+        "🇦🇪 AE | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -100,7 +101,8 @@
       "interval": "10m",
       "outbounds": [
         "🇦🇪 AE | VLESS | @kafing_2 #1",
-        "🇦🇪 AE | VLESS | @orange_vpns #1"
+        "🇦🇪 AE | VLESS | @orange_vpns #1",
+        "🇦🇪 AE | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -137,6 +139,29 @@
         "reality": {
           "public_key": "",
           "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇦🇪 AE | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "151.247.88.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5",
           "enabled": true
         }
       }

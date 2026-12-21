@@ -78,7 +78,8 @@
         "auto",
         "direct",
         "🇸🇨 SC | VLESS | @ai_duet #1",
-        "🇸🇨 SC | VLESS | @kafing_2 #1"
+        "🇸🇨 SC | VLESS | @kafing_2 #1",
+        "🇸🇨 SC | TROJAN | @mtproxy22_v2ray #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,7 +88,8 @@
       "interval": "10m",
       "outbounds": [
         "🇸🇨 SC | VLESS | @ai_duet #1",
-        "🇸🇨 SC | VLESS | @kafing_2 #1"
+        "🇸🇨 SC | VLESS | @kafing_2 #1",
+        "🇸🇨 SC | TROJAN | @mtproxy22_v2ray #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -126,6 +128,22 @@
       "server_port": 2095,
       "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21",
       "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇸🇨 SC | TROJAN | @mtproxy22_v2ray #1",
+      "type": "trojan",
+      "server": "156.226.174.41",
+      "server_port": 3232,
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {
