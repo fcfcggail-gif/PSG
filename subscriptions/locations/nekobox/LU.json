@@ -77,7 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇱🇺 LU | VLESS | @v2ray_free_conf #1"
+        "🇱🇺 LU | SS | @bored_vpn #1",
+        "🇱🇺 LU | VLESS | @outlinereleasedkey #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇱🇺 LU | VLESS | @v2ray_free_conf #1"
+        "🇱🇺 LU | SS | @bored_vpn #1",
+        "🇱🇺 LU | VLESS | @outlinereleasedkey #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,26 +103,20 @@
       "type": "direct"
     },
     {
-      "tag": "🇱🇺 LU | VLESS | @v2ray_free_conf #1",
+      "tag": "🇱🇺 LU | SS | @bored_vpn #1",
+      "type": "shadowsocks",
+      "server": "158.173.198.9",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
+    },
+    {
+      "tag": "🇱🇺 LU | VLESS | @outlinereleasedkey #1",
       "type": "vless",
-      "server": "pl2r-a.hpdata.click",
-      "server_port": 443,
-      "uuid": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
+      "server": "158.173.198.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp"
     }
   ],
   "route": {
