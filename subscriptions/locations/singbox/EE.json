@@ -90,7 +90,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇪🇪 EE | VLESS | @mehrosaboran #1"
+        "🇪🇪 EE | VLESS | @mehrosaboran #1",
+        "🇪🇪 EE | VLESS | @outlinereleasedkey #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +99,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇪🇪 EE | VLESS | @mehrosaboran #1"
+        "🇪🇪 EE | VLESS | @mehrosaboran #1",
+        "🇪🇪 EE | VLESS | @outlinereleasedkey #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -128,6 +130,23 @@
           "public_key": "",
           "short_id": "",
           "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇪🇪 EE | VLESS | @outlinereleasedkey #1",
+      "type": "vless",
+      "server": "79.182.72.87",
+      "server_port": 443,
+      "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     }
