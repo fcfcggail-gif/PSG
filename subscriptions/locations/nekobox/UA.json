@@ -77,8 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇺🇦 UA | VLESS | @v2ray_free_conf #1",
         "🇺🇦 UA | VMESS | @v2rayprotocol #1",
+        "🇺🇦 UA | VLESS | @v2rayprotocol #1",
         "🇺🇦 UA | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
@@ -87,8 +87,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇺🇦 UA | VLESS | @v2ray_free_conf #1",
         "🇺🇦 UA | VMESS | @v2rayprotocol #1",
+        "🇺🇦 UA | VLESS | @v2rayprotocol #1",
         "🇺🇦 UA | VLESS | @vmesc #1"
       ],
       "tag": "auto",
@@ -105,9 +105,27 @@
       "type": "direct"
     },
     {
-      "tag": "🇺🇦 UA | VLESS | @v2ray_free_conf #1",
+      "tag": "🇺🇦 UA | VMESS | @v2rayprotocol #1",
+      "type": "vmess",
+      "server": "188.191.111.36",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇦 UA | VLESS | @v2rayprotocol #1",
       "type": "vless",
-      "server": "188.191.111.17",
+      "server": "185.164.175.88",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -123,24 +141,6 @@
           "public_key": "",
           "short_id": "",
           "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇺🇦 UA | VMESS | @v2rayprotocol #1",
-      "type": "vmess",
-      "server": "188.191.111.36",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
         }
       }
     },
