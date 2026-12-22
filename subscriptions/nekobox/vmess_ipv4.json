@@ -84,10 +84,12 @@
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇩🇪 DE | VMESS | @khoneproxy #3",
         "🇺🇸 US | VMESS | @orange_vpns #1",
+        "🇮🇹 IT | VMESS | @orange_vpns #1",
         "🇽🇽 XX | VMESS | @proxy48 #1",
-        "🇳🇱 NL | VMESS | @v2ray_collector #1",
-        "🇱🇻 LV | VMESS | @v2ray_collector #1",
-        "🇺🇸 US | VMESS | @vpn_ioss #1"
+        "🇸🇬 SG | VMESS | @v2ray_free_conf #1",
+        "🇨🇦 CA | VMESS | @v2ray_free_conf #1",
+        "🇺🇦 UA | VMESS | @v2rayprotocol #1",
+        "🇩🇰 DK | VMESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -102,10 +104,12 @@
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇩🇪 DE | VMESS | @khoneproxy #3",
         "🇺🇸 US | VMESS | @orange_vpns #1",
+        "🇮🇹 IT | VMESS | @orange_vpns #1",
         "🇽🇽 XX | VMESS | @proxy48 #1",
-        "🇳🇱 NL | VMESS | @v2ray_collector #1",
-        "🇱🇻 LV | VMESS | @v2ray_collector #1",
-        "🇺🇸 US | VMESS | @vpn_ioss #1"
+        "🇸🇬 SG | VMESS | @v2ray_free_conf #1",
+        "🇨🇦 CA | VMESS | @v2ray_free_conf #1",
+        "🇺🇦 UA | VMESS | @v2rayprotocol #1",
+        "🇩🇰 DK | VMESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -254,6 +258,24 @@
       "alter_id": 0
     },
     {
+      "tag": "🇮🇹 IT | VMESS | @orange_vpns #1",
+      "type": "vmess",
+      "server": "81.22.36.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇽🇽 XX | VMESS | @proxy48 #1",
       "type": "vmess",
       "server": "172.66.213.38",
@@ -276,49 +298,58 @@
       }
     },
     {
-      "tag": "🇳🇱 NL | VMESS | @v2ray_collector #1",
+      "tag": "🇸🇬 SG | VMESS | @v2ray_free_conf #1",
       "type": "vmess",
-      "server": "188.166.81.135",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇱🇻 LV | VMESS | @v2ray_collector #1",
-      "type": "vmess",
-      "server": "87.82.206.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 US | VMESS | @vpn_ioss #1",
-      "type": "vmess",
-      "server": "67.220.95.3",
+      "server": "149.88.23.202",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "security": "auto",
       "alter_id": 0
+    },
+    {
+      "tag": "🇨🇦 CA | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "23.162.200.198",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "tag": "🇺🇦 UA | VMESS | @v2rayprotocol #1",
+      "type": "vmess",
+      "server": "188.191.111.36",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇰 DK | VMESS | @vpn_ioss #1",
+      "type": "vmess",
+      "server": "31.77.118.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {

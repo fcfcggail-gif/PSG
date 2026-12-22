@@ -78,7 +78,8 @@
         "auto",
         "direct",
         "🇫🇮 FI | SS | @mtproxy22_v2ray #1",
-        "🇫🇮 FI | SS | @v2raych #1",
+        "🇫🇮 FI | VLESS | @v2ray_collector #1",
+        "🇫🇮 FI | VLESS | @v2rayngvpn_1 #1",
         "🇫🇮 FI | TROJAN | @vmesskhodam #1"
       ],
       "tag": "proxy",
@@ -88,7 +89,8 @@
       "interval": "10m",
       "outbounds": [
         "🇫🇮 FI | SS | @mtproxy22_v2ray #1",
-        "🇫🇮 FI | SS | @v2raych #1",
+        "🇫🇮 FI | VLESS | @v2ray_collector #1",
+        "🇫🇮 FI | VLESS | @v2rayngvpn_1 #1",
         "🇫🇮 FI | TROJAN | @vmesskhodam #1"
       ],
       "tag": "auto",
@@ -113,12 +115,48 @@
       "password": null
     },
     {
-      "tag": "🇫🇮 FI | SS | @v2raych #1",
-      "type": "shadowsocks",
-      "server": "45.83.84.66",
-      "server_port": 1080,
-      "method": "YXV0bzo=",
-      "password": null
+      "tag": "🇫🇮 FI | VLESS | @v2ray_collector #1",
+      "type": "vless",
+      "server": "77.83.247.149",
+      "server_port": 443,
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @v2rayngvpn_1 #1",
+      "type": "vless",
+      "server": "gmb.khinikadze.com",
+      "server_port": 443,
+      "uuid": "3a308c69-233d-4f01-95cb-e9a3e394ee5f",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇫🇮 FI | TROJAN | @vmesskhodam #1",
