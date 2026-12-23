@@ -77,7 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇹🇲 TM | VMESS | @vpn_ioss #1"
+        "🇵🇱 PL | VLESS | @v2raych #1",
+        "🇵🇱 PL | VLESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇹🇲 TM | VMESS | @vpn_ioss #1"
+        "🇵🇱 PL | VLESS | @v2raych #1",
+        "🇵🇱 PL | VLESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,20 +103,32 @@
       "type": "direct"
     },
     {
-      "tag": "🇹🇲 TM | VMESS | @vpn_ioss #1",
-      "type": "vmess",
-      "server": "212.60.154.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "tag": "🇵🇱 PL | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "81.90.17.116",
+      "server_port": 777,
+      "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇵🇱 PL | VLESS | @vpn_ioss #1",
+      "type": "vless",
+      "server": "144.31.5.74",
+      "server_port": 443,
+      "uuid": "de84ebc1-b565-4036-8bdd-5e6e3612a516",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     }

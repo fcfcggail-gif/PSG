@@ -98,8 +98,9 @@
         "🇸🇪 SE | VLESS | @v2logy #1",
         "🇸🇪 SE | VLESS | @v2logy #2",
         "🇸🇪 SE | VLESS | @v2logy #3",
-        "🇸🇪 SE | VLESS | @v2ray_free_conf #1",
-        "🇸🇪 SE | TUIC | @vipv2rey #1"
+        "🇸🇪 SE | VLESS | @v2ray_collector #1",
+        "🇸🇪 SE | TUIC | @vipv2rey #1",
+        "🇸🇪 SE | VMESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -128,8 +129,9 @@
         "🇸🇪 SE | VLESS | @v2logy #1",
         "🇸🇪 SE | VLESS | @v2logy #2",
         "🇸🇪 SE | VLESS | @v2logy #3",
-        "🇸🇪 SE | VLESS | @v2ray_free_conf #1",
-        "🇸🇪 SE | TUIC | @vipv2rey #1"
+        "🇸🇪 SE | VLESS | @v2ray_collector #1",
+        "🇸🇪 SE | TUIC | @vipv2rey #1",
+        "🇸🇪 SE | VMESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -386,12 +388,13 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇸🇪 SE | VLESS | @v2ray_free_conf #1",
+      "tag": "🇸🇪 SE | VLESS | @v2ray_collector #1",
       "type": "vless",
-      "server": "31.77.144.255",
-      "server_port": 8444,
-      "uuid": "95580a09-cce7-4b62-af74-a514083ba9e4",
-      "packet_encoding": "xudp"
+      "server": "138.199.55.246",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "🇸🇪 SE | TUIC | @vipv2rey #1",
@@ -407,6 +410,24 @@
         "server_name": "",
         "insecure": false,
         "alpn": null
+      }
+    },
+    {
+      "tag": "🇸🇪 SE | VMESS | @vpn_ioss #1",
+      "type": "vmess",
+      "server": "62.93.166.174",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     }
   ],

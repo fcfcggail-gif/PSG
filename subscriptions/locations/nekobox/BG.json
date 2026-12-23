@@ -77,7 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇲🇩 MD | SS | @outlinereleasedkey #1"
+        "🇧🇬 BG | VLESS | @bored_vpn #1",
+        "🇧🇬 BG | VLESS | @v2raych #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇲🇩 MD | SS | @outlinereleasedkey #1"
+        "🇧🇬 BG | VLESS | @bored_vpn #1",
+        "🇧🇬 BG | VLESS | @v2raych #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,12 +103,48 @@
       "type": "direct"
     },
     {
-      "tag": "🇲🇩 MD | SS | @outlinereleasedkey #1",
-      "type": "shadowsocks",
-      "server": "158.173.196.73",
-      "server_port": 19999,
-      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
-      "password": null
+      "tag": "🇧🇬 BG | VLESS | @bored_vpn #1",
+      "type": "vless",
+      "server": "p11real2.greewebservices.ir",
+      "server_port": 1030,
+      "uuid": "8fa3d4cb-35eb-4cae-96f1-3180ee30c44f",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇧🇬 BG | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "131.123.42.80",
+      "server_port": 1260,
+      "uuid": "aa835723-fd33-427d-9d44-50b12a17bfb1",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {
