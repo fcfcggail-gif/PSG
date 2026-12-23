@@ -9,13 +9,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🇫🇮 FI | TROJAN | @v2ray_free_conf #1 = trojan, 31.76.102.62, 443, password = cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5, skip-cert-verify = true
 🇫🇮 FI | TROJAN | @vmesskhodam #1 = trojan, 31.76.102.62, 443, password = cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5, skip-cert-verify = true, sni = static.anmbl.com
 
 [Proxy Group]
-PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇫🇮 FI | TROJAN | @v2ray_free_conf #1, 🇫🇮 FI | TROJAN | @vmesskhodam #1
-PSG-AUTO = url-test, 🇫🇮 FI | TROJAN | @v2ray_free_conf #1, 🇫🇮 FI | TROJAN | @vmesskhodam #1
-PSG-FALLBACK = fallback, 🇫🇮 FI | TROJAN | @v2ray_free_conf #1, 🇫🇮 FI | TROJAN | @vmesskhodam #1
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇫🇮 FI | TROJAN | @vmesskhodam #1
+PSG-AUTO = url-test, 🇫🇮 FI | TROJAN | @vmesskhodam #1
+PSG-FALLBACK = fallback, 🇫🇮 FI | TROJAN | @vmesskhodam #1
 
 [Rule]
 GEOIP,IR,DIRECT
