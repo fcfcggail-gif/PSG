@@ -77,7 +77,11 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇹🇷 TR | VLESS | @v2raying #1"
+        "🇹🇷 TR | VLESS | @NamiraConfigs #1",
+        "🇹🇷 TR | SS | @flyv2ray #1",
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @v2raying #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +89,11 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇹🇷 TR | VLESS | @v2raying #1"
+        "🇹🇷 TR | VLESS | @NamiraConfigs #1",
+        "🇹🇷 TR | SS | @flyv2ray #1",
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @v2raying #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,11 +109,43 @@
       "type": "direct"
     },
     {
+      "tag": "🇹🇷 TR | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | SS | @flyv2ray #1",
+      "type": "shadowsocks",
+      "server": "leviko-tr1857.shopingggg.ir",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇹🇷 TR | VLESS | @v2raying #1",
       "type": "vless",
       "server": "tajomk.co.uk",
       "server_port": 2083,
       "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "411ea31f-a1ba-4a70-9cfc-c59b00a6932d",
       "packet_encoding": "xudp"
     }
   ],
