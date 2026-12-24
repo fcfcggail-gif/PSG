@@ -23,6 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
+  - {"name": "🇵🇱 PL | VLESS | @v2ray_free_conf #1", "server": "130.78.31.143", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "61e35d06-e0a2-4088-bc62-cd0433cc3ff1", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
   - {"name": "🇵🇱 PL | VLESS | @vpn_ioss #1", "server": "144.31.5.74", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "de84ebc1-b565-4036-8bdd-5e6e3612a516", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
@@ -37,6 +38,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
+      - '🇵🇱 PL | VLESS | @v2ray_free_conf #1'
       - '🇵🇱 PL | VLESS | @vpn_ioss #1'
 
   - name: 🌍 Global Media

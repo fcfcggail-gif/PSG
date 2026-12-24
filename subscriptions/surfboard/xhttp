@@ -10,11 +10,12 @@ enhanced-mode-by-rule = true
 [Proxy]
 DIRECT = direct
 🇺🇸 US | TROJAN | @mehrosaboran #1 = trojan, ipfaast1.kingmna.com, 443, password = uAr_Uq9D-o_fL-WLtpNPJA, skip-cert-verify = true
+🇺🇸 US | TROJAN | @v2ray_free_conf #1 = trojan, ipfaast2.kingmna.com, 443, password = q40A_5jyfqg8X1i__GcNfA, skip-cert-verify = true
 
 [Proxy Group]
-PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇺🇸 US | TROJAN | @mehrosaboran #1
-PSG-AUTO = url-test, 🇺🇸 US | TROJAN | @mehrosaboran #1
-PSG-FALLBACK = fallback, 🇺🇸 US | TROJAN | @mehrosaboran #1
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇺🇸 US | TROJAN | @mehrosaboran #1, 🇺🇸 US | TROJAN | @v2ray_free_conf #1
+PSG-AUTO = url-test, 🇺🇸 US | TROJAN | @mehrosaboran #1, 🇺🇸 US | TROJAN | @v2ray_free_conf #1
+PSG-FALLBACK = fallback, 🇺🇸 US | TROJAN | @mehrosaboran #1, 🇺🇸 US | TROJAN | @v2ray_free_conf #1
 
 [Rule]
 GEOIP,IR,DIRECT

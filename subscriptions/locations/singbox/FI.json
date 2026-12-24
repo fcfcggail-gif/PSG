@@ -91,8 +91,9 @@
         "auto",
         "direct",
         "🇫🇮 FI | VLESS | @outline_ir #1",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-        "🇫🇮 FI | VLESS | @v2ray_collector #1",
+        "🇫🇮 FI | SS | @outlinereleasedkey #1",
+        "🇫🇮 FI | VMESS | @v2ray_collector #1",
+        "🇫🇮 FI | SS | @v2raych #1",
         "🇫🇮 FI | TROJAN | @vmesskhodam #1"
       ],
       "tag": "proxy",
@@ -102,8 +103,9 @@
       "interval": "10m",
       "outbounds": [
         "🇫🇮 FI | VLESS | @outline_ir #1",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-        "🇫🇮 FI | VLESS | @v2ray_collector #1",
+        "🇫🇮 FI | SS | @outlinereleasedkey #1",
+        "🇫🇮 FI | VMESS | @v2ray_collector #1",
+        "🇫🇮 FI | SS | @v2raych #1",
         "🇫🇮 FI | TROJAN | @vmesskhodam #1"
       ],
       "tag": "auto",
@@ -133,29 +135,38 @@
       }
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-      "type": "vless",
-      "server": "31.76.30.253",
-      "server_port": 8010,
-      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
-      "packet_encoding": "xudp"
+      "tag": "🇫🇮 FI | SS | @outlinereleasedkey #1",
+      "type": "shadowsocks",
+      "server": "107.149.35.18",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @v2ray_collector #1",
-      "type": "vless",
-      "server": "196.196.203.58",
-      "server_port": 443,
-      "uuid": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
-      "packet_encoding": "xudp",
+      "tag": "🇫🇮 FI | VMESS | @v2ray_collector #1",
+      "type": "vmess",
+      "server": "107.149.35.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "tag": "🇫🇮 FI | SS | @v2raych #1",
+      "type": "shadowsocks",
+      "server": "45.15.155.221",
+      "server_port": 1080,
+      "method": "YXV0bzo=",
+      "password": null
     },
     {
       "tag": "🇫🇮 FI | TROJAN | @vmesskhodam #1",
