@@ -105,7 +105,8 @@
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇫🇮 FI | VMESS | @v2ray_collector #1"
+        "🇸🇪 SE | VMESS | @v2ray_collector #1",
+        "🇨🇦 CA | VMESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -128,7 +129,8 @@
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇫🇮 FI | VMESS | @v2ray_collector #1"
+        "🇸🇪 SE | VMESS | @v2ray_collector #1",
+        "🇨🇦 CA | VMESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -489,9 +491,27 @@
       }
     },
     {
-      "tag": "🇫🇮 FI | VMESS | @v2ray_collector #1",
+      "tag": "🇸🇪 SE | VMESS | @v2ray_collector #1",
       "type": "vmess",
-      "server": "107.149.35.15",
+      "server": "62.93.166.184",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇨🇦 CA | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "178.93.212.222",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
