@@ -77,10 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇫🇮 FI | VLESS | @outline_ir #1",
         "🇫🇮 FI | SS | @outlinereleasedkey #1",
         "🇫🇮 FI | VMESS | @v2ray_collector #1",
-        "🇫🇮 FI | SS | @v2raych #1",
         "🇫🇮 FI | TROJAN | @vmesskhodam #1"
       ],
       "tag": "proxy",
@@ -89,10 +87,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇫🇮 FI | VLESS | @outline_ir #1",
         "🇫🇮 FI | SS | @outlinereleasedkey #1",
         "🇫🇮 FI | VMESS | @v2ray_collector #1",
-        "🇫🇮 FI | SS | @v2raych #1",
         "🇫🇮 FI | TROJAN | @vmesskhodam #1"
       ],
       "tag": "auto",
@@ -107,23 +103,6 @@
     {
       "tag": "bypass",
       "type": "direct"
-    },
-    {
-      "tag": "🇫🇮 FI | VLESS | @outline_ir #1",
-      "type": "vless",
-      "server": "static.237.152.62.46.clients.your-server.de",
-      "server_port": 8009,
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
     },
     {
       "tag": "🇫🇮 FI | SS | @outlinereleasedkey #1",
@@ -150,14 +129,6 @@
           "fingerprint": "chrome"
         }
       }
-    },
-    {
-      "tag": "🇫🇮 FI | SS | @v2raych #1",
-      "type": "shadowsocks",
-      "server": "45.15.155.221",
-      "server_port": 1080,
-      "method": "YXV0bzo=",
-      "password": null
     },
     {
       "tag": "🇫🇮 FI | TROJAN | @vmesskhodam #1",

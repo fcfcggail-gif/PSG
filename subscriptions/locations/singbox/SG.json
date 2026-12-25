@@ -90,9 +90,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇸🇬 SG | VLESS | @netfreedom0 #1",
         "🇸🇬 SG | SS | @outline_ir #1",
-        "🇸🇬 SG | VLESS | @v2rayexpress #1"
+        "🇸🇬 SG | VLESS | @v2rayexpress #1",
+        "🇸🇬 SG | VLESS | @v2rayprotocol #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -100,9 +100,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇸🇬 SG | VLESS | @netfreedom0 #1",
         "🇸🇬 SG | SS | @outline_ir #1",
-        "🇸🇬 SG | VLESS | @v2rayexpress #1"
+        "🇸🇬 SG | VLESS | @v2rayexpress #1",
+        "🇸🇬 SG | VLESS | @v2rayprotocol #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -114,11 +114,19 @@
       "type": "direct"
     },
     {
-      "tag": "🇸🇬 SG | VLESS | @netfreedom0 #1",
+      "tag": "🇸🇬 SG | SS | @outline_ir #1",
+      "type": "shadowsocks",
+      "server": "158.173.142.9",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
+    },
+    {
+      "tag": "🇸🇬 SG | VLESS | @v2rayexpress #1",
       "type": "vless",
-      "server": "147.93.173.45",
-      "server_port": 10444,
-      "uuid": "75c5f51b-d548-4eab-a26e-aa10fc3dbc7b",
+      "server": "5.223.42.211",
+      "server_port": 443,
+      "uuid": "9d33dc91-fb84-4f96-d9b1-fe28a230a94f",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -136,19 +144,11 @@
       }
     },
     {
-      "tag": "🇸🇬 SG | SS | @outline_ir #1",
-      "type": "shadowsocks",
-      "server": "158.173.142.9",
-      "server_port": 19999,
-      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
-      "password": null
-    },
-    {
-      "tag": "🇸🇬 SG | VLESS | @v2rayexpress #1",
+      "tag": "🇸🇬 SG | VLESS | @v2rayprotocol #1",
       "type": "vless",
-      "server": "5.223.42.211",
-      "server_port": 443,
-      "uuid": "9d33dc91-fb84-4f96-d9b1-fe28a230a94f",
+      "server": "103.106.229.177",
+      "server_port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

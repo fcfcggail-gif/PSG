@@ -120,7 +120,6 @@
         "🇺🇸 US | VLESS | @mrvpn1403 #4",
         "🇺🇸 US | VLESS | @msv2raynp #1",
         "🇺🇸 US | VLESS | @msv2raynp #2",
-        "🇺🇸 US | VLESS | @mtproxy22_v2ray #1",
         "🇺🇸 US | SS | @netfreedom0 #1",
         "🇺🇸 US | VLESS | @netmellianti #1",
         "🇺🇸 US | VLESS | @netmellianti #2",
@@ -140,8 +139,8 @@
         "🇺🇸 US | VMESS | @v2ray4win #2",
         "🇺🇸 US | TROJAN | @v2ray_collector #1",
         "🇺🇸 US | TROJAN | @v2ray_collector #2",
-        "🇺🇸 US | TROJAN | @v2ray_free_conf #1",
         "🇺🇸 US | VLESS | @v2ray_free_conf #1",
+        "🇺🇸 US | VLESS | @v2ray_free_conf #2",
         "🇺🇸 US | VLESS | @v2raych #1",
         "🇺🇸 US | VLESS | @v2raych #2",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
@@ -149,6 +148,7 @@
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #2",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #3",
         "🇺🇸 US | SS | @v2rayopen #1",
+        "🇺🇸 US | SS | @v2rayprotocol #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #2",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #3",
@@ -195,7 +195,6 @@
         "🇺🇸 US | VLESS | @mrvpn1403 #4",
         "🇺🇸 US | VLESS | @msv2raynp #1",
         "🇺🇸 US | VLESS | @msv2raynp #2",
-        "🇺🇸 US | VLESS | @mtproxy22_v2ray #1",
         "🇺🇸 US | SS | @netfreedom0 #1",
         "🇺🇸 US | VLESS | @netmellianti #1",
         "🇺🇸 US | VLESS | @netmellianti #2",
@@ -215,8 +214,8 @@
         "🇺🇸 US | VMESS | @v2ray4win #2",
         "🇺🇸 US | TROJAN | @v2ray_collector #1",
         "🇺🇸 US | TROJAN | @v2ray_collector #2",
-        "🇺🇸 US | TROJAN | @v2ray_free_conf #1",
         "🇺🇸 US | VLESS | @v2ray_free_conf #1",
+        "🇺🇸 US | VLESS | @v2ray_free_conf #2",
         "🇺🇸 US | VLESS | @v2raych #1",
         "🇺🇸 US | VLESS | @v2raych #2",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
@@ -224,6 +223,7 @@
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #2",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #3",
         "🇺🇸 US | SS | @v2rayopen #1",
+        "🇺🇸 US | SS | @v2rayprotocol #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #2",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #3",
@@ -709,23 +709,6 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇺🇸 US | VLESS | @mtproxy22_v2ray #1",
-      "type": "vless",
-      "server": "194.77.69.247",
-      "server_port": 443,
-      "uuid": "d3ef4b75-1bd6-4e0f-9c85-f30acd846006",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "🇺🇸 US | SS | @netfreedom0 #1",
       "type": "shadowsocks",
       "server": "193.151.160.9",
@@ -1002,11 +985,12 @@
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
     },
     {
-      "tag": "🇺🇸 US | TROJAN | @v2ray_free_conf #1",
-      "type": "trojan",
-      "server": "ipfaast2.kingmna.com",
+      "tag": "🇺🇸 US | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "48.103.126.9",
       "server_port": 443,
-      "password": "q40A_5jyfqg8X1i__GcNfA",
+      "uuid": "231feefb-a936-42f1-8d30-1fe424a7fb2c",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -1014,24 +998,51 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     },
     {
-      "tag": "🇺🇸 US | VLESS | @v2ray_free_conf #1",
+      "tag": "🇺🇸 US | VLESS | @v2ray_free_conf #2",
       "type": "vless",
-      "server": "67.219.151.14",
+      "server": "185.121.179.122",
+      "server_port": 443,
+      "uuid": "63c5f8b3-3d3d-46a9-ae1f-58635cdaf891",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 US | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "107.158.254.10",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
       "flow": "xtls-rprx-vision"
     },
     {
-      "tag": "🇺🇸 US | VLESS | @v2raych #1",
+      "tag": "🇺🇸 US | VLESS | @v2raych #2",
       "type": "vless",
-      "server": "app-sh-1.worlds-aii-agents.com",
+      "server": "aws52-f20e.ir-learn.com",
       "server_port": 443,
-      "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+      "uuid": "2818bf9f-edde-4fe2-aeb0-dd76ab33abb5",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -1041,22 +1052,12 @@
           "enabled": true,
           "fingerprint": "chrome"
         }
-      }
-    },
-    {
-      "tag": "🇺🇸 US | VLESS | @v2raych #2",
-      "type": "vless",
-      "server": "app-sh-1.worlds-aii-agents.com",
-      "server_port": 443,
-      "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": ""
         }
       }
     },
@@ -1125,6 +1126,14 @@
       "server": "173.244.56.9",
       "server_port": 443,
       "method": "YXV0bzo=",
+      "password": null
+    },
+    {
+      "tag": "🇺🇸 US | SS | @v2rayprotocol #1",
+      "type": "shadowsocks",
+      "server": "185.215.132.9",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
       "password": null
     },
     {
