@@ -25,6 +25,8 @@ dns:
 proxies: 
   - {"name": "🇫🇮 FI | VLESS | @outline_ir #1", "server": "p1real3.greewebservices.ir", "port": 1250, "type": "vless", "skip-cert-verify": true, "uuid": "aa835723-fd33-427d-9d44-50b12a17bfb1", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
   - {"name": "🇫🇮 FI | VMESS | @outlinereleasedkey #1", "server": "107.149.35.15", "port": 11371, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇫🇮 FI | VLESS | @v2raych #1", "server": "static.137.156.181.135.clients.your-server.de", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "48ac211a-559a-4273-adb7-35281587a7e2", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇮 FI | VLESS | @v2raych #2", "server": "static.137.156.181.135.clients.your-server.de", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "48ac211a-559a-4273-adb7-35281587a7e2", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇫🇮 FI | TROJAN | @vmesskhodam #1", "server": "31.76.102.62", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5", "sni": "static.anmbl.com"}
 
 proxy-groups:
@@ -41,6 +43,8 @@ proxy-groups:
     proxies: 
       - '🇫🇮 FI | VLESS | @outline_ir #1'
       - '🇫🇮 FI | VMESS | @outlinereleasedkey #1'
+      - '🇫🇮 FI | VLESS | @v2raych #1'
+      - '🇫🇮 FI | VLESS | @v2raych #2'
       - '🇫🇮 FI | TROJAN | @vmesskhodam #1'
 
   - name: 🌍 Global Media
