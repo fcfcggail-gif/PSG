@@ -82,7 +82,8 @@
         "KingRezaPahlavi",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇸🇪 SE | VMESS | @v2ray_collector #1"
+        "🇦🇪 AE | VMESS | @v2ray_collector #1",
+        "🇫🇷 FR | VMESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -95,7 +96,8 @@
         "KingRezaPahlavi",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇸🇪 SE | VMESS | @v2ray_collector #1"
+        "🇦🇪 AE | VMESS | @v2ray_collector #1",
+        "🇫🇷 FR | VMESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -217,9 +219,9 @@
       }
     },
     {
-      "tag": "🇸🇪 SE | VMESS | @v2ray_collector #1",
+      "tag": "🇦🇪 AE | VMESS | @v2ray_collector #1",
       "type": "vmess",
-      "server": "62.93.166.184",
+      "server": "151.247.88.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -231,6 +233,22 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇷 FR | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "51.68.34.78",
+      "server_port": 20327,
+      "uuid": "5485ddcf-562b-4638-b92e-5eabfe60ad86",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/bp-vmess",
+        "headers": {
+          "Host": ""
         }
       }
     }
