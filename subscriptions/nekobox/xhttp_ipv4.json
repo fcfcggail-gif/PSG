@@ -94,7 +94,8 @@
         "🇫🇮 FI | VLESS | @v2ray_collector #1",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
-        "🇺🇸 US | VLESS | @v2rayngvpn_1 #1"
+        "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
+        "🇩🇪 DE | VLESS | @v2rayprotocol #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -119,7 +120,8 @@
         "🇫🇮 FI | VLESS | @v2ray_collector #1",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
-        "🇺🇸 US | VLESS | @v2rayngvpn_1 #1"
+        "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
+        "🇩🇪 DE | VLESS | @v2rayprotocol #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -424,6 +426,23 @@
       "server_port": 56858,
       "uuid": "d51a5e3c-7779-43a4-a980-89a652653788",
       "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @v2rayprotocol #1",
+      "type": "vless",
+      "server": "193.148.253.228",
+      "server_port": 443,
+      "uuid": "bfa64ad8-5318-405f-a715-06d5b3479681",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {

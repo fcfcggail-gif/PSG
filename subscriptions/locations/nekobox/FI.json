@@ -77,8 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
         "🇫🇮 FI | VLESS | @outline_ir #1",
-        "🇫🇮 FI | VMESS | @outlinereleasedkey #1",
         "🇫🇮 FI | VLESS | @v2ray_collector #1"
       ],
       "tag": "proxy",
@@ -87,8 +87,8 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
         "🇫🇮 FI | VLESS | @outline_ir #1",
-        "🇫🇮 FI | VMESS | @outlinereleasedkey #1",
         "🇫🇮 FI | VLESS | @v2ray_collector #1"
       ],
       "tag": "auto",
@@ -103,6 +103,28 @@
     {
       "tag": "bypass",
       "type": "direct"
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
+      "type": "vless",
+      "server": "177.3.214.49",
+      "server_port": 443,
+      "uuid": "eb61cd28-3131-412d-9948-68c79f178815",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇫🇮 FI | VLESS | @outline_ir #1",
@@ -123,24 +145,6 @@
           "public_key": "",
           "short_id": "",
           "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 FI | VMESS | @outlinereleasedkey #1",
-      "type": "vmess",
-      "server": "107.149.35.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
         }
       }
     },
