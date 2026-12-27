@@ -97,7 +97,6 @@
         "🇺🇸 US | VLESS | @ehsawn8 #1",
         "🇺🇸 US | TROJAN | @free4allvpn #1",
         "🇺🇸 US | VLESS | @free4allvpn #1",
-        "🇺🇸 US | TROJAN | @free4allvpn #2",
         "🇺🇸 US | VMESS | @freev2rays #1",
         "🇺🇸 US | VLESS | @garnet_free #1",
         "🇺🇸 US | VLESS | @garnet_free #2",
@@ -143,13 +142,14 @@
         "🇺🇸 US | VMESS | @v2ray4win #2",
         "🇺🇸 US | TROJAN | @v2ray_collector #1",
         "🇺🇸 US | VMESS | @v2ray_free_conf #1",
-        "🇺🇸 US | SS | @v2raych #1",
+        "🇺🇸 US | VLESS | @v2raych #1",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #2",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #3",
         "🇺🇸 US | VLESS | @v2rayprotocol #1",
         "🇺🇸 US | SS | @v2rayprotocol #1",
+        "🇺🇸 US | VLESS | @v2rayprotocol #2",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #2",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #3",
@@ -174,7 +174,6 @@
         "🇺🇸 US | VLESS | @ehsawn8 #1",
         "🇺🇸 US | TROJAN | @free4allvpn #1",
         "🇺🇸 US | VLESS | @free4allvpn #1",
-        "🇺🇸 US | TROJAN | @free4allvpn #2",
         "🇺🇸 US | VMESS | @freev2rays #1",
         "🇺🇸 US | VLESS | @garnet_free #1",
         "🇺🇸 US | VLESS | @garnet_free #2",
@@ -220,13 +219,14 @@
         "🇺🇸 US | VMESS | @v2ray4win #2",
         "🇺🇸 US | TROJAN | @v2ray_collector #1",
         "🇺🇸 US | VMESS | @v2ray_free_conf #1",
-        "🇺🇸 US | SS | @v2raych #1",
+        "🇺🇸 US | VLESS | @v2raych #1",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #2",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #3",
         "🇺🇸 US | VLESS | @v2rayprotocol #1",
         "🇺🇸 US | SS | @v2rayprotocol #1",
+        "🇺🇸 US | VLESS | @v2rayprotocol #2",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #2",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #3",
@@ -358,22 +358,6 @@
       "server_port": 80,
       "uuid": "02d87d00-c769-48d8-91cb-bd05e2f62790",
       "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇺🇸 US | TROJAN | @free4allvpn #2",
-      "type": "trojan",
-      "server": "23.247.137.64",
-      "server_port": 443,
-      "password": "3c4e10af98c30972",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
     },
     {
       "tag": "🇺🇸 US | VMESS | @freev2rays #1",
@@ -1063,7 +1047,7 @@
     {
       "tag": "🇺🇸 US | VMESS | @v2ray_free_conf #1",
       "type": "vmess",
-      "server": "107.158.254.10",
+      "server": "67.220.95.24",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -1079,12 +1063,21 @@
       }
     },
     {
-      "tag": "🇺🇸 US | SS | @v2raych #1",
-      "type": "shadowsocks",
-      "server": "usa.sorcekade.ir",
-      "server_port": 1080,
-      "method": "YXV0bzo=",
-      "password": null
+      "tag": "🇺🇸 US | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "152.67.255.223",
+      "server_port": 443,
+      "uuid": "21c3e20d-f0e2-4d6c-b489-bc8801686fed",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇺🇸 US | VLESS | @v2rayngconfiig #1",
@@ -1169,6 +1162,28 @@
       "server_port": 19999,
       "method": "YXV0bzo=",
       "password": null
+    },
+    {
+      "tag": "🇺🇸 US | VLESS | @v2rayprotocol #2",
+      "type": "vless",
+      "server": "159.89.87.21",
+      "server_port": 28190,
+      "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",

@@ -104,6 +104,8 @@
         "🇽🇽 XX | VLESS | @proxie #6",
         "🇺🇸 US | VLESS | @proxygrizzly #1",
         "🇺🇸 US | VLESS | @qeshmserver #1",
+        "🇸🇨 SC | VLESS | @v2raych #1",
+        "🇸🇨 SC | VLESS | @v2raych #2",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
@@ -114,8 +116,7 @@
         "🇩🇪 DE | VLESS | @mehrosaboran #1",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇺🇸 US | VLESS | @outline_ir #1",
-        "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇳🇿 NZ | VLESS | @v2rayprotocol #1"
+        "🇽🇽 XX | VLESS | @proxy_confiingir #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -137,6 +138,8 @@
         "🇽🇽 XX | VLESS | @proxie #6",
         "🇺🇸 US | VLESS | @proxygrizzly #1",
         "🇺🇸 US | VLESS | @qeshmserver #1",
+        "🇸🇨 SC | VLESS | @v2raych #1",
+        "🇸🇨 SC | VLESS | @v2raych #2",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
@@ -147,8 +150,7 @@
         "🇩🇪 DE | VLESS | @mehrosaboran #1",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇺🇸 US | VLESS | @outline_ir #1",
-        "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇳🇿 NZ | VLESS | @v2rayprotocol #1"
+        "🇽🇽 XX | VLESS | @proxy_confiingir #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -392,6 +394,40 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇸🇨 SC | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "196.240.7.7",
+      "server_port": 443,
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇨 SC | VLESS | @v2raych #2",
+      "type": "vless",
+      "server": "196.240.7.7",
+      "server_port": 443,
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
       "type": "vless",
       "server": "104.20.46.193",
@@ -540,14 +576,6 @@
           "fingerprint": "chrome"
         }
       }
-    },
-    {
-      "tag": "🇳🇿 NZ | VLESS | @v2rayprotocol #1",
-      "type": "vless",
-      "server": "ipviip.kingmna.com",
-      "server_port": 2087,
-      "uuid": "802a12fe-44f6-450e-91db-c1c796d6550e",
-      "packet_encoding": "xudp"
     }
   ],
   "route": {
