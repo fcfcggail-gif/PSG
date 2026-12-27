@@ -91,7 +91,8 @@
         "auto",
         "direct",
         "🇫🇮 FI | VLESS | @outline_ir #1",
-        "🇫🇮 FI | VMESS | @outlinereleasedkey #1"
+        "🇫🇮 FI | VMESS | @outlinereleasedkey #1",
+        "🇫🇮 FI | VLESS | @v2ray_collector #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -100,7 +101,8 @@
       "interval": "10m",
       "outbounds": [
         "🇫🇮 FI | VLESS | @outline_ir #1",
-        "🇫🇮 FI | VMESS | @outlinereleasedkey #1"
+        "🇫🇮 FI | VMESS | @outlinereleasedkey #1",
+        "🇫🇮 FI | VLESS | @v2ray_collector #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -144,6 +146,23 @@
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @v2ray_collector #1",
+      "type": "vless",
+      "server": "196.196.203.58",
+      "server_port": 443,
+      "uuid": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,
