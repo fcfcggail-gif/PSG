@@ -92,7 +92,7 @@
         "direct",
         "🇦🇹 AT | SS | @flyv2ray #1",
         "🇦🇹 AT | TROJAN | @mpproxy #1",
-        "🇦🇹 AT | VMESS | @v2raych #1"
+        "🇦🇹 AT | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -102,7 +102,7 @@
       "outbounds": [
         "🇦🇹 AT | SS | @flyv2ray #1",
         "🇦🇹 AT | TROJAN | @mpproxy #1",
-        "🇦🇹 AT | VMESS | @v2raych #1"
+        "🇦🇹 AT | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -138,16 +138,15 @@
       }
     },
     {
-      "tag": "🇦🇹 AT | VMESS | @v2raych #1",
-      "type": "vmess",
-      "server": "leviko-at9219.shopingggg.ir",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "tag": "🇦🇹 AT | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "67.159.17.117",
+      "server_port": 443,
+      "uuid": "4be71a5d-e218-4eff-9c03-314744957519",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,

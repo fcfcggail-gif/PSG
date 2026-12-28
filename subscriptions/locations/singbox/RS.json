@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgUEw=
+//profile-title: base64:UFNHIHwgUlM=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,8 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
-        "🇵🇱 PL | VLESS | @vpn_ioss #1"
+        "🇷🇸 RS | VMESS | @v2ray_collector #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -99,8 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
-        "🇵🇱 PL | VLESS | @vpn_ioss #1"
+        "🇷🇸 RS | VMESS | @v2ray_collector #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -112,46 +110,20 @@
       "type": "direct"
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
-      "type": "vless",
-      "server": "135.126.121.129",
-      "server_port": 22280,
-      "uuid": "a8dce7e0-e967-478b-82d9-bd8b20bc786f",
-      "packet_encoding": "xudp",
+      "tag": "🇷🇸 RS | VMESS | @v2ray_collector #1",
+      "type": "vmess",
+      "server": "87.86.210.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇵🇱 PL | VLESS | @vpn_ioss #1",
-      "type": "vless",
-      "server": "144.31.5.74",
-      "server_port": 443,
-      "uuid": "de84ebc1-b565-4036-8bdd-5e6e3612a516",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     }

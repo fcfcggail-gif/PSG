@@ -77,9 +77,10 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇷🇺 RU | SS | @mtproxy22_v2ray #1",
+        "🇷🇺 RU | SS | @filtershekan_channel #1",
         "🇷🇺 RU | VLESS | @outline_ir #1",
         "🇷🇺 RU | VLESS | @selinc #1",
+        "🇷🇺 RU | VLESS | @v2ray_free_conf #1",
         "🇷🇺 RU | VLESS | @v2ray_youtube #1",
         "🇷🇺 RU | VLESS | @v2rayprotocol #1"
       ],
@@ -89,9 +90,10 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇷🇺 RU | SS | @mtproxy22_v2ray #1",
+        "🇷🇺 RU | SS | @filtershekan_channel #1",
         "🇷🇺 RU | VLESS | @outline_ir #1",
         "🇷🇺 RU | VLESS | @selinc #1",
+        "🇷🇺 RU | VLESS | @v2ray_free_conf #1",
         "🇷🇺 RU | VLESS | @v2ray_youtube #1",
         "🇷🇺 RU | VLESS | @v2rayprotocol #1"
       ],
@@ -109,7 +111,7 @@
       "type": "direct"
     },
     {
-      "tag": "🇷🇺 RU | SS | @mtproxy22_v2ray #1",
+      "tag": "🇷🇺 RU | SS | @filtershekan_channel #1",
       "type": "shadowsocks",
       "server": "185.184.128.1",
       "server_port": 22,
@@ -152,6 +154,28 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 RU | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "138.16.185.27",
+      "server_port": 443,
+      "uuid": "Fluffy_VPN-31IiMnqX",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     },
