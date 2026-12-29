@@ -79,7 +79,7 @@
         "direct",
         "🇦🇹 AT | SS | @flyv2ray #1",
         "🇦🇹 AT | TROJAN | @mpproxy #1",
-        "🇦🇹 AT | VLESS | @v2ray_free_conf #1"
+        "🇦🇹 AT | VMESS | @v2ray_collector #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -89,7 +89,7 @@
       "outbounds": [
         "🇦🇹 AT | SS | @flyv2ray #1",
         "🇦🇹 AT | TROJAN | @mpproxy #1",
-        "🇦🇹 AT | VLESS | @v2ray_free_conf #1"
+        "🇦🇹 AT | VMESS | @v2ray_collector #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -129,15 +129,16 @@
       }
     },
     {
-      "tag": "🇦🇹 AT | VLESS | @v2ray_free_conf #1",
-      "type": "vless",
-      "server": "67.159.17.117",
-      "server_port": 443,
-      "uuid": "4be71a5d-e218-4eff-9c03-314744957519",
-      "packet_encoding": "xudp",
+      "tag": "🇦🇹 AT | VMESS | @v2ray_collector #1",
+      "type": "vmess",
+      "server": "95.177.87.46",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true,
         "utls": {
           "enabled": true,
