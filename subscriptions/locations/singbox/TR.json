@@ -90,12 +90,12 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇹🇷 TR | VLESS | @NamiraConfigs #1",
         "🇹🇷 TR | VLESS | @netmellianti #1",
         "🇹🇷 TR | VLESS | @outline_ir #1",
-        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
-        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #2",
-        "🇹🇷 TR | VLESS | @vmesskhodam #1"
+        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @v2raych #2",
+        "🇹🇷 TR | VLESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -103,12 +103,12 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇹🇷 TR | VLESS | @NamiraConfigs #1",
         "🇹🇷 TR | VLESS | @netmellianti #1",
         "🇹🇷 TR | VLESS | @outline_ir #1",
-        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
-        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #2",
-        "🇹🇷 TR | VLESS | @vmesskhodam #1"
+        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @v2raych #2",
+        "🇹🇷 TR | VLESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -118,14 +118,6 @@
     {
       "tag": "direct",
       "type": "direct"
-    },
-    {
-      "tag": "🇹🇷 TR | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 8443,
-      "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f",
-      "packet_encoding": "xudp"
     },
     {
       "tag": "🇹🇷 TR | VLESS | @netmellianti #1",
@@ -172,28 +164,78 @@
       }
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+      "tag": "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 8443,
-      "uuid": "411ea31f-a1ba-4a70-9cfc-c59b00a6932d",
+      "server": "tr-ip.voidnetmono.com",
+      "server_port": 1111,
+      "uuid": "e96e2c94-1bab-4a64-b213-af18019a8930",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "game.celvixo.ir",
+      "server_port": 2087,
+      "uuid": "d85c0ff8-d9cc-4539-e258-fb412700620b",
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #2",
+      "tag": "🇹🇷 TR | VLESS | @v2raych #2",
       "type": "vless",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 8443,
-      "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
-      "packet_encoding": "xudp"
+      "server": "sawyers-debrief.sports-streams.org",
+      "server_port": 443,
+      "uuid": "729345ab-f70a-4a30-9104-3b29f5fcdc2e",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @vmesskhodam #1",
+      "tag": "🇹🇷 TR | VLESS | @vpn_ioss #1",
       "type": "vless",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 8443,
-      "uuid": "1a7f0bc2-ffcd-4782-b340-d8495ebd9544",
-      "packet_encoding": "xudp"
+      "server": "206.1.98.213",
+      "server_port": 443,
+      "uuid": "4be71a5d-e218-4eff-9c03-314744957519",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

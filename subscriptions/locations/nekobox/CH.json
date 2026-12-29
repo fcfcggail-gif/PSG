@@ -79,9 +79,8 @@
         "direct",
         "🇨🇭 CH | VLESS | @flyv2ray #1",
         "🇨🇭 CH | SS | @free1_vpn #1",
-        "🇨🇭 CH | SS | @outlinereleasedkey #1",
         "🇨🇭 CH | VLESS | @v2ray_collector #1",
-        "🇨🇭 CH | VLESS | @v2raych #1"
+        "🇨🇭 CH | SS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -91,9 +90,8 @@
       "outbounds": [
         "🇨🇭 CH | VLESS | @flyv2ray #1",
         "🇨🇭 CH | SS | @free1_vpn #1",
-        "🇨🇭 CH | SS | @outlinereleasedkey #1",
         "🇨🇭 CH | VLESS | @v2ray_collector #1",
-        "🇨🇭 CH | VLESS | @v2raych #1"
+        "🇨🇭 CH | SS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -139,14 +137,6 @@
       "password": null
     },
     {
-      "tag": "🇨🇭 CH | SS | @outlinereleasedkey #1",
-      "type": "shadowsocks",
-      "server": "23.166.88.63",
-      "server_port": 19999,
-      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
-      "password": null
-    },
-    {
       "tag": "🇨🇭 CH | VLESS | @v2ray_collector #1",
       "type": "vless",
       "server": "178.83.209.106",
@@ -169,26 +159,12 @@
       }
     },
     {
-      "tag": "🇨🇭 CH | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "31.76.104.177",
-      "server_port": 11443,
-      "uuid": "be9c4d17-8af3-4d48-aedf-c939158d1691",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
+      "tag": "🇨🇭 CH | SS | @v2ray_free_conf #1",
+      "type": "shadowsocks",
+      "server": "79.127.184.101",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
     }
   ],
   "route": {
