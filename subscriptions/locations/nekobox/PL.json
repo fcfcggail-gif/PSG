@@ -77,8 +77,11 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇵🇱 PL | VLESS | @NamiraConfigs #1",
         "🇵🇱 PL | VLESS | @mehrosaboran #1",
-        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1"
+        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
+        "🇵🇱 PL | VLESS | @v2ray_free_conf #1",
+        "🇵🇱 PL | VLESS | @v2ray_free_conf #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -86,8 +89,11 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇵🇱 PL | VLESS | @NamiraConfigs #1",
         "🇵🇱 PL | VLESS | @mehrosaboran #1",
-        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1"
+        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
+        "🇵🇱 PL | VLESS | @v2ray_free_conf #1",
+        "🇵🇱 PL | VLESS | @v2ray_free_conf #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,6 +107,28 @@
     {
       "tag": "bypass",
       "type": "direct"
+    },
+    {
+      "tag": "🇵🇱 PL | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "82.22.41.62",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇵🇱 PL | VLESS | @mehrosaboran #1",
@@ -117,6 +145,50 @@
       "server_port": 8443,
       "uuid": "bf52369e-108b-424a-b8fb-d6fd92bfd50f",
       "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇵🇱 PL | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "195.133.80.217",
+      "server_port": 4443,
+      "uuid": "4fa99947-1d0a-4b57-a299-3295f9b4143f",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇵🇱 PL | VLESS | @v2ray_free_conf #2",
+      "type": "vless",
+      "server": "151.115.89.179",
+      "server_port": 7382,
+      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

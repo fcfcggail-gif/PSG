@@ -23,8 +23,11 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
+  - {"name": "🇵🇱 PL | VLESS | @NamiraConfigs #1", "server": "82.22.41.62", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
   - {"name": "🇵🇱 PL | VLESS | @mehrosaboran #1", "server": "80.47.13.5", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "bf52369e-108b-424a-b8fb-d6fd92bfd50f", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1", "server": "80.47.13.5", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "bf52369e-108b-424a-b8fb-d6fd92bfd50f", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇵🇱 PL | VLESS | @v2ray_free_conf #1", "server": "195.133.80.217", "port": 4443, "type": "vless", "skip-cert-verify": true, "uuid": "4fa99947-1d0a-4b57-a299-3295f9b4143f", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇵🇱 PL | VLESS | @v2ray_free_conf #2", "server": "151.115.89.179", "port": 7382, "type": "vless", "skip-cert-verify": true, "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +41,11 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
+      - '🇵🇱 PL | VLESS | @NamiraConfigs #1'
       - '🇵🇱 PL | VLESS | @mehrosaboran #1'
       - '🇵🇱 PL | VLESS | @mtproxy22_v2ray #1'
+      - '🇵🇱 PL | VLESS | @v2ray_free_conf #1'
+      - '🇵🇱 PL | VLESS | @v2ray_free_conf #2'
 
   - name: 🌍 Global Media
     type: select
