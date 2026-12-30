@@ -103,6 +103,9 @@
         "🇬🇧 GB | VLESS | @privatevpns #1",
         "🇬🇧 GB | VLESS | @privatevpns #2",
         "🇬🇧 GB | TROJAN | @prrofile_purple #1",
+        "🇬🇧 GB | TROJAN | @prrofile_purple #2",
+        "🇬🇧 GB | VLESS | @v2ray_free_conf #1",
+        "🇬🇧 GB | VLESS | @v2raych #1",
         "🇬🇧 GB | SS | @v2rayng3 #1",
         "🇬🇧 GB | SS | @v2rayng3 #2",
         "🇬🇧 GB | VLESS | @v2rayngvpn_1 #1",
@@ -115,7 +118,8 @@
         "🇬🇧 GB | VLESS | @vlessconfig #1",
         "🇬🇧 GB | VLESS | @vlessconfig #2",
         "🇬🇧 GB | SS | @vmesskhodam #1",
-        "🇬🇧 GB | SS | @vmesskhodam #2"
+        "🇬🇧 GB | SS | @vmesskhodam #2",
+        "🇬🇧 GB | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -136,6 +140,9 @@
         "🇬🇧 GB | VLESS | @privatevpns #1",
         "🇬🇧 GB | VLESS | @privatevpns #2",
         "🇬🇧 GB | TROJAN | @prrofile_purple #1",
+        "🇬🇧 GB | TROJAN | @prrofile_purple #2",
+        "🇬🇧 GB | VLESS | @v2ray_free_conf #1",
+        "🇬🇧 GB | VLESS | @v2raych #1",
         "🇬🇧 GB | SS | @v2rayng3 #1",
         "🇬🇧 GB | SS | @v2rayng3 #2",
         "🇬🇧 GB | VLESS | @v2rayngvpn_1 #1",
@@ -148,7 +155,8 @@
         "🇬🇧 GB | VLESS | @vlessconfig #1",
         "🇬🇧 GB | VLESS | @vlessconfig #2",
         "🇬🇧 GB | SS | @vmesskhodam #1",
-        "🇬🇧 GB | SS | @vmesskhodam #2"
+        "🇬🇧 GB | SS | @vmesskhodam #2",
+        "🇬🇧 GB | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -210,9 +218,9 @@
     {
       "tag": "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1",
       "type": "vless",
-      "server": "89.125.124.254",
+      "server": "194.164.31.175",
       "server_port": 443,
-      "uuid": "8e8aed49-cd8c-4673-9673-28f274a1f861",
+      "uuid": "3c82bbe9-ad4c-4c13-a0d7-da693881b02f",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -282,6 +290,66 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇬🇧 GB | TROJAN | @prrofile_purple #2",
+      "type": "trojan",
+      "server": "151.101.56.90",
+      "server_port": 443,
+      "password": "miTivpn",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇬🇧 GB | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "178.107.58.7",
+      "server_port": 443,
+      "uuid": "507138da-7e9c-45e5-b72c-2afacab290a5",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇬🇧 GB | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "142.202.51.112",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     },
@@ -414,6 +482,29 @@
       "server_port": 8080,
       "method": "Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ==",
       "password": null
+    },
+    {
+      "tag": "🇬🇧 GB | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "leviko-gb5946.shopingggg.ir",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {
