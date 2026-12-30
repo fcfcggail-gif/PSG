@@ -93,16 +93,19 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #2",
         "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇺🇸 US | VLESS | @bored_vpn #2",
+        "🇺🇸 US | VLESS | @bored_vpn #3",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇩🇪 DE | VLESS | @kafing_2 #1",
         "🇺🇸 US | VLESS | @mehrosaboran #1",
-        "🇺🇸 US | VLESS | @mehrosaboran #2",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇸🇨 SC | VLESS | @orange_vpns #1",
         "🇺🇸 US | VLESS | @outline_ir #1",
-        "🇽🇽 XX | VLESS | @proxy_confiingir #2"
+        "🇽🇽 XX | VLESS | @proxy_confiingir #2",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #3"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -113,16 +116,19 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #2",
         "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇺🇸 US | VLESS | @bored_vpn #2",
+        "🇺🇸 US | VLESS | @bored_vpn #3",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇩🇪 DE | VLESS | @kafing_2 #1",
         "🇺🇸 US | VLESS | @mehrosaboran #1",
-        "🇺🇸 US | VLESS | @mehrosaboran #2",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇸🇨 SC | VLESS | @orange_vpns #1",
         "🇺🇸 US | VLESS | @outline_ir #1",
-        "🇽🇽 XX | VLESS | @proxy_confiingir #2"
+        "🇽🇽 XX | VLESS | @proxy_confiingir #2",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #3"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -206,7 +212,40 @@
       }
     },
     {
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "s.tu3pars.ir",
+      "server_port": 42094,
+      "uuid": "83915f41-d3ae-4ce3-b6be-314e2929e551",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #2",
+      "type": "vless",
+      "server": "host.taghvimtime.ir",
+      "server_port": 8443,
+      "uuid": "501dd094-eb7e-4c52-9457-04333cc04744",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇺🇸 US | VLESS | @bored_vpn #1",
+      "type": "vless",
+      "server": "vip.azki.lifestyle",
+      "server_port": 443,
+      "uuid": "4edaca83-fb12-4428-9f24-f04a46e2b248",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 US | VLESS | @bored_vpn #2",
       "type": "vless",
       "server": "ip-f2.bntabriz.ir",
       "server_port": 443,
@@ -223,7 +262,7 @@
       }
     },
     {
-      "tag": "🇺🇸 US | VLESS | @bored_vpn #2",
+      "tag": "🇺🇸 US | VLESS | @bored_vpn #3",
       "type": "vless",
       "server": "ip-f2.bntabriz.ir",
       "server_port": 443,
@@ -291,23 +330,6 @@
       }
     },
     {
-      "tag": "🇺🇸 US | VLESS | @mehrosaboran #2",
-      "type": "vless",
-      "server": "ipv44.zedmodeonfu.cyou",
-      "server_port": 443,
-      "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
       "type": "vless",
       "server": "op.morafest.com",
@@ -359,6 +381,23 @@
       "tls": {
         "enabled": true,
         "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #3",
+      "type": "vless",
+      "server": "host.taghvimtime.ir",
+      "server_port": 8443,
+      "uuid": "501dd094-eb7e-4c52-9457-04333cc04744",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "host.taghvimtime.ir",
         "insecure": true,
         "utls": {
           "enabled": true,

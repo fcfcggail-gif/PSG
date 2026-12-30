@@ -88,14 +88,16 @@
         "🇮🇷 IR | VLESS | @netmellianti #1",
         "🇮🇷 IR | VLESS | @nn_vpn #1",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
+        "🇮🇷 IR | VLESS | @orange_vpns #1",
         "🇮🇷 IR | VLESS | @prooxyk #1",
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
         "🇮🇷 IR | VLESS | @v2raych #1",
+        "🇮🇷 IR | VLESS | @v2raych #2",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
+        "🇮🇷 IR | VLESS | @v2rayprotocol #1",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
-        "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
-        "🇮🇷 IR | VLESS | @vmesskhodam #1"
+        "🇮🇷 IR | VLESS | @v_2rayngvpn #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -114,14 +116,16 @@
         "🇮🇷 IR | VLESS | @netmellianti #1",
         "🇮🇷 IR | VLESS | @nn_vpn #1",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
+        "🇮🇷 IR | VLESS | @orange_vpns #1",
         "🇮🇷 IR | VLESS | @prooxyk #1",
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
         "🇮🇷 IR | VLESS | @v2raych #1",
+        "🇮🇷 IR | VLESS | @v2raych #2",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
+        "🇮🇷 IR | VLESS | @v2rayprotocol #1",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
-        "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
-        "🇮🇷 IR | VLESS | @vmesskhodam #1"
+        "🇮🇷 IR | VLESS | @v_2rayngvpn #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -253,6 +257,23 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇮🇷 IR | VLESS | @orange_vpns #1",
+      "type": "vless",
+      "server": "v5p.sabermusic.ir",
+      "server_port": 443,
+      "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇮🇷 IR | VLESS | @prooxyk #1",
       "type": "vless",
       "server": "avalpardakht.com",
@@ -279,10 +300,36 @@
     {
       "tag": "🇮🇷 IR | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "ud-hel3.honeycdn.org",
-      "server_port": 8443,
-      "uuid": "8b9ba800-3689-4361-80f3-ce1cecdaef04",
-      "packet_encoding": "xudp"
+      "server": "185.143.233.235",
+      "server_port": 443,
+      "uuid": "47593dfd-cd4e-40f0-bf2b-12e80571f706",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @v2raych #2",
+      "type": "vless",
+      "server": "185.143.233.235",
+      "server_port": 443,
+      "uuid": "47593dfd-cd4e-40f0-bf2b-12e80571f706",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
@@ -307,23 +354,7 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
-      "type": "vless",
-      "server": "www.zula.ir",
-      "server_port": 80,
-      "uuid": "55737b22-c50a-491a-8cd3-69f84e67e3f7",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
-      "type": "vless",
-      "server": "www.zula.ir",
-      "server_port": 80,
-      "uuid": "bfe63cc5-412d-4aa7-b04e-75c9d52b5831",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @vmesskhodam #1",
+      "tag": "🇮🇷 IR | VLESS | @v2rayprotocol #1",
       "type": "vless",
       "server": "5.61.28.51",
       "server_port": 443,
@@ -338,6 +369,22 @@
           "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
+      "type": "vless",
+      "server": "www.zula.ir",
+      "server_port": 80,
+      "uuid": "55737b22-c50a-491a-8cd3-69f84e67e3f7",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
+      "type": "vless",
+      "server": "www.zula.ir",
+      "server_port": 80,
+      "uuid": "bfe63cc5-412d-4aa7-b04e-75c9d52b5831",
+      "packet_encoding": "xudp"
     }
   ],
   "route": {
