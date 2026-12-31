@@ -85,11 +85,12 @@
         "🇺🇸 US | VLESS | @bored_vpn #3",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇩🇪 DE | VLESS | @kafing_2 #1",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇸🇨 SC | VLESS | @orange_vpns #1",
         "🇺🇸 US | VLESS | @outline_ir #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇯🇵 JP | VLESS | @v2raych #2"
+        "🇩🇪 DE | VLESS | @v2rayopen #1",
+        "🇺🇸 US | VLESS | @v2rayprotocol #1",
+        "🇮🇷 IR | VLESS | @v2rayprotocol #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -105,11 +106,12 @@
         "🇺🇸 US | VLESS | @bored_vpn #3",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇩🇪 DE | VLESS | @kafing_2 #1",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇸🇨 SC | VLESS | @orange_vpns #1",
         "🇺🇸 US | VLESS | @outline_ir #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇯🇵 JP | VLESS | @v2raych #2"
+        "🇩🇪 DE | VLESS | @v2rayopen #1",
+        "🇺🇸 US | VLESS | @v2rayprotocol #1",
+        "🇮🇷 IR | VLESS | @v2rayprotocol #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -282,14 +284,6 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
-      "type": "vless",
-      "server": "op.morafest.com",
-      "server_port": 2087,
-      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
-      "packet_encoding": "xudp"
-    },
-    {
       "tag": "🇸🇨 SC | VLESS | @orange_vpns #1",
       "type": "vless",
       "server": "api.ferrin.uk",
@@ -341,11 +335,36 @@
       }
     },
     {
-      "tag": "🇯🇵 JP | VLESS | @v2raych #2",
+      "tag": "🇩🇪 DE | VLESS | @v2rayopen #1",
       "type": "vless",
-      "server": "vps2.1215829279.asia",
-      "server_port": 5580,
-      "uuid": "840e22c7-5625-4094-8d09-95245f3172fb",
+      "server": "afshin.daltoonserver.ir",
+      "server_port": 8989,
+      "uuid": "78ba9962-c7cb-441e-80a9-8e808b35ece3",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇺🇸 US | VLESS | @v2rayprotocol #1",
+      "type": "vless",
+      "server": "ipv44.zedmodeonfu.cyou",
+      "server_port": 443,
+      "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @v2rayprotocol #2",
+      "type": "vless",
+      "server": "meli-shekanpars.netbazshop.ir",
+      "server_port": 5757,
+      "uuid": "70c12908-1c31-416a-871c-aac1434e6408",
       "packet_encoding": "xudp"
     }
   ],

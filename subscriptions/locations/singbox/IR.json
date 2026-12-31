@@ -100,8 +100,8 @@
         "🇮🇷 IR | VLESS | @mpproxy #1",
         "🇮🇷 IR | VLESS | @netmellianti #1",
         "🇮🇷 IR | VLESS | @nn_vpn #1",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇮🇷 IR | VLESS | @orange_vpns #1",
+        "🇮🇷 IR | VLESS | @orange_vpns #2",
         "🇮🇷 IR | VLESS | @prooxyk #1",
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
@@ -128,8 +128,8 @@
         "🇮🇷 IR | VLESS | @mpproxy #1",
         "🇮🇷 IR | VLESS | @netmellianti #1",
         "🇮🇷 IR | VLESS | @nn_vpn #1",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇮🇷 IR | VLESS | @orange_vpns #1",
+        "🇮🇷 IR | VLESS | @orange_vpns #2",
         "🇮🇷 IR | VLESS | @prooxyk #1",
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
@@ -258,19 +258,28 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
-      "type": "vless",
-      "server": "op.morafest.com",
-      "server_port": 2087,
-      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
-      "packet_encoding": "xudp"
-    },
-    {
       "tag": "🇮🇷 IR | VLESS | @orange_vpns #1",
       "type": "vless",
       "server": "v5p.sabermusic.ir",
       "server_port": 443,
       "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @orange_vpns #2",
+      "type": "vless",
+      "server": "inexall.cloudvipgamefall.ir",
+      "server_port": 8080,
+      "uuid": "6fcb2fa4-daf7-42d0-ba5b-9158dc06646d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -348,23 +357,6 @@
     {
       "tag": "🇮🇷 IR | VLESS | @v2rayprotocol #1",
       "type": "vless",
-      "server": "5.61.28.51",
-      "server_port": 443,
-      "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @v2rayprotocol #2",
-      "type": "vless",
       "server": "multi-tun1.xelino.ir",
       "server_port": 2015,
       "uuid": "2faa1695-12a4-4d98-a3d2-74235bd4c3c3",
@@ -383,6 +375,14 @@
           "enabled": true
         }
       }
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @v2rayprotocol #2",
+      "type": "vless",
+      "server": "meli-shekanpars.netbazshop.ir",
+      "server_port": 5757,
+      "uuid": "70c12908-1c31-416a-871c-aac1434e6408",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
