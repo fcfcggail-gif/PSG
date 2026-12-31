@@ -90,12 +90,10 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇵🇱 PL | VLESS | @NamiraConfigs #1",
+        "🇵🇱 PL | VLESS | @bored_vpn #1",
         "🇵🇱 PL | VLESS | @mehrosaboran #1",
         "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
-        "🇵🇱 PL | VLESS | @v2ray_collector #1",
-        "🇵🇱 PL | VLESS | @v2raych #1",
-        "🇵🇱 PL | VLESS | @NamiraConfigs #2"
+        "🇵🇱 PL | VLESS | @v2ray_collector #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -103,12 +101,10 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇵🇱 PL | VLESS | @NamiraConfigs #1",
+        "🇵🇱 PL | VLESS | @bored_vpn #1",
         "🇵🇱 PL | VLESS | @mehrosaboran #1",
         "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
-        "🇵🇱 PL | VLESS | @v2ray_collector #1",
-        "🇵🇱 PL | VLESS | @v2raych #1",
-        "🇵🇱 PL | VLESS | @NamiraConfigs #2"
+        "🇵🇱 PL | VLESS | @v2ray_collector #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -120,9 +116,9 @@
       "type": "direct"
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @NamiraConfigs #1",
+      "tag": "🇵🇱 PL | VLESS | @bored_vpn #1",
       "type": "vless",
-      "server": "82.22.41.62",
+      "server": "plcdn-a2.msemse.ru",
       "server_port": 443,
       "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "packet_encoding": "xudp",
@@ -164,51 +160,6 @@
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇵🇱 PL | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "177.202.71.170",
-      "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇵🇱 PL | VLESS | @NamiraConfigs #2",
-      "type": "vless",
-      "server": "plcdn-a2.msemse.ru",
-      "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "usher.ttvnw.net",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "public_key": "HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM",
-          "short_id": "db6c5ea1b87e1f59",
-          "enabled": true
-        }
-      }
     }
   ],
   "route": {
