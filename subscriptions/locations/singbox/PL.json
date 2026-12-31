@@ -93,8 +93,8 @@
         "🇵🇱 PL | VLESS | @NamiraConfigs #1",
         "🇵🇱 PL | VLESS | @mehrosaboran #1",
         "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
-        "🇵🇱 PL | VLESS | @v2ray_free_conf #1",
-        "🇵🇱 PL | VLESS | @v2ray_free_conf #2"
+        "🇵🇱 PL | VLESS | @v2ray_collector #1",
+        "🇵🇱 PL | VLESS | @NamiraConfigs #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -105,8 +105,8 @@
         "🇵🇱 PL | VLESS | @NamiraConfigs #1",
         "🇵🇱 PL | VLESS | @mehrosaboran #1",
         "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
-        "🇵🇱 PL | VLESS | @v2ray_free_conf #1",
-        "🇵🇱 PL | VLESS | @v2ray_free_conf #2"
+        "🇵🇱 PL | VLESS | @v2ray_collector #1",
+        "🇵🇱 PL | VLESS | @NamiraConfigs #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -156,45 +156,32 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @v2ray_free_conf #1",
+      "tag": "🇵🇱 PL | VLESS | @v2ray_collector #1",
       "type": "vless",
-      "server": "195.133.80.217",
-      "server_port": 4443,
-      "uuid": "4fa99947-1d0a-4b57-a299-3295f9b4143f",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
+      "server": "178.95.224.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp"
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @v2ray_free_conf #2",
+      "tag": "🇵🇱 PL | VLESS | @NamiraConfigs #2",
       "type": "vless",
-      "server": "151.115.89.179",
-      "server_port": 7382,
-      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
+      "server": "82.22.41.62",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "usher.ttvnw.net",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
-          "public_key": "",
-          "short_id": "",
+          "public_key": "HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM",
+          "short_id": "db6c5ea1b87e1f59",
           "enabled": true
         }
       }
