@@ -90,10 +90,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇵🇱 PL | VLESS | @bored_vpn #1",
         "🇵🇱 PL | VLESS | @mehrosaboran #1",
-        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
-        "🇵🇱 PL | VLESS | @v2ray_collector #1"
+        "🇵🇱 PL | VLESS | @orange_vpns #1",
+        "🇵🇱 PL | VLESS | @red2ray #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -101,10 +100,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇵🇱 PL | VLESS | @bored_vpn #1",
         "🇵🇱 PL | VLESS | @mehrosaboran #1",
-        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
-        "🇵🇱 PL | VLESS | @v2ray_collector #1"
+        "🇵🇱 PL | VLESS | @orange_vpns #1",
+        "🇵🇱 PL | VLESS | @red2ray #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -116,7 +114,7 @@
       "type": "direct"
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @bored_vpn #1",
+      "tag": "🇵🇱 PL | VLESS | @mehrosaboran #1",
       "type": "vless",
       "server": "plcdn-a2.msemse.ru",
       "server_port": 443,
@@ -138,28 +136,34 @@
       }
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @mehrosaboran #1",
+      "tag": "🇵🇱 PL | VLESS | @orange_vpns #1",
       "type": "vless",
-      "server": "80.47.13.5",
-      "server_port": 8443,
-      "uuid": "bf52369e-108b-424a-b8fb-d6fd92bfd50f",
+      "server": "151.115.96.109",
+      "server_port": 7890,
+      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1",
+      "tag": "🇵🇱 PL | VLESS | @red2ray #1",
       "type": "vless",
-      "server": "80.47.13.5",
-      "server_port": 8443,
-      "uuid": "bf52369e-108b-424a-b8fb-d6fd92bfd50f",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇵🇱 PL | VLESS | @v2ray_collector #1",
-      "type": "vless",
-      "server": "178.95.224.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp"
+      "server": "144.31.4.91",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {
