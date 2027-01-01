@@ -77,7 +77,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇪 IE | SS | @v2raych #1",
+        "🇮🇪 IE | VLESS | @v2ray_free_conf #1",
         "🇮🇪 IE | VLESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
@@ -86,7 +86,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇪 IE | SS | @v2raych #1",
+        "🇮🇪 IE | VLESS | @v2ray_free_conf #1",
         "🇮🇪 IE | VLESS | @vpn_ioss #1"
       ],
       "tag": "auto",
@@ -103,12 +103,21 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇪 IE | SS | @v2raych #1",
-      "type": "shadowsocks",
-      "server": "54.75.52.57",
+      "tag": "🇮🇪 IE | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "63.33.112.153",
       "server_port": 443,
-      "method": "MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TjFuZmREaGg2cVI1Z2tndi96K0FCMHJVMnQzemtLRE0ydlNXUTJrSzRhVT0=",
-      "password": null
+      "uuid": "3ef6bee2-dfba-4f2f-8248-885178ac17e4",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇮🇪 IE | VLESS | @vpn_ioss #1",

@@ -104,8 +104,9 @@
         "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇺🇸 US | VLESS | @mehrosaboran #1",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
-        "🇽🇽 XX | VLESS | @proxy_confiingir #2"
+        "🇸🇨 SC | VLESS | @orange_vpns #1",
+        "🇽🇽 XX | VLESS | @proxy_confiingir #2",
+        "🇩🇪 DE | VLESS | @v2rayopen #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -127,8 +128,9 @@
         "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇺🇸 US | VLESS | @mehrosaboran #1",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
-        "🇽🇽 XX | VLESS | @proxy_confiingir #2"
+        "🇸🇨 SC | VLESS | @orange_vpns #1",
+        "🇽🇽 XX | VLESS | @proxy_confiingir #2",
+        "🇩🇪 DE | VLESS | @v2rayopen #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -386,12 +388,21 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
+      "tag": "🇸🇨 SC | VLESS | @orange_vpns #1",
       "type": "vless",
-      "server": "op.morafest.com",
-      "server_port": 2087,
-      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
-      "packet_encoding": "xudp"
+      "server": "api.ferrin.uk",
+      "server_port": 443,
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇽🇽 XX | VLESS | @proxy_confiingir #2",
@@ -409,6 +420,14 @@
           "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @v2rayopen #1",
+      "type": "vless",
+      "server": "afshin.daltoonserver.ir",
+      "server_port": 8989,
+      "uuid": "78ba9962-c7cb-441e-80a9-8e808b35ece3",
+      "packet_encoding": "xudp"
     }
   ],
   "route": {

@@ -90,7 +90,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇳🇴 NO | VLESS | @red2ray #1"
+        "🇳🇴 NO | VLESS | @red2ray #1",
+        "🇳🇴 NO | VLESS | @v2ray_collector #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +99,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇳🇴 NO | VLESS | @red2ray #1"
+        "🇳🇴 NO | VLESS | @red2ray #1",
+        "🇳🇴 NO | VLESS | @v2ray_collector #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -130,6 +132,15 @@
           "enabled": true
         }
       }
+    },
+    {
+      "tag": "🇳🇴 NO | VLESS | @v2ray_collector #1",
+      "type": "vless",
+      "server": "82.40.51.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision"
     }
   ],
   "route": {
