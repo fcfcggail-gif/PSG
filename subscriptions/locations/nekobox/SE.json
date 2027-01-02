@@ -77,6 +77,7 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇸🇪 SE | VLESS | @NamiraConfigs #1",
         "🇸🇪 SE | VLESS | @deli_servers #1",
         "🇸🇪 SE | VLESS | @free_vip3 #1",
         "🇸🇪 SE | VLESS | @free_vip3 #2",
@@ -94,12 +95,14 @@
         "🇸🇪 SE | VLESS | @realvpnmaster #3",
         "🇸🇪 SE | VLESS | @realvpnmaster #4",
         "🇸🇪 SE | VLESS | @realvpnmaster #5",
+        "🇸🇪 SE | VLESS | @realvpnmaster #6",
         "🇸🇪 SE | VLESS | @serverv2ray00 #1",
         "🇸🇪 SE | VLESS | @v2logy #1",
         "🇸🇪 SE | VLESS | @v2logy #2",
         "🇸🇪 SE | VLESS | @v2logy #3",
         "🇸🇪 SE | VMESS | @v2ray_collector #1",
-        "🇸🇪 SE | TUIC | @vipv2rey #1"
+        "🇸🇪 SE | TUIC | @vipv2rey #1",
+        "🇸🇪 SE | VLESS | @NamiraConfigs #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -107,6 +110,7 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇸🇪 SE | VLESS | @NamiraConfigs #1",
         "🇸🇪 SE | VLESS | @deli_servers #1",
         "🇸🇪 SE | VLESS | @free_vip3 #1",
         "🇸🇪 SE | VLESS | @free_vip3 #2",
@@ -124,12 +128,14 @@
         "🇸🇪 SE | VLESS | @realvpnmaster #3",
         "🇸🇪 SE | VLESS | @realvpnmaster #4",
         "🇸🇪 SE | VLESS | @realvpnmaster #5",
+        "🇸🇪 SE | VLESS | @realvpnmaster #6",
         "🇸🇪 SE | VLESS | @serverv2ray00 #1",
         "🇸🇪 SE | VLESS | @v2logy #1",
         "🇸🇪 SE | VLESS | @v2logy #2",
         "🇸🇪 SE | VLESS | @v2logy #3",
         "🇸🇪 SE | VMESS | @v2ray_collector #1",
-        "🇸🇪 SE | TUIC | @vipv2rey #1"
+        "🇸🇪 SE | TUIC | @vipv2rey #1",
+        "🇸🇪 SE | VLESS | @NamiraConfigs #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -143,6 +149,14 @@
     {
       "tag": "bypass",
       "type": "direct"
+    },
+    {
+      "tag": "🇸🇪 SE | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "node1.piproot.gv.uy",
+      "server_port": 49283,
+      "uuid": "a1d2538b-b771-5cb4-645c-2d4b09e397ab",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇸🇪 SE | VLESS | @deli_servers #1",
@@ -353,6 +367,14 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇸🇪 SE | VLESS | @realvpnmaster #6",
+      "type": "vless",
+      "server": "185.146.173.58",
+      "server_port": 80,
+      "uuid": "737f891d-b01b-4628-9171-3340aa26ee01",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇸🇪 SE | VLESS | @serverv2ray00 #1",
       "type": "vless",
       "server": "185.146.173.59",
@@ -416,6 +438,28 @@
         "server_name": "",
         "insecure": false,
         "alpn": null
+      }
+    },
+    {
+      "tag": "🇸🇪 SE | VLESS | @NamiraConfigs #2",
+      "type": "vless",
+      "server": "node1.piproot.gv.uy",
+      "server_port": 49283,
+      "uuid": "a1d2538b-b771-5cb4-645c-2d4b09e397ab",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "O1AbomeUWSqQAAcCdlQ9Sx6eAcE9m7JzW7yaSwy2Ig8",
+          "short_id": "2e33fbe98f9bf19d",
+          "enabled": true
+        }
       }
     }
   ],

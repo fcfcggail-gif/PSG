@@ -23,9 +23,9 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
+  - {"name": "🇵🇱 PL | VLESS | @jiedianf #1", "server": "177.202.71.170", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
   - {"name": "🇵🇱 PL | VLESS | @mehrosaboran #1", "server": "plcdn-a2.msemse.ru", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
   - {"name": "🇵🇱 PL | VLESS | @orange_vpns #1", "server": "151.115.96.109", "port": 7890, "type": "vless", "skip-cert-verify": true, "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇵🇱 PL | VLESS | @red2ray #1", "server": "144.31.4.91", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,9 +39,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
+      - '🇵🇱 PL | VLESS | @jiedianf #1'
       - '🇵🇱 PL | VLESS | @mehrosaboran #1'
       - '🇵🇱 PL | VLESS | @orange_vpns #1'
-      - '🇵🇱 PL | VLESS | @red2ray #1'
 
   - name: 🌍 Global Media
     type: select

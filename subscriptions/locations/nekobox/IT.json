@@ -77,8 +77,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇹 IT | VLESS | @flyv2ray #1",
-        "🇮🇹 IT | VLESS | @orange_vpns #1"
+        "🇮🇹 IT | VLESS | @orange_vpns #1",
+        "🇮🇹 IT | SS | @v2ray_free_conf #1",
+        "🇮🇹 IT | VLESS | @v2rayopen #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -86,8 +87,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇹 IT | VLESS | @flyv2ray #1",
-        "🇮🇹 IT | VLESS | @orange_vpns #1"
+        "🇮🇹 IT | VLESS | @orange_vpns #1",
+        "🇮🇹 IT | SS | @v2ray_free_conf #1",
+        "🇮🇹 IT | VLESS | @v2rayopen #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -103,9 +105,9 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇹 IT | VLESS | @flyv2ray #1",
+      "tag": "🇮🇹 IT | VLESS | @orange_vpns #1",
       "type": "vless",
-      "server": "bl2-mwscloud.msemse.ru",
+      "server": "45.137.201.245",
       "server_port": 443,
       "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "packet_encoding": "xudp",
@@ -125,9 +127,17 @@
       }
     },
     {
-      "tag": "🇮🇹 IT | VLESS | @orange_vpns #1",
+      "tag": "🇮🇹 IT | SS | @v2ray_free_conf #1",
+      "type": "shadowsocks",
+      "server": "202.50.253.54",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
+    },
+    {
+      "tag": "🇮🇹 IT | VLESS | @v2rayopen #1",
       "type": "vless",
-      "server": "45.137.201.245",
+      "server": "bl2-mwscloud.msemse.ru",
       "server_port": 443,
       "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "packet_encoding": "xudp",

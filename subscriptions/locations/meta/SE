@@ -23,6 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
+  - {"name": "🇸🇪 SE | VLESS | @NamiraConfigs #1", "server": "node1.piproot.gv.uy", "port": 49283, "type": "vless", "skip-cert-verify": true, "uuid": "a1d2538b-b771-5cb4-645c-2d4b09e397ab", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇪 SE | VLESS | @deli_servers #1", "server": "185.146.173.59", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "telegram-deli-servers", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇪 SE | VLESS | @free_vip3 #1", "server": "185.146.173.58", "port": 8080, "type": "vless", "skip-cert-verify": true, "uuid": "d9c4d8a1-f6a6-4cb8-b0b5-31d218ec3bce", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "185.146.173.58"}}}
   - {"name": "🇸🇪 SE | VLESS | @free_vip3 #2", "server": "185.146.173.58", "port": 8080, "type": "vless", "skip-cert-verify": true, "uuid": "89f86124-a711-4751-9363-4083834dabf5", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "185.146.173.58"}}}
@@ -40,11 +41,13 @@ proxies:
   - {"name": "🇸🇪 SE | VLESS | @realvpnmaster #3", "server": "185.146.173.185", "port": 2095, "type": "vless", "skip-cert-verify": true, "uuid": "f69052a7-2ed3-4196-87f0-4cf90a35ab79", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇪 SE | VLESS | @realvpnmaster #4", "server": "185.146.173.237", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "8044d53d-2efb-4cc7-9587-4c95caa5ab56", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇪 SE | VLESS | @realvpnmaster #5", "server": "185.146.173.185", "port": 2095, "type": "vless", "skip-cert-verify": true, "uuid": "5c7d90fe-f7d5-40bf-bfca-7726d5e44786", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇸🇪 SE | VLESS | @realvpnmaster #6", "server": "185.146.173.58", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "737f891d-b01b-4628-9171-3340aa26ee01", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇪 SE | VLESS | @serverv2ray00 #1", "server": "185.146.173.59", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "SVNTEAM", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇪 SE | VLESS | @v2logy #1", "server": "185.146.173.237", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "telegram-id-ArV2ray", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇪 SE | VLESS | @v2logy #2", "server": "185.146.173.158", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "telegram-id-ArV2ray", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇪 SE | VLESS | @v2logy #3", "server": "185.146.173.237", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "telegram-id-ArV2ray", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇪 SE | VMESS | @v2ray_collector #1", "server": "62.93.166.148", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇸🇪 SE | VLESS | @NamiraConfigs #2", "server": "node1.piproot.gv.uy", "port": 49283, "type": "vless", "skip-cert-verify": true, "uuid": "a1d2538b-b771-5cb4-645c-2d4b09e397ab", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www.apple.com", "reality-opts": {"public-key": "O1AbomeUWSqQAAcCdlQ9Sx6eAcE9m7JzW7yaSwy2Ig8", "short-id": "2e33fbe98f9bf19d"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -58,6 +61,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
+      - '🇸🇪 SE | VLESS | @NamiraConfigs #1'
       - '🇸🇪 SE | VLESS | @deli_servers #1'
       - '🇸🇪 SE | VLESS | @free_vip3 #1'
       - '🇸🇪 SE | VLESS | @free_vip3 #2'
@@ -75,11 +79,13 @@ proxy-groups:
       - '🇸🇪 SE | VLESS | @realvpnmaster #3'
       - '🇸🇪 SE | VLESS | @realvpnmaster #4'
       - '🇸🇪 SE | VLESS | @realvpnmaster #5'
+      - '🇸🇪 SE | VLESS | @realvpnmaster #6'
       - '🇸🇪 SE | VLESS | @serverv2ray00 #1'
       - '🇸🇪 SE | VLESS | @v2logy #1'
       - '🇸🇪 SE | VLESS | @v2logy #2'
       - '🇸🇪 SE | VLESS | @v2logy #3'
       - '🇸🇪 SE | VMESS | @v2ray_collector #1'
+      - '🇸🇪 SE | VLESS | @NamiraConfigs #2'
 
   - name: 🌍 Global Media
     type: select

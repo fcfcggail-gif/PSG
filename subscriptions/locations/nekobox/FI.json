@@ -77,10 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇫🇮 FI | VLESS | @kafing_2 #1",
-        "🇫🇮 FI | VLESS | @outline_ir #1",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-        "🇫🇮 FI | VLESS | @v2raymelliii #1"
+        "🇫🇮 FI | SS | @outline_ir #1",
+        "🇫🇮 FI | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -88,10 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇫🇮 FI | VLESS | @kafing_2 #1",
-        "🇫🇮 FI | VLESS | @outline_ir #1",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-        "🇫🇮 FI | VLESS | @v2raymelliii #1"
+        "🇫🇮 FI | SS | @outline_ir #1",
+        "🇫🇮 FI | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -107,54 +103,15 @@
       "type": "direct"
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @kafing_2 #1",
-      "type": "vless",
-      "server": "www.tgju.org",
-      "server_port": 443,
-      "uuid": "f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "tag": "🇫🇮 FI | SS | @outline_ir #1",
+      "type": "shadowsocks",
+      "server": "2.29.15.198",
+      "server_port": 53135,
+      "method": "MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206QjNySUpWcFZ6cTM4NTdINEF6RnQxMEdWT3gyTzNHUHg1aXY4ZElRZlExcz0=",
+      "password": null
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @outline_ir #1",
-      "type": "vless",
-      "server": "p1real3.greewebservices.ir",
-      "server_port": 1250,
-      "uuid": "aa835723-fd33-427d-9d44-50b12a17bfb1",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-      "type": "vless",
-      "server": "107.149.35.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇫🇮 FI | VLESS | @v2raymelliii #1",
+      "tag": "🇫🇮 FI | VLESS | @v2ray_free_conf #1",
       "type": "vless",
       "server": "fi-outgress.cdn.msemse.ru",
       "server_port": 443,
